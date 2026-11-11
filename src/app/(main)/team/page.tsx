@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     "Get to know the experienced professionals working together to deliver reliable fire detection and protection solutions.",
 };
 
-export const revalidate = 0;
+export const revalidate = 60;
 
 export default async function TeamPage() {
   const members = await getTeamMembersDynamic();

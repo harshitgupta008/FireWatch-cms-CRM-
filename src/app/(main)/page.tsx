@@ -1,7 +1,7 @@
 import Home from "@/components/home";
 import { getNewsDynamic, getHomeProductRangeDynamic } from "@/lib/payload";
 
-export const revalidate = 0;
+export const revalidate = 60;
 
 export default async function HomePage() {
   const [news, productRange] = await Promise.all([

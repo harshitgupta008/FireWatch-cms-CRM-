@@ -12,7 +12,7 @@ export function generateStaticParams() {
 }
 
 export const dynamicParams = true;
-export const revalidate = 0;
+export const revalidate = 60;
 
 export default async function DynamicCategoryPage({ params }: Props) {
   const { category: categorySlug } = await params;

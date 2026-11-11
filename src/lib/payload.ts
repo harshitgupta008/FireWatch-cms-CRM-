@@ -18,6 +18,25 @@ export async function getPayloadClient() {
   return cachedPayload;
 }
 
+// In-memory cache with 60s TTL for fast navigation
+interface CacheEntry<T> {
+  data: T;
+  timestamp: number;
+}
+const CACHE_TTL_MS = 60 * 1000; // 60 seconds
+
+let categoriesCache: CacheEntry<Category[]> | null = null;
+let teamCache: CacheEntry<TeamMemberItem[]> | null = null;
+let newsCache: CacheEntry<NewsItem[]> | null = null;
+let homeProductRangeCache: CacheEntry<ProductItem[]> | null = null;
+
+export function clearPayloadCache() {
+  categoriesCache = null;
+  teamCache = null;
+  newsCache = null;
+  homeProductRangeCache = null;
+}
+
 // Helper to resolve image path or URL
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export function resolveImage(doc: any): string | null {
@@ -90,6 +109,11 @@ function mapCategory(doc: any, subCategories: SubCategory[] = []): Category {
 }
 
 export async function getCategoriesDynamic(): Promise<Category[]> {
+  const now = Date.now();
+  if (categoriesCache && now - categoriesCache.timestamp < CACHE_TTL_MS) {
+    return categoriesCache.data;
+  }
+
   try {
     const payload = await getPayloadClient();
     const categoriesResult = await payload.find({
@@ -146,7 +170,7 @@ export async function getCategoriesDynamic(): Promise<Category[]> {
     }
 
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    return categoriesResult.docs.map((c: any) => {
+    const result = categoriesResult.docs.map((c: any) => {
       const subCats = subCatsByCategory.get(c.id) || [];
       const mapped = mapCategory(c, subCats);
       // Retain custom admin properties like number, description, isDark
@@ -158,6 +182,9 @@ export async function getCategoriesDynamic(): Promise<Category[]> {
       (mapped as any).isDark = c.isDark;
       return mapped;
     });
+
+    categoriesCache = { data: result, timestamp: now };
+    return result;
   } catch (err) {
     console.error("Payload CMS query fallback to static data:", err);
     return staticCategories as Category[];
@@ -209,6 +236,11 @@ export async function getProductBySlugDynamic(
 }
 
 export async function getTeamMembersDynamic(): Promise<TeamMemberItem[]> {
+  const now = Date.now();
+  if (teamCache && now - teamCache.timestamp < CACHE_TTL_MS) {
+    return teamCache.data;
+  }
+
   try {
     const payload = await getPayloadClient();
     const result = await payload.find({
@@ -223,13 +255,16 @@ export async function getTeamMembersDynamic(): Promise<TeamMemberItem[]> {
     }
 
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    return result.docs.map((doc: any) => ({
+    const members = result.docs.map((doc: any) => ({
       id: String(doc.id),
       name: doc.name || "",
       role: doc.role || "",
       email: doc.email || "",
       image: resolveImage(doc) || doc.image || "/assets/home/favicon.svg",
     }));
+
+    teamCache = { data: members, timestamp: now };
+    return members;
   } catch (err) {
     console.error("Payload CMS getTeamMembersDynamic fallback to static data:", err);
     return MEET_OUR_TEAM_DATA.members;
@@ -237,6 +272,11 @@ export async function getTeamMembersDynamic(): Promise<TeamMemberItem[]> {
 }
 
 export async function getNewsDynamic(): Promise<NewsItem[]> {
+  const now = Date.now();
+  if (newsCache && now - newsCache.timestamp < CACHE_TTL_MS) {
+    return newsCache.data;
+  }
+
   try {
     const payload = await getPayloadClient();
     const result = await payload.find({
@@ -251,7 +291,7 @@ export async function getNewsDynamic(): Promise<NewsItem[]> {
     }
 
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    return result.docs.map((doc: any) => ({
+    const items = result.docs.map((doc: any) => ({
       id: String(doc.id),
       title: doc.title || "",
       description: doc.description || "",
@@ -259,6 +299,9 @@ export async function getNewsDynamic(): Promise<NewsItem[]> {
       link: doc.link || "/products",
       isHighlighted: Boolean(doc.isHighlighted),
     }));
+
+    newsCache = { data: items, timestamp: now };
+    return items;
   } catch (err) {
     console.error("Payload CMS getNewsDynamic fallback to static data:", err);
     return NEWS_ITEMS;
@@ -266,6 +309,11 @@ export async function getNewsDynamic(): Promise<NewsItem[]> {
 }
 
 export async function getHomeProductRangeDynamic(): Promise<ProductItem[]> {
+  const now = Date.now();
+  if (homeProductRangeCache && now - homeProductRangeCache.timestamp < CACHE_TTL_MS) {
+    return homeProductRangeCache.data;
+  }
+
   try {
     const payload = await getPayloadClient();
     const result = await payload.find({
@@ -280,7 +328,7 @@ export async function getHomeProductRangeDynamic(): Promise<ProductItem[]> {
     }
 
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    return result.docs.map((doc: any) => ({
+    const items = result.docs.map((doc: any) => ({
       id: doc.number || String(doc.id),
       title: doc.title || "",
       description: doc.description || "",
@@ -288,6 +336,9 @@ export async function getHomeProductRangeDynamic(): Promise<ProductItem[]> {
       link: doc.link || "/products",
       isDark: Boolean(doc.isDark),
     }));
+
+    homeProductRangeCache = { data: items, timestamp: now };
+    return items;
   } catch (err) {
     console.error("Payload CMS getHomeProductRangeDynamic fallback to static data:", err);
     return PRODUCTS;
