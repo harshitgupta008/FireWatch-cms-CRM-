@@ -24,3 +24,4 @@ export const Icon: React.FC = () => {
     </div>
   );
 };
+

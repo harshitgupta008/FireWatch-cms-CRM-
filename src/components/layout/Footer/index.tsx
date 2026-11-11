@@ -39,36 +39,30 @@ export default function Footer() {
               <h4 className="text-white text-[18px] md:text-[20px] font-medium leading-[1.48] tracking-[-0.01em] uppercase mb-4 md:mb-8">
                 OUR CERTIFICATIONS
               </h4>
-              <div className="flex flex-wrap items-center gap-3 sm:gap-[18px] lg:gap-3 xl:gap-[18px] mb-8 lg:mb-12">
+              <div className="flex flex-wrap items-center gap-4 sm:gap-6 mb-6 md:mb-8">
                 <Image
                   src={FOOTER_ASSETS.CERT_LISTED}
                   alt="UL Listed"
                   width={84}
                   height={72}
-                  className="object-contain w-[70px] sm:w-[84px] lg:w-[70px] xl:w-[84px] h-auto"
-                  style={{ width: "auto", height: "auto" }}
+                  className="h-[46px] sm:h-[52px] w-auto object-contain"
                   unoptimized={true}
-                  quality={100}
                 />
                 <Image
                   src={FOOTER_ASSETS.CERT_APPROVED}
                   alt="FM Approved"
                   width={84}
                   height={72}
-                  className="object-contain w-[70px] sm:w-[84px] lg:w-[70px] xl:w-[84px] h-auto"
-                  style={{ width: "auto", height: "auto" }}
+                  className="h-[46px] sm:h-[52px] w-auto object-contain"
                   unoptimized={true}
-                  quality={100}
                 />
                 <Image
                   src={FOOTER_ASSETS.CERT_NFPA}
                   alt="NFPA"
                   width={84}
                   height={72}
-                  className="object-contain w-[70px] sm:w-[84px] lg:w-[70px] xl:w-[84px] h-auto"
-                  style={{ width: "auto", height: "auto" }}
+                  className="h-[46px] sm:h-[52px] w-auto object-contain"
                   unoptimized={true}
-                  quality={100}
                 />
               </div>
 
