@@ -19,6 +19,7 @@ const filename = fileURLToPath(import.meta.url);
 const dirname = path.dirname(filename);
 
 export default buildConfig({
+  serverURL: process.env.NEXT_PUBLIC_SERVER_URL || "",
   admin: {
     user: Users.slug,
     importMap: {
@@ -51,6 +52,9 @@ export default buildConfig({
   },
   db: mongooseAdapter({
     url: process.env.DATABASE_URI || "mongodb://127.0.0.1:27017/firewatch",
+    connectOptions: {
+      serverSelectionTimeoutMS: 10000,
+    },
   }),
   sharp,
   onInit: async (payload) => {
