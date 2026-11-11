@@ -25,6 +25,12 @@ export default buildConfig({
     importMap: {
       baseDir: path.resolve(dirname),
     },
+    components: {
+      graphics: {
+        Logo: "./components/admin/Logo#Logo",
+        Icon: "./components/admin/Icon#Icon",
+      },
+    },
   },
   collections: [
     Users,
