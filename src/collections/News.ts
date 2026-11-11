@@ -71,7 +71,7 @@ export const News: CollectionConfig = {
       label: "Image Path / URL",
       admin: {
         description:
-          "Direct image path (e.g. /assets/home/news 1.webp). Automatically filled when you upload an image above.",
+          "Direct image path (e.g. /assets/home/team.webp). Automatically filled when you upload an image above.",
       },
     },
     {

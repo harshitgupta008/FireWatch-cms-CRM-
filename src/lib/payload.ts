@@ -271,6 +271,30 @@ export async function getTeamMembersDynamic(): Promise<TeamMemberItem[]> {
   }
 }
 
+function normalizeNewsImage(rawImage: string | null | undefined, index: number): string {
+  let img = rawImage || "";
+  if (img.includes("news 1.webp")) img = "/assets/home/team.webp";
+  else if (img.includes("news 2.webp")) img = "/assets/home/smoke-detector.webp";
+  else if (img.includes("news 3.webp")) img = "/assets/home/firewatch.webp";
+  else if (img.includes("news 4.webp")) img = "/assets/home/firepanel2.webp";
+
+  if (!img) {
+    img = NEWS_ITEMS[index % NEWS_ITEMS.length]?.image || "/assets/home/team.webp";
+  }
+  return img;
+}
+
+function normalizeProductRangeImage(rawImage: string | null | undefined, index: number): string {
+  let img = rawImage || "";
+  if (img.includes("producit 2.webp")) img = "/assets/home/productit 2.webp";
+  else if (img.includes("producit 3.webp")) img = "/assets/home/productit 3.webp";
+
+  if (!img) {
+    img = PRODUCTS[index % PRODUCTS.length]?.image || "/assets/home/producit 1.webp";
+  }
+  return img;
+}
+
 export async function getNewsDynamic(): Promise<NewsItem[]> {
   const now = Date.now();
   if (newsCache && now - newsCache.timestamp < CACHE_TTL_MS) {
@@ -291,11 +315,11 @@ export async function getNewsDynamic(): Promise<NewsItem[]> {
     }
 
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    const items = result.docs.map((doc: any) => ({
+    const items = result.docs.map((doc: any, index: number) => ({
       id: String(doc.id),
       title: doc.title || "",
       description: doc.description || "",
-      image: resolveImage(doc) || doc.image || "/assets/home/favicon.svg",
+      image: normalizeNewsImage(resolveImage(doc) || doc.image, index),
       link: doc.link || "/products",
       isHighlighted: Boolean(doc.isHighlighted),
     }));
@@ -328,11 +352,11 @@ export async function getHomeProductRangeDynamic(): Promise<ProductItem[]> {
     }
 
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    const items = result.docs.map((doc: any) => ({
+    const items = result.docs.map((doc: any, index: number) => ({
       id: doc.number || String(doc.id),
       title: doc.title || "",
       description: doc.description || "",
-      image: resolveImage(doc) || doc.image || "/assets/home/favicon.svg",
+      image: normalizeProductRangeImage(resolveImage(doc) || doc.image, index),
       link: doc.link || "/products",
       isDark: Boolean(doc.isDark),
     }));

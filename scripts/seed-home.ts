@@ -48,7 +48,7 @@ export const STATIC_PRODUCT_RANGE = [
     title: "Conventional System",
     description:
       "Reliable fire detection systems designed to provide dependable monitoring and straightforward protection for a wide range of applications.",
-    image: "/assets/home/producit 2.webp",
+    image: "/assets/home/productit 2.webp",
     link: "/products/conventional-system",
     isDark: false,
     order: 2,
@@ -58,7 +58,7 @@ export const STATIC_PRODUCT_RANGE = [
     title: "Gas Releasing System",
     description:
       "Specialized releasing systems designed to detect fire conditions and support the controlled activation of fixed firefighting installations.",
-    image: "/assets/home/producit 3.webp",
+    image: "/assets/home/productit 3.webp",
     link: "/products/gas-releasing-system",
     isDark: false,
     order: 3,
@@ -70,7 +70,7 @@ export const STATIC_NEWS_ITEMS = [
     title: "Join Our Team",
     description:
       "FIRE WATCH is continuously seeking to optimize our workforce targeting new talents. We are more not just a workplace, we are your big family. Please Submit your CV here.",
-    image: "/assets/home/news 1.webp",
+    image: "/assets/home/team.webp",
     link: "/careers",
     isHighlighted: true,
     order: 1,
@@ -79,7 +79,7 @@ export const STATIC_NEWS_ITEMS = [
     title: "FIREWATCH Smoke / Heat Detector",
     description:
       "Smoke/Heat Sensor is particularly suited to detecting optically dense smoke/heat typical of fires involving materials such as soft furnishings, plastic, foam or other similar materials.",
-    image: "/assets/home/news 2.webp",
+    image: "/assets/home/smoke-detector.webp",
     link: "/products/detectors",
     isHighlighted: false,
     order: 2,
@@ -88,7 +88,7 @@ export const STATIC_NEWS_ITEMS = [
     title: "FIREWATCH at INTERSEC Dubai 2025",
     description:
       "Join us this January at INTERSEC Dubai 2025 as we showcase our latest fire detection solutions. Don't miss to visit our at Stand 3-B22, DWTC, from 14 - 16 Jan, 2025.",
-    image: "/assets/home/news 3.webp",
+    image: "/assets/home/firewatch.webp",
     link: "/events/intersec-2025",
     isHighlighted: false,
     order: 3,
@@ -97,7 +97,7 @@ export const STATIC_NEWS_ITEMS = [
     title: "Fire Detection And Notification",
     description:
       "FW supplies products that will provide fire detection systems in accordance with Civil Defense regulations. We design our products to satisfy our system requirements of our customers.",
-    image: "/assets/home/news 4.webp",
+    image: "/assets/home/firepanel2.webp",
     link: "/products/notification",
     isHighlighted: false,
     order: 4,
