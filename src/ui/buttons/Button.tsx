@@ -32,6 +32,13 @@ export default function Button({
   const allClasses = `${baseClasses} ${sizeClasses} ${variantClasses} ${className}`;
 
   if (href) {
+    if (href.startsWith("#") || href.startsWith("http")) {
+      return (
+        <a href={href} className={allClasses}>
+          {children}
+        </a>
+      );
+    }
     return (
       <Link href={href} className={allClasses}>
         {children}

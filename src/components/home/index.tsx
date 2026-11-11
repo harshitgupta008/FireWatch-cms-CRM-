@@ -5,14 +5,20 @@ import LatestNews from "./LatestNews";
 import ContactCta from "./ContactCta";
 import QuoteSection from "./QuoteSection";
 import VisionValues from "./VisionValues";
+import type { NewsItem, ProductItem } from "./constants";
 
-export default function Home() {
+interface HomeProps {
+  news?: NewsItem[];
+  productRange?: ProductItem[];
+}
+
+export default function Home({ news, productRange }: HomeProps) {
   return (
     <>
       <Hero />
       <Features />
-      <ProductRange />
-      <LatestNews />
+      <ProductRange products={productRange} />
+      <LatestNews news={news} />
       <ContactCta />
       <QuoteSection />
       <VisionValues />

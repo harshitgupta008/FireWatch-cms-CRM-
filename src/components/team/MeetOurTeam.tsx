@@ -1,8 +1,15 @@
 import Image from "next/image";
 import SectionLabel from "@/ui/typography/SectionLabel";
 import { MEET_OUR_TEAM_DATA } from "./constants";
+import type { TeamMemberItem } from "./types";
 
-export default function MeetOurTeam() {
+export default function MeetOurTeam({
+  members = MEET_OUR_TEAM_DATA.members,
+}: {
+  members?: TeamMemberItem[];
+}) {
+  const displayMembers = members && members.length > 0 ? members : MEET_OUR_TEAM_DATA.members;
+
   return (
     <section className="relative w-full bg-bg-team-sec flex justify-center overflow-hidden font-helvetica">
       <div className="relative z-10 w-full mx-auto px-5 md:px-[40px] lg:px-[56px] py-16 lg:py-[80px] flex flex-col items-center">
@@ -20,7 +27,7 @@ export default function MeetOurTeam() {
         </div>
 
         <div className="w-full max-w-[1354px] mx-auto mt-12 lg:mt-[55px] grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 lg:gap-[20px] xl:gap-[30px] justify-items-center">
-          {MEET_OUR_TEAM_DATA.members.map((member) => (
+          {displayMembers.map((member) => (
             <div
               key={member.id}
               className="w-full max-w-[306px] flex flex-col items-center text-center group"

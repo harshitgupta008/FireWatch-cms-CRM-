@@ -1,7 +1,12 @@
 import Image from "next/image";
-import { NEWS_ITEMS, LATEST_NEWS_HEADER } from "./constants";
+import { NEWS_ITEMS, LATEST_NEWS_HEADER, type NewsItem } from "./constants";
 
-export default function LatestNews() {
+interface LatestNewsProps {
+  news?: NewsItem[];
+}
+
+export default function LatestNews({ news = NEWS_ITEMS }: LatestNewsProps) {
+  const displayNews = news && news.length > 0 ? news : NEWS_ITEMS;
   return (
     <section className="bg-white w-full flex justify-center px-5 md:px-[40px] lg:px-[56px] py-20 lg:py-[80px]">
       <div className="w-full">
@@ -15,7 +20,7 @@ export default function LatestNews() {
         </div>
 
         <div className="grid grid-cols-1 xl:grid-cols-2 gap-6">
-          {NEWS_ITEMS.map((item) => (
+          {displayNews.map((item) => (
             <div
               key={item.id}
               className="group flex flex-col sm:flex-row rounded-[20px] p-5 transition-all duration-300 hover:shadow-lg h-auto sm:h-[288px] bg-section-bg hover:bg-primary"

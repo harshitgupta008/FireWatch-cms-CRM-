@@ -1,5 +1,6 @@
 import { Metadata } from "next";
 import TeamPageContent from "@/components/team";
+import { getTeamMembersDynamic } from "@/lib/payload";
 
 export const metadata: Metadata = {
   title: "Our Team | Fire Watch",
@@ -7,6 +8,9 @@ export const metadata: Metadata = {
     "Get to know the experienced professionals working together to deliver reliable fire detection and protection solutions.",
 };
 
-export default function TeamPage() {
-  return <TeamPageContent />;
+export const revalidate = 0;
+
+export default async function TeamPage() {
+  const members = await getTeamMembersDynamic();
+  return <TeamPageContent members={members} />;
 }

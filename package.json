@@ -1,18 +1,32 @@
 {
   "name": "fire-watch",
   "version": "0.1.0",
+  "type": "module",
   "private": true,
   "scripts": {
-    "dev": "next dev --turbo",
+    "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint",
+    "seed": "tsx --env-file=.env scripts/seed-products.ts",
+    "seed:all": "tsx --env-file=.env scripts/seed-products.ts && tsx --env-file=.env scripts/seed-team.ts && tsx --env-file=.env scripts/seed-home.ts",
+    "seed:products": "tsx --env-file=.env scripts/seed-products.ts",
+    "seed:team": "tsx --env-file=.env scripts/seed-team.ts",
+    "seed:home": "tsx --env-file=.env scripts/seed-home.ts",
+    "seed:users": "tsx --env-file=.env scripts/seed-users.ts",
+    "seed:admin": "tsx --env-file=.env scripts/seed-users.ts",
+    "migrate:products": "node scripts/migrate.mjs",
+    "export:products": "node scripts/export.mjs",
     "migrate:images": "node scripts/download-product-images.mjs",
     "migrate:pdfs": "node scripts/download-product-pdfs.mjs"
   },
   "dependencies": {
+    "@payloadcms/db-mongodb": "^3.90.2",
+    "@payloadcms/next": "^3.90.2",
+    "@payloadcms/richtext-lexical": "^3.90.2",
     "framer-motion": "^13.2.0",
+    "graphql": "^16.14.2",
     "next": "16.3.4",
+    "payload": "^3.90.2",
     "react": "19.2.8",
     "react-dom": "19.2.8",
     "react-icons": "^5.7.0",
@@ -28,6 +42,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.3.4",
     "tailwindcss": "^4",
+    "tsx": "^4.23.15",
     "typescript": "^5"
   }
 }

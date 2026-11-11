@@ -1,5 +1,6 @@
 import { HOME_ASSETS } from "@/assets";
 import { getAllCategories, slugify } from "@/data";
+import type { Category } from "./types";
 import { ProductCategories } from "./ProductCategories";
 import { ProductHero } from "./ProductHero";
 
@@ -33,19 +34,26 @@ const FALLBACK_VISUAL = {
   isDark: false,
 };
 
-export default function ProductIndex() {
-  const rawCategories = getAllCategories();
+interface ProductIndexProps {
+  categories?: Category[];
+}
+
+export default function ProductIndex({ categories: propCategories }: ProductIndexProps = {}) {
+  const rawCategories = propCategories ?? getAllCategories();
 
   const categories = rawCategories.map((cat, idx) => {
     const slug = slugify(cat.name);
     const visual = CATEGORY_VISUAL[slug] ?? FALLBACK_VISUAL;
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    const custom = cat as any;
+
     return {
       id: cat.id,
-      number: `0${idx + 1}`,
+      number: custom.number || `0${idx + 1}`,
       name: cat.name,
-      description: visual.description,
-      image: visual.image,
-      isDark: visual.isDark,
+      description: custom.description || visual.description,
+      image: custom.image || visual.image,
+      isDark: custom.isDark !== undefined ? custom.isDark : visual.isDark,
     };
   });
 
@@ -56,4 +64,3 @@ export default function ProductIndex() {
     </>
   );
 }
-

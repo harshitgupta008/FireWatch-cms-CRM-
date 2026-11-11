@@ -46,6 +46,7 @@ export default function Footer() {
                   width={84}
                   height={72}
                   className="object-contain w-[70px] sm:w-[84px] lg:w-[70px] xl:w-[84px] h-auto"
+                  style={{ width: "auto", height: "auto" }}
                   unoptimized={true}
                   quality={100}
                 />
@@ -55,6 +56,7 @@ export default function Footer() {
                   width={84}
                   height={72}
                   className="object-contain w-[70px] sm:w-[84px] lg:w-[70px] xl:w-[84px] h-auto"
+                  style={{ width: "auto", height: "auto" }}
                   unoptimized={true}
                   quality={100}
                 />
@@ -64,6 +66,7 @@ export default function Footer() {
                   width={84}
                   height={72}
                   className="object-contain w-[70px] sm:w-[84px] lg:w-[70px] xl:w-[84px] h-auto"
+                  style={{ width: "auto", height: "auto" }}
                   unoptimized={true}
                   quality={100}
                 />

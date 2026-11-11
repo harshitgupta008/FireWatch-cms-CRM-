@@ -1,0 +1,3106 @@
+{
+  "backupDate": "2026-10-14T13:07:15.944Z",
+  "categoriesCount": 3,
+  "subCategoriesCount": 8,
+  "productsCount": 26,
+  "categories": [
+    {
+      "createdAt": "2026-10-14T12:17:54.247Z",
+      "updatedAt": "2026-10-14T13:06:01.718Z",
+      "name": "Gas Releasing System",
+      "slug": "gas-releasing-system",
+      "order": 3,
+      "number": "03",
+      "description": "Specialized releasing systems designed to detect fire conditions and support the controlled activation of fixed firefighting installations.",
+      "image": "/assets/home/productit 3.webp",
+      "isDark": false,
+      "legacyId": 12,
+      "id": "6acf72f2b91d89f365ca1a79"
+    },
+    {
+      "createdAt": "2026-10-14T12:17:54.167Z",
+      "updatedAt": "2026-10-14T13:06:01.650Z",
+      "name": "Conventional System",
+      "slug": "conventional-system",
+      "order": 2,
+      "number": "02",
+      "description": "Reliable fire detection systems designed to provide dependable monitoring and straightforward protection for a wide range of applications.",
+      "image": "/assets/home/productit 2.webp",
+      "isDark": false,
+      "legacyId": 11,
+      "id": "6acf72f2b91d89f365ca1a62"
+    },
+    {
+      "createdAt": "2026-10-14T12:17:53.379Z",
+      "updatedAt": "2026-10-14T13:06:00.812Z",
+      "name": "Intelligent system",
+      "slug": "intelligent-system",
+      "order": 1,
+      "number": "01",
+      "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+      "image": "/assets/home/producit 1.webp",
+      "isDark": true,
+      "legacyId": 7,
+      "id": "6acf72f1b91d89f365ca19b2"
+    }
+  ],
+  "subCategories": [
+    {
+      "createdAt": "2026-10-14T12:17:54.331Z",
+      "updatedAt": "2026-10-14T13:06:01.805Z",
+      "name": "Conventional Control Panel",
+      "slug": "conventional-control-panel",
+      "category": {
+        "createdAt": "2026-10-14T12:17:54.247Z",
+        "updatedAt": "2026-10-14T13:06:01.718Z",
+        "name": "Gas Releasing System",
+        "slug": "gas-releasing-system",
+        "order": 3,
+        "number": "03",
+        "description": "Specialized releasing systems designed to detect fire conditions and support the controlled activation of fixed firefighting installations.",
+        "image": "/assets/home/productit 3.webp",
+        "isDark": false,
+        "legacyId": 12,
+        "id": "6acf72f2b91d89f365ca1a79"
+      },
+      "order": 2,
+      "image": "",
+      "url": "https://fire-watch.co/products/26-conventional-control-panel",
+      "legacyId": 26,
+      "id": "6acf72f2b91d89f365ca1a90"
+    },
+    {
+      "createdAt": "2026-10-14T12:17:54.256Z",
+      "updatedAt": "2026-10-14T13:06:01.727Z",
+      "name": "Addressable Control Panel",
+      "slug": "addressable-control-panel",
+      "category": {
+        "createdAt": "2026-10-14T12:17:54.247Z",
+        "updatedAt": "2026-10-14T13:06:01.718Z",
+        "name": "Gas Releasing System",
+        "slug": "gas-releasing-system",
+        "order": 3,
+        "number": "03",
+        "description": "Specialized releasing systems designed to detect fire conditions and support the controlled activation of fixed firefighting installations.",
+        "image": "/assets/home/productit 3.webp",
+        "isDark": false,
+        "legacyId": 12,
+        "id": "6acf72f2b91d89f365ca1a79"
+      },
+      "order": 1,
+      "image": "",
+      "url": "https://fire-watch.co/products/25-addressable-control-panel",
+      "legacyId": 25,
+      "id": "6acf72f2b91d89f365ca1a7d"
+    },
+    {
+      "createdAt": "2026-10-14T12:17:54.177Z",
+      "updatedAt": "2026-10-14T13:06:01.660Z",
+      "name": "Control Panels",
+      "slug": "control-panels",
+      "category": {
+        "createdAt": "2026-10-14T12:17:54.167Z",
+        "updatedAt": "2026-10-14T13:06:01.650Z",
+        "name": "Conventional System",
+        "slug": "conventional-system",
+        "order": 2,
+        "number": "02",
+        "description": "Reliable fire detection systems designed to provide dependable monitoring and straightforward protection for a wide range of applications.",
+        "image": "/assets/home/productit 2.webp",
+        "isDark": false,
+        "legacyId": 11,
+        "id": "6acf72f2b91d89f365ca1a62"
+      },
+      "order": 1,
+      "image": "",
+      "url": "https://fire-watch.co/products/20-control-panels",
+      "legacyId": 20,
+      "id": "6acf72f2b91d89f365ca1a66"
+    },
+    {
+      "createdAt": "2026-10-14T12:17:54.127Z",
+      "updatedAt": "2026-10-14T13:06:01.606Z",
+      "name": "Notifications",
+      "slug": "notifications",
+      "category": {
+        "createdAt": "2026-10-14T12:17:53.379Z",
+        "updatedAt": "2026-10-14T13:06:00.812Z",
+        "name": "Intelligent system",
+        "slug": "intelligent-system",
+        "order": 1,
+        "number": "01",
+        "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+        "image": "/assets/home/producit 1.webp",
+        "isDark": true,
+        "legacyId": 7,
+        "id": "6acf72f1b91d89f365ca19b2"
+      },
+      "order": 5,
+      "image": "",
+      "url": "https://fire-watch.co/products/24-notifications",
+      "legacyId": 24,
+      "id": "6acf72f2b91d89f365ca1a56"
+    },
+    {
+      "createdAt": "2026-10-14T12:17:54.025Z",
+      "updatedAt": "2026-10-14T13:06:01.421Z",
+      "name": "Manual Pull Stations",
+      "slug": "manual-pull-stations",
+      "category": {
+        "createdAt": "2026-10-14T12:17:53.379Z",
+        "updatedAt": "2026-10-14T13:06:00.812Z",
+        "name": "Intelligent system",
+        "slug": "intelligent-system",
+        "order": 1,
+        "number": "01",
+        "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+        "image": "/assets/home/producit 1.webp",
+        "isDark": true,
+        "legacyId": 7,
+        "id": "6acf72f1b91d89f365ca19b2"
+      },
+      "order": 4,
+      "image": "",
+      "url": "https://fire-watch.co/products/23-manual-pull-stations",
+      "legacyId": 23,
+      "id": "6acf72f2b91d89f365ca1a3c"
+    },
+    {
+      "createdAt": "2026-10-14T12:17:53.801Z",
+      "updatedAt": "2026-10-14T13:06:01.205Z",
+      "name": "Modules",
+      "slug": "modules",
+      "category": {
+        "createdAt": "2026-10-14T12:17:53.379Z",
+        "updatedAt": "2026-10-14T13:06:00.812Z",
+        "name": "Intelligent system",
+        "slug": "intelligent-system",
+        "order": 1,
+        "number": "01",
+        "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+        "image": "/assets/home/producit 1.webp",
+        "isDark": true,
+        "legacyId": 7,
+        "id": "6acf72f1b91d89f365ca19b2"
+      },
+      "order": 3,
+      "image": "",
+      "url": "https://fire-watch.co/products/22-modules",
+      "legacyId": 22,
+      "id": "6acf72f1b91d89f365ca1a06"
+    },
+    {
+      "createdAt": "2026-10-14T12:17:53.612Z",
+      "updatedAt": "2026-10-14T13:06:01.003Z",
+      "name": "Sensors",
+      "slug": "sensors",
+      "category": {
+        "createdAt": "2026-10-14T12:17:53.379Z",
+        "updatedAt": "2026-10-14T13:06:00.812Z",
+        "name": "Intelligent system",
+        "slug": "intelligent-system",
+        "order": 1,
+        "number": "01",
+        "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+        "image": "/assets/home/producit 1.webp",
+        "isDark": true,
+        "legacyId": 7,
+        "id": "6acf72f1b91d89f365ca19b2"
+      },
+      "order": 2,
+      "image": "",
+      "url": "https://fire-watch.co/products/21-sensors",
+      "legacyId": 21,
+      "id": "6acf72f1b91d89f365ca19d7"
+    },
+    {
+      "createdAt": "2026-10-14T12:17:53.407Z",
+      "updatedAt": "2026-10-14T13:06:00.840Z",
+      "name": "Control Panels",
+      "slug": "control-panels",
+      "category": {
+        "createdAt": "2026-10-14T12:17:53.379Z",
+        "updatedAt": "2026-10-14T13:06:00.812Z",
+        "name": "Intelligent system",
+        "slug": "intelligent-system",
+        "order": 1,
+        "number": "01",
+        "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+        "image": "/assets/home/producit 1.webp",
+        "isDark": true,
+        "legacyId": 7,
+        "id": "6acf72f1b91d89f365ca19b2"
+      },
+      "order": 1,
+      "image": "",
+      "url": "https://fire-watch.co/products/9-control-panels",
+      "legacyId": 9,
+      "id": "6acf72f1b91d89f365ca19b6"
+    }
+  ],
+  "products": [
+    {
+      "createdAt": "2026-10-14T12:17:54.346Z",
+      "updatedAt": "2026-10-14T13:06:01.825Z",
+      "name": "PLUS-XT (FW1810-12) (FW1810-13) (FW1810-43)",
+      "partNumber": "(FW1810-43)",
+      "slug": "plus-xt-fw1810-12-fw1810-13-fw1810-43",
+      "category": {
+        "createdAt": "2026-10-14T12:17:54.247Z",
+        "updatedAt": "2026-10-14T13:06:01.718Z",
+        "name": "Gas Releasing System",
+        "slug": "gas-releasing-system",
+        "order": 3,
+        "number": "03",
+        "description": "Specialized releasing systems designed to detect fire conditions and support the controlled activation of fixed firefighting installations.",
+        "image": "/assets/home/productit 3.webp",
+        "isDark": false,
+        "legacyId": 12,
+        "id": "6acf72f2b91d89f365ca1a79"
+      },
+      "subCategory": {
+        "createdAt": "2026-10-14T12:17:54.331Z",
+        "updatedAt": "2026-10-14T13:06:01.805Z",
+        "name": "Conventional Control Panel",
+        "slug": "conventional-control-panel",
+        "category": {
+          "createdAt": "2026-10-14T12:17:54.247Z",
+          "updatedAt": "2026-10-14T13:06:01.718Z",
+          "name": "Gas Releasing System",
+          "slug": "gas-releasing-system",
+          "order": 3,
+          "number": "03",
+          "description": "Specialized releasing systems designed to detect fire conditions and support the controlled activation of fixed firefighting installations.",
+          "image": "/assets/home/productit 3.webp",
+          "isDark": false,
+          "legacyId": 12,
+          "id": "6acf72f2b91d89f365ca1a79"
+        },
+        "order": 2,
+        "image": "",
+        "url": "https://fire-watch.co/products/26-conventional-control-panel",
+        "legacyId": 26,
+        "id": "6acf72f2b91d89f365ca1a90"
+      },
+      "image": "/assets/products/gas-releasing-system/conventional-control-panel/plus-xt-fw1810-12-fw1810-13-fw1810-43.webp",
+      "images": [
+        {
+          "src": "https://fire-watch.co/storage/images/pages_banners/pages_banners_12045.png",
+          "alt": "OUR PRODUCT RANGE",
+          "id": "6acf7e3909ce68026ce02dd6"
+        },
+        {
+          "src": "https://fire-watch.co/storage/images/Product/images/Product_27679.png",
+          "alt": "PLUS-XT (FW1810-12) (FW1810-13) (FW1810-43)",
+          "id": "6acf7e3909ce68026ce02dd7"
+        }
+      ],
+      "listingDescription": "FW PLUS-XT releasing panel offers outstanding value and performance for all small to medium fixed firefighting installations.",
+      "description": "With three initiating circuits as standard, release can be configured to activate from any combination of detection zone inputs to allow (among other combinations) any two from three types of activations for detection in ceiling void, room and floor void applications. The extensive configuration options of the PLUS-XT allow the functionality of the system to be extensively modified. The panel contains a large LED display to enable easy configuration and control which also displays the time remaining until release for added user safety. The countdown time is duplicated on up to seven remote status units to provide local indication of the system status. With all the electronics mounted on a single, easily removable, steel plate. PLUS-XT panels are both robust and easy to install. PLUS-XT is supplied in an enclosure that matches the design and color of the Elite RS range and is available in standard red or optional grey",
+      "features": [
+        {
+          "text": "UL864 and FM Listed",
+          "id": "6acf7e3909ce68026ce02dd8"
+        },
+        {
+          "text": "Three initiation circuits as standard",
+          "id": "6acf7e3909ce68026ce02dd9"
+        },
+        {
+          "text": "Any single zone or any combinations of zones can be configured to release",
+          "id": "6acf7e3909ce68026ce02dda"
+        },
+        {
+          "text": "Configurable first stage NAC delays",
+          "id": "6acf7e3909ce68026ce02ddb"
+        },
+        {
+          "text": "Configurable detection delays",
+          "id": "6acf7e3909ce68026ce02ddc"
+        },
+        {
+          "text": "Zero time delay upon manual release option",
+          "id": "6acf7e3909ce68026ce02ddd"
+        },
+        {
+          "text": "Supports up to seven, four wire status indicators",
+          "id": "6acf7e3909ce68026ce02dde"
+        },
+        {
+          "text": "Built in Extract Fan control",
+          "id": "6acf7e3909ce68026ce02ddf"
+        },
+        {
+          "text": "Compatible with I.S. barriers",
+          "id": "6acf7e3909ce68026ce02de0"
+        },
+        {
+          "text": "Non-latching zone input option to receive signals from other systems such as aspirating equipment",
+          "id": "6acf7e3909ce68026ce02de1"
+        },
+        {
+          "text": "Configurable releasing delays up to 60 seconds in 5 second stops",
+          "id": "6acf7e3909ce68026ce02de2"
+        },
+        {
+          "text": "Configurable releasing duration up to 5 minutes in 5 second steps",
+          "id": "6acf7e3909ce68026ce02de3"
+        },
+        {
+          "text": "Countdown timer shows time remaining until release",
+          "id": "6acf7e3909ce68026ce02de4"
+        }
+      ],
+      "documents": [
+        {
+          "title": "Data Sheets",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_67050a432f170.pdf",
+          "localUrl": "/documents/products/gas-releasing-system/conventional-control-panel/plus-xt-fw1810-12-fw1810-13-fw1810-43--data-sheets.pdf",
+          "id": "6acf7e3909ce68026ce02de5"
+        },
+        {
+          "title": "UL Confirmation Letters (All Models)",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_670933207b94c.pdf",
+          "localUrl": "/documents/products/gas-releasing-system/conventional-control-panel/plus-xt-fw1810-12-fw1810-13-fw1810-43--ul-confirmation-letters-all-models.pdf",
+          "id": "6acf7e3909ce68026ce02de6"
+        },
+        {
+          "title": "UL Certificate",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_6746362dbc8f1.pdf",
+          "localUrl": "/documents/products/gas-releasing-system/conventional-control-panel/plus-xt-fw1810-12-fw1810-13-fw1810-43--ul-certificate.pdf",
+          "id": "6acf7e3909ce68026ce02de7"
+        }
+      ],
+      "url": "https://fire-watch.co/product/32-plus-xt-fw1810-12-fw1810-13-fw1810-43",
+      "legacyId": 32,
+      "id": "6acf72f2b91d89f365ca1a95"
+    },
+    {
+      "createdAt": "2026-10-14T12:17:54.304Z",
+      "updatedAt": "2026-10-14T13:06:01.745Z",
+      "name": "PLUS FW-SI (FW1823-10) (FW1832-10)",
+      "partNumber": "(FW1832-10)",
+      "slug": "plus-fw-si-fw1823-10-fw1832-10",
+      "category": {
+        "createdAt": "2026-10-14T12:17:54.247Z",
+        "updatedAt": "2026-10-14T13:06:01.718Z",
+        "name": "Gas Releasing System",
+        "slug": "gas-releasing-system",
+        "order": 3,
+        "number": "03",
+        "description": "Specialized releasing systems designed to detect fire conditions and support the controlled activation of fixed firefighting installations.",
+        "image": "/assets/home/productit 3.webp",
+        "isDark": false,
+        "legacyId": 12,
+        "id": "6acf72f2b91d89f365ca1a79"
+      },
+      "subCategory": {
+        "createdAt": "2026-10-14T12:17:54.256Z",
+        "updatedAt": "2026-10-14T13:06:01.727Z",
+        "name": "Addressable Control Panel",
+        "slug": "addressable-control-panel",
+        "category": {
+          "createdAt": "2026-10-14T12:17:54.247Z",
+          "updatedAt": "2026-10-14T13:06:01.718Z",
+          "name": "Gas Releasing System",
+          "slug": "gas-releasing-system",
+          "order": 3,
+          "number": "03",
+          "description": "Specialized releasing systems designed to detect fire conditions and support the controlled activation of fixed firefighting installations.",
+          "image": "/assets/home/productit 3.webp",
+          "isDark": false,
+          "legacyId": 12,
+          "id": "6acf72f2b91d89f365ca1a79"
+        },
+        "order": 1,
+        "image": "",
+        "url": "https://fire-watch.co/products/25-addressable-control-panel",
+        "legacyId": 25,
+        "id": "6acf72f2b91d89f365ca1a7d"
+      },
+      "image": "/assets/products/gas-releasing-system/addressable-control-panel/plus-fw-si-fw1823-10-fw1832-10.webp",
+      "images": [
+        {
+          "src": "https://fire-watch.co/storage/images/pages_banners/pages_banners_12045.png",
+          "alt": "OUR PRODUCT RANGE",
+          "id": "6acf7e3909ce68026ce02db4"
+        },
+        {
+          "src": "https://fire-watch.co/storage/images/Product/images/Product_26739.png",
+          "alt": "PLUS FW-SI (FW1823-10) (FW1832-10)",
+          "id": "6acf7e3909ce68026ce02db5"
+        }
+      ],
+      "listingDescription": "The PLUS FW-SI range of status indicators provides detailed status information for PLUS FW-XT releasing control equipment.",
+      "description": "All models provide high brightness, LED indication of Manual Only, Automatic and Manual, Abort Operated, Disabled, Imminent and Released conditions. Models are also available with zonal ire indicators and a common trouble indicator. For systems where local control of the Automatic/Manual mode and or a Manual extinguishant release control are required, units are available with these controls fitted. All models have supervised inputs for the remote connection of Automatic/Manual mode and abort switches. All units contain a large, LED display that shows a countdown of the time remaining until release in seconds. Up to seven PLUS FW-SI status units can be connected to the FW PLUS -XT serial bus and require just two cores for data and two cores for power. Once connected, status units are supervised, and the PLUS FW -XT control panel will indicate a trouble condition should any unit become disconnected.",
+      "features": [
+        {
+          "text": "High brightness LED’s",
+          "id": "6acf7e3909ce68026ce02db6"
+        },
+        {
+          "text": "Detailed indication of the status of the Control Panel",
+          "id": "6acf7e3909ce68026ce02db7"
+        },
+        {
+          "text": "Supervised data connection",
+          "id": "6acf7e3909ce68026ce02db8"
+        },
+        {
+          "text": "Countdown shows time remaining until release",
+          "id": "6acf7e3909ce68026ce02db9"
+        },
+        {
+          "text": "Manual only and Automatic & Manual mode select",
+          "id": "6acf7e3909ce68026ce02dba"
+        },
+        {
+          "text": "Four-wire connection (data and power)",
+          "id": "6acf7e3909ce68026ce02dbb"
+        },
+        {
+          "text": "Protected dual action manual release switch option",
+          "id": "6acf7e3909ce68026ce02dbc"
+        },
+        {
+          "text": "Option for zonal ire and trouble indication with buzzer",
+          "id": "6acf7e3909ce68026ce02dbd"
+        },
+        {
+          "text": "Robust, high quality enclosure",
+          "id": "6acf7e3909ce68026ce02dbe"
+        },
+        {
+          "text": "Easy access to terminals",
+          "id": "6acf7e3909ce68026ce02dbf"
+        },
+        {
+          "text": "Remote Auto/Manual door interlock input (supervised)",
+          "id": "6acf7e3909ce68026ce02dc0"
+        },
+        {
+          "text": "Remote Abort input (supervised)",
+          "id": "6acf7e3909ce68026ce02dc1"
+        },
+        {
+          "text": "Internal trouble diagnosis indicators",
+          "id": "6acf7e3909ce68026ce02dc2"
+        }
+      ],
+      "documents": [
+        {
+          "title": "Data Sheets",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_670452d49d982.pdf",
+          "localUrl": "/documents/products/gas-releasing-system/addressable-control-panel/plus-fw-si-fw1823-10-fw1832-10--data-sheets.pdf",
+          "id": "6acf7e3909ce68026ce02dc3"
+        }
+      ],
+      "url": "https://fire-watch.co/product/55-plus-fw-si-fw1823-10-fw1832-10",
+      "legacyId": 55,
+      "id": "6acf72f2b91d89f365ca1a89"
+    },
+    {
+      "createdAt": "2026-10-14T12:17:54.272Z",
+      "updatedAt": "2026-10-14T13:06:01.782Z",
+      "name": "FW-XT+ (FW Multi-Area Releasing Control Units)",
+      "partNumber": "(FW Multi-Area Releasing Control Units)",
+      "slug": "fw-xt-fw-multi-area-releasing-control-units",
+      "category": {
+        "createdAt": "2026-10-14T12:17:54.247Z",
+        "updatedAt": "2026-10-14T13:06:01.718Z",
+        "name": "Gas Releasing System",
+        "slug": "gas-releasing-system",
+        "order": 3,
+        "number": "03",
+        "description": "Specialized releasing systems designed to detect fire conditions and support the controlled activation of fixed firefighting installations.",
+        "image": "/assets/home/productit 3.webp",
+        "isDark": false,
+        "legacyId": 12,
+        "id": "6acf72f2b91d89f365ca1a79"
+      },
+      "subCategory": {
+        "createdAt": "2026-10-14T12:17:54.256Z",
+        "updatedAt": "2026-10-14T13:06:01.727Z",
+        "name": "Addressable Control Panel",
+        "slug": "addressable-control-panel",
+        "category": {
+          "createdAt": "2026-10-14T12:17:54.247Z",
+          "updatedAt": "2026-10-14T13:06:01.718Z",
+          "name": "Gas Releasing System",
+          "slug": "gas-releasing-system",
+          "order": 3,
+          "number": "03",
+          "description": "Specialized releasing systems designed to detect fire conditions and support the controlled activation of fixed firefighting installations.",
+          "image": "/assets/home/productit 3.webp",
+          "isDark": false,
+          "legacyId": 12,
+          "id": "6acf72f2b91d89f365ca1a79"
+        },
+        "order": 1,
+        "image": "",
+        "url": "https://fire-watch.co/products/25-addressable-control-panel",
+        "legacyId": 25,
+        "id": "6acf72f2b91d89f365ca1a7d"
+      },
+      "image": "/assets/products/gas-releasing-system/addressable-control-panel/fw-xt-fw-multi-area-releasing-control-units.webp",
+      "images": [
+        {
+          "src": "https://fire-watch.co/storage/images/pages_banners/pages_banners_12045.png",
+          "alt": "OUR PRODUCT RANGE",
+          "id": "6acf7e3909ce68026ce02dc4"
+        },
+        {
+          "src": "https://fire-watch.co/storage/images/Product/images/Product_70195.png",
+          "alt": "FW-XT+ (FW Multi-Area Releasing Control Units)",
+          "id": "6acf7e3909ce68026ce02dc5"
+        }
+      ],
+      "listingDescription": "FWXT+ releasing control units are multi-area releasing control units containing one or two releasing modules complying with UL 864 10th edition.",
+      "description": "Up to 15 releasing modules may be connected to a ORCA ire alarm control panel. Each releasing module can accommodate a separate hazard defined by two specific zones. Each FWXT+ unit is equipped with a 5.25 A power supply (120 VAC or 240 VAC) to power releasing modules and attached solenoids / actuators or sequential activators. Each releasing module has a comprehensive set of inputs and outputs and is configurable via a simple programming interface provided by Loop Explorer 2. Each releasing module may have up to 7 serially connected PLUS FW-SI status units or PLUS FW-XT ancillary boards.",
+      "features": [
+        {
+          "text": "UL 864 10th Edition Listed",
+          "id": "6acf7e3909ce68026ce02dc6"
+        },
+        {
+          "text": "Up to 2 releasing areas / hazards per FWXT+ unit",
+          "id": "6acf7e3909ce68026ce02dc7"
+        },
+        {
+          "text": "Dual releasing outputs for each area (configurable as Main/Reserve)",
+          "id": "6acf7e3909ce68026ce02dc8"
+        },
+        {
+          "text": "irst and second stage NAC outputs for each area",
+          "id": "6acf7e3909ce68026ce02dc9"
+        },
+        {
+          "text": "First and second stage volt free changeover relays for each area",
+          "id": "6acf7e3909ce68026ce02dca"
+        },
+        {
+          "text": "Released volt-free relay per area",
+          "id": "6acf7e3909ce68026ce02dcb"
+        },
+        {
+          "text": "Trouble volt-free relay per area",
+          "id": "6acf7e3909ce68026ce02dcc"
+        },
+        {
+          "text": "Programmable output duration",
+          "id": "6acf7e3909ce68026ce02dcd"
+        },
+        {
+          "text": "Programmable output duration Countdown indicator shows time until release in seconds",
+          "id": "6acf7e3909ce68026ce02dce"
+        },
+        {
+          "text": "Mode select and manual release controls per area",
+          "id": "6acf7e3909ce68026ce02dcf"
+        },
+        {
+          "text": "Monitored remote manual release input",
+          "id": "6acf7e3909ce68026ce02dd0"
+        },
+        {
+          "text": "Monitored remote abort input",
+          "id": "6acf7e3909ce68026ce02dd1"
+        },
+        {
+          "text": "Monitored remote mode select input",
+          "id": "6acf7e3909ce68026ce02dd2"
+        },
+        {
+          "text": "Monitored remote released pressure switch input",
+          "id": "6acf7e3909ce68026ce02dd3"
+        },
+        {
+          "text": "Serial connections for status units and ancillary boards",
+          "id": "6acf7e3909ce68026ce02dd4"
+        }
+      ],
+      "documents": [
+        {
+          "title": "UL Certificate",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_66fb264e213f9.pdf",
+          "localUrl": "/documents/products/gas-releasing-system/addressable-control-panel/fw-xt-fw-multi-area-releasing-control-units--ul-certificate.pdf",
+          "id": "6acf7e3909ce68026ce02dd5"
+        }
+      ],
+      "url": "https://fire-watch.co/product/33-fw-xt-fw-multi-area-releasing-control-units",
+      "legacyId": 33,
+      "id": "6acf72f2b91d89f365ca1a82"
+    },
+    {
+      "createdAt": "2026-10-14T12:17:54.223Z",
+      "updatedAt": "2026-10-14T13:06:01.680Z",
+      "name": "Conventional Annunciator (FW1885-18) (FW1885-48)",
+      "partNumber": "(FW1885-48)",
+      "slug": "conventional-annunciator-fw1885-18-fw1885-48",
+      "category": {
+        "createdAt": "2026-10-14T12:17:54.167Z",
+        "updatedAt": "2026-10-14T13:06:01.650Z",
+        "name": "Conventional System",
+        "slug": "conventional-system",
+        "order": 2,
+        "number": "02",
+        "description": "Reliable fire detection systems designed to provide dependable monitoring and straightforward protection for a wide range of applications.",
+        "image": "/assets/home/productit 2.webp",
+        "isDark": false,
+        "legacyId": 11,
+        "id": "6acf72f2b91d89f365ca1a62"
+      },
+      "subCategory": {
+        "createdAt": "2026-10-14T12:17:54.177Z",
+        "updatedAt": "2026-10-14T13:06:01.660Z",
+        "name": "Control Panels",
+        "slug": "control-panels",
+        "category": {
+          "createdAt": "2026-10-14T12:17:54.167Z",
+          "updatedAt": "2026-10-14T13:06:01.650Z",
+          "name": "Conventional System",
+          "slug": "conventional-system",
+          "order": 2,
+          "number": "02",
+          "description": "Reliable fire detection systems designed to provide dependable monitoring and straightforward protection for a wide range of applications.",
+          "image": "/assets/home/productit 2.webp",
+          "isDark": false,
+          "legacyId": 11,
+          "id": "6acf72f2b91d89f365ca1a62"
+        },
+        "order": 1,
+        "image": "",
+        "url": "https://fire-watch.co/products/20-control-panels",
+        "legacyId": 20,
+        "id": "6acf72f2b91d89f365ca1a66"
+      },
+      "image": "/assets/products/conventional-system/control-panels/conventional-annunciator-fw1885-18-fw1885-48.webp",
+      "images": [
+        {
+          "src": "https://fire-watch.co/storage/images/pages_banners/pages_banners_12045.png",
+          "alt": "OUR PRODUCT RANGE",
+          "id": "6acf7e3909ce68026ce02d93"
+        },
+        {
+          "src": "https://fire-watch.co/storage/images/Product/images/Product_74802.png",
+          "alt": "Conventional Annunciator (FW1885-18) (FW1885-48)",
+          "id": "6acf7e3909ce68026ce02d94"
+        }
+      ],
+      "listingDescription": "The PLUS FW-CP Annunciator provides remote status indications of the Status indications for 8 zones are provided on the annunciator, but it is also compatible with 2 and 4 zone control panels. Zone LED indicators and Status LED indicators are synchronized to light at identical rates.",
+      "description": "The PLUS FW-CP Annunciator includes an internal sounder and an automatic control for adjusting the lamp intensity of the Power and Trouble LEDs on the fascia of the unit. The annunciator provides connections for 24 VDC power and RS 485 communication. The RS 485 Bus supports maximum of 7 PLUS FW-CP Annunciators. The PLUS FW-CP Annunciator includes a dip switch for addressing and an End Of Line Resistor (EOLR). LEDs are included inside the annunciator for monitoring heart beat, error, transmit and receive conditions. The fascia and back- box of the PLUS FW-CP Annunciator is provided in colors of grey or red.",
+      "features": [
+        {
+          "text": "UL 864 Approved",
+          "id": "6acf7e3909ce68026ce02d95"
+        },
+        {
+          "text": "Red or Grey",
+          "id": "6acf7e3909ce68026ce02d96"
+        },
+        {
+          "text": "8 zone indicators",
+          "id": "6acf7e3909ce68026ce02d97"
+        },
+        {
+          "text": "Fire, Trouble and Supervisory annunciation",
+          "id": "6acf7e3909ce68026ce02d98"
+        },
+        {
+          "text": "Internal Buzzer",
+          "id": "6acf7e3909ce68026ce02d99"
+        },
+        {
+          "text": "Internal Trouble diagnosis indicators",
+          "id": "6acf7e3909ce68026ce02d9a"
+        },
+        {
+          "text": "Easy access to terminals",
+          "id": "6acf7e3909ce68026ce02d9b"
+        },
+        {
+          "text": "Four wire connection (data and power)",
+          "id": "6acf7e3909ce68026ce02d9c"
+        },
+        {
+          "text": "Supervised data connection",
+          "id": "6acf7e3909ce68026ce02d9d"
+        },
+        {
+          "text": "Up to 7 annunciators per system",
+          "id": "6acf7e3909ce68026ce02d9e"
+        },
+        {
+          "text": "Compatible with lush mount collar",
+          "id": "6acf7e3909ce68026ce02d9f"
+        }
+      ],
+      "documents": [
+        {
+          "title": "Data Sheets",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_670448903824c.pdf",
+          "localUrl": "/documents/products/conventional-system/control-panels/conventional-annunciator-fw1885-18-fw1885-48--data-sheets.pdf",
+          "id": "6acf7e3909ce68026ce02da0"
+        },
+        {
+          "title": "Model FW1885-18",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_67093167da2a2.pdf",
+          "localUrl": "/documents/products/conventional-system/control-panels/conventional-annunciator-fw1885-18-fw1885-48--model-fw1885-18.pdf",
+          "id": "6acf7e3909ce68026ce02da1"
+        },
+        {
+          "title": "Model FW1885-48",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_67093176369d9.pdf",
+          "localUrl": "/documents/products/conventional-system/control-panels/conventional-annunciator-fw1885-18-fw1885-48--model-fw1885-48.pdf",
+          "id": "6acf7e3909ce68026ce02da2"
+        }
+      ],
+      "url": "https://fire-watch.co/product/54-conventional-annunciator-fw1885-18-fw1885-48",
+      "legacyId": 54,
+      "id": "6acf72f2b91d89f365ca1a72"
+    },
+    {
+      "createdAt": "2026-10-14T12:17:54.194Z",
+      "updatedAt": "2026-10-14T13:06:01.703Z",
+      "name": "PLUS FW-CP",
+      "partNumber": "FW-CP",
+      "slug": "plus-fw-cp",
+      "category": {
+        "createdAt": "2026-10-14T12:17:54.167Z",
+        "updatedAt": "2026-10-14T13:06:01.650Z",
+        "name": "Conventional System",
+        "slug": "conventional-system",
+        "order": 2,
+        "number": "02",
+        "description": "Reliable fire detection systems designed to provide dependable monitoring and straightforward protection for a wide range of applications.",
+        "image": "/assets/home/productit 2.webp",
+        "isDark": false,
+        "legacyId": 11,
+        "id": "6acf72f2b91d89f365ca1a62"
+      },
+      "subCategory": {
+        "createdAt": "2026-10-14T12:17:54.177Z",
+        "updatedAt": "2026-10-14T13:06:01.660Z",
+        "name": "Control Panels",
+        "slug": "control-panels",
+        "category": {
+          "createdAt": "2026-10-14T12:17:54.167Z",
+          "updatedAt": "2026-10-14T13:06:01.650Z",
+          "name": "Conventional System",
+          "slug": "conventional-system",
+          "order": 2,
+          "number": "02",
+          "description": "Reliable fire detection systems designed to provide dependable monitoring and straightforward protection for a wide range of applications.",
+          "image": "/assets/home/productit 2.webp",
+          "isDark": false,
+          "legacyId": 11,
+          "id": "6acf72f2b91d89f365ca1a62"
+        },
+        "order": 1,
+        "image": "",
+        "url": "https://fire-watch.co/products/20-control-panels",
+        "legacyId": 20,
+        "id": "6acf72f2b91d89f365ca1a66"
+      },
+      "image": "/assets/products/conventional-system/control-panels/plus-fw-cp.webp",
+      "images": [
+        {
+          "src": "https://fire-watch.co/storage/images/pages_banners/pages_banners_12045.png",
+          "alt": "OUR PRODUCT RANGE",
+          "id": "6acf7e3909ce68026ce02da3"
+        },
+        {
+          "src": "https://fire-watch.co/storage/images/Product/images/Product_38686.png",
+          "alt": "PLUS FW-CP",
+          "id": "6acf7e3909ce68026ce02da4"
+        }
+      ],
+      "listingDescription": "The PLUS built-in communicator. With two, four or eight initiating circuits all panels can be extensively configured via a sample front panel operated programming method.",
+      "description": "A single programming method using just 3 front panel buttons allows an extensive list of curation options to be set and reviewed. Single board construction enables easy removal of all electronic parts by removing just two screws, and ample provision of cable entry knockouts simplify installation. 4 Amo notification appliance power and built-in selectable sync protocols provide ample power and control for a wide range of standard notification appliances. The built-in RS485 communications bus provides the facility to connect 4 wire annunciators or ancillary relay boards to provide further indication and control options throughout a premises.",
+      "features": [
+        {
+          "text": "Two, four or eight initiating circuits",
+          "id": "6acf7e3909ce68026ce02da5"
+        },
+        {
+          "text": "Initiating circuits individually curable as Fire, Water Flow or Supervisory",
+          "id": "6acf7e3909ce68026ce02da6"
+        },
+        {
+          "text": "Two 2A notification appliance circuits",
+          "id": "6acf7e3909ce68026ce02da7"
+        },
+        {
+          "text": "Selectable NAC sync protocols",
+          "id": "6acf7e3909ce68026ce02da8"
+        },
+        {
+          "text": "6.5A power supply",
+          "id": "6acf7e3909ce68026ce02da9"
+        },
+        {
+          "text": "Alarm verification selectable by zone",
+          "id": "6acf7e3909ce68026ce02daa"
+        },
+        {
+          "text": "Resettable aux power output rated at 0.3A",
+          "id": "6acf7e3909ce68026ce02dab"
+        },
+        {
+          "text": "Aux power configurable to power off on Fire condition",
+          "id": "6acf7e3909ce68026ce02dac"
+        },
+        {
+          "text": "Fire, trouble and supervisory relays",
+          "id": "6acf7e3909ce68026ce02dad"
+        },
+        {
+          "text": "72 hour standby with 7Ah batteries",
+          "id": "6acf7e3909ce68026ce02dae"
+        },
+        {
+          "text": "Compact enclosure",
+          "id": "6acf7e3909ce68026ce02daf"
+        },
+        {
+          "text": "UL864 listed",
+          "id": "6acf7e3909ce68026ce02db0"
+        }
+      ],
+      "documents": [
+        {
+          "title": "Data Sheets",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_6704feec0eb3b.pdf",
+          "localUrl": "/documents/products/conventional-system/control-panels/plus-fw-cp--data-sheets.pdf",
+          "id": "6acf7e3909ce68026ce02db1"
+        },
+        {
+          "title": "UL Confirmation Letters (All Models)",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_670932a021c56.pdf",
+          "localUrl": "/documents/products/conventional-system/control-panels/plus-fw-cp--ul-confirmation-letters-all-models.pdf",
+          "id": "6acf7e3909ce68026ce02db2"
+        },
+        {
+          "title": "UL Certificate",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_6746367451fc7.pdf",
+          "localUrl": "/documents/products/conventional-system/control-panels/plus-fw-cp--ul-certificate.pdf",
+          "id": "6acf7e3909ce68026ce02db3"
+        }
+      ],
+      "url": "https://fire-watch.co/product/34-plus-fw-cp",
+      "legacyId": 34,
+      "id": "6acf72f2b91d89f365ca1a6b"
+    },
+    {
+      "createdAt": "2026-10-14T12:17:54.143Z",
+      "updatedAt": "2026-10-14T13:06:01.634Z",
+      "name": "UL Open Area Sounder VAD (FW58000-011)",
+      "partNumber": "(FW58000-011)",
+      "slug": "ul-open-area-sounder-vad-fw58000-011",
+      "category": {
+        "createdAt": "2026-10-14T12:17:53.379Z",
+        "updatedAt": "2026-10-14T13:06:00.812Z",
+        "name": "Intelligent system",
+        "slug": "intelligent-system",
+        "order": 1,
+        "number": "01",
+        "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+        "image": "/assets/home/producit 1.webp",
+        "isDark": true,
+        "legacyId": 7,
+        "id": "6acf72f1b91d89f365ca19b2"
+      },
+      "subCategory": {
+        "createdAt": "2026-10-14T12:17:54.127Z",
+        "updatedAt": "2026-10-14T13:06:01.606Z",
+        "name": "Notifications",
+        "slug": "notifications",
+        "category": {
+          "createdAt": "2026-10-14T12:17:53.379Z",
+          "updatedAt": "2026-10-14T13:06:00.812Z",
+          "name": "Intelligent system",
+          "slug": "intelligent-system",
+          "order": 1,
+          "number": "01",
+          "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+          "image": "/assets/home/producit 1.webp",
+          "isDark": true,
+          "legacyId": 7,
+          "id": "6acf72f1b91d89f365ca19b2"
+        },
+        "order": 5,
+        "image": "",
+        "url": "https://fire-watch.co/products/24-notifications",
+        "legacyId": 24,
+        "id": "6acf72f2b91d89f365ca1a56"
+      },
+      "image": "/assets/products/intelligent-system/control-panels/ul-open-area-sounder-vad-fw58000-011.webp",
+      "images": [
+        {
+          "src": "https://fire-watch.co/storage/images/pages_banners/pages_banners_12045.png",
+          "alt": "OUR PRODUCT RANGE",
+          "id": "6acf7e3909ce68026ce02d88"
+        },
+        {
+          "src": "https://fire-watch.co/storage/images/Product/images/Product_29152.png",
+          "alt": "UL Open Area Sounder VAD (FW58000-011)",
+          "id": "6acf7e3909ce68026ce02d89"
+        }
+      ],
+      "listingDescription": "The Fire Watch UL Open-Area Sounder Visual Indicator is an alarm device made up of a sounder, visual indicator and short-circuit isolator. It is used to provide audible and visual warning of fire and is controlled by the fire control panel.",
+      "description": "The Fire Watch UL Open-Area Sounder Visual Indicator offers a selection of 15 customizable evacuation tones, ensuring compliance with local regulations and specific site requirements. In addition to the main evacuation tone, a secondary alert tone can be set for warnings or pre-evacuation alerts. With adjustable sound levels, spanning seven distinct options, the device allows for precise volume control to suit different environments. The unit provides flexibility by enabling both the sounder and visual indicator to operate together or separately, making it adaptable for varied installation needs and ensuring optimal performance across all situations.",
+      "features": [
+        {
+          "text": "15 evacuation tones + 15 secondary or alert tones",
+          "id": "6acf7e3909ce68026ce02d8a"
+        },
+        {
+          "text": "Alarm switching by individual device, of all devices on the loop",
+          "id": "6acf7e3909ce68026ce02d8b"
+        },
+        {
+          "text": "Independent control of sounder and beacon",
+          "id": "6acf7e3909ce68026ce02d8c"
+        },
+        {
+          "text": "Set-up and testing of devices at point of installation",
+          "id": "6acf7e3909ce68026ce02d8d"
+        },
+        {
+          "text": "Isolator status information",
+          "id": "6acf7e3909ce68026ce02d8e"
+        },
+        {
+          "text": "Sounder automatically silences after 20 minutes (optional)",
+          "id": "6acf7e3909ce68026ce02d8f"
+        },
+        {
+          "text": "Class change bell tone",
+          "id": "6acf7e3909ce68026ce02d90"
+        }
+      ],
+      "documents": [
+        {
+          "title": "Data Sheets",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_66fedd1150416.pdf",
+          "localUrl": "/documents/products/intelligent-system/notifications/ul-open-area-sounder-vad-fw58000-011--data-sheets.pdf",
+          "id": "6acf7e3909ce68026ce02d91"
+        },
+        {
+          "title": "UL Confirmation Letters",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_6709322aa719d.pdf",
+          "localUrl": "/documents/products/intelligent-system/notifications/ul-open-area-sounder-vad-fw58000-011--ul-confirmation-letters.pdf",
+          "id": "6acf7e3909ce68026ce02d92"
+        }
+      ],
+      "url": "https://fire-watch.co/product/49-ul-open-area-sounder-vad-fw58000-011",
+      "legacyId": 49,
+      "id": "6acf72f2b91d89f365ca1a5b"
+    },
+    {
+      "createdAt": "2026-10-14T12:17:54.103Z",
+      "updatedAt": "2026-10-14T13:06:01.439Z",
+      "name": "Manual Pull Station (FW-MPS-1T-KL) (FW-MPS-1T-LPA)",
+      "partNumber": "(FW-MPS-1T-LPA)",
+      "slug": "manual-pull-station-fw-mps-1t-kl-fw-mps-1t-lpa",
+      "category": {
+        "createdAt": "2026-10-14T12:17:53.379Z",
+        "updatedAt": "2026-10-14T13:06:00.812Z",
+        "name": "Intelligent system",
+        "slug": "intelligent-system",
+        "order": 1,
+        "number": "01",
+        "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+        "image": "/assets/home/producit 1.webp",
+        "isDark": true,
+        "legacyId": 7,
+        "id": "6acf72f1b91d89f365ca19b2"
+      },
+      "subCategory": {
+        "createdAt": "2026-10-14T12:17:54.025Z",
+        "updatedAt": "2026-10-14T13:06:01.421Z",
+        "name": "Manual Pull Stations",
+        "slug": "manual-pull-stations",
+        "category": {
+          "createdAt": "2026-10-14T12:17:53.379Z",
+          "updatedAt": "2026-10-14T13:06:00.812Z",
+          "name": "Intelligent system",
+          "slug": "intelligent-system",
+          "order": 1,
+          "number": "01",
+          "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+          "image": "/assets/home/producit 1.webp",
+          "isDark": true,
+          "legacyId": 7,
+          "id": "6acf72f1b91d89f365ca19b2"
+        },
+        "order": 4,
+        "image": "",
+        "url": "https://fire-watch.co/products/23-manual-pull-stations",
+        "legacyId": 23,
+        "id": "6acf72f2b91d89f365ca1a3c"
+      },
+      "image": "/assets/products/intelligent-system/manual-pull-stations/manual-pull-station-fw-mps-1t-kl-fw-mps-1t-lpa.webp",
+      "images": [
+        {
+          "src": "https://fire-watch.co/storage/images/pages_banners/pages_banners_12045.png",
+          "alt": "OUR PRODUCT RANGE",
+          "id": "6acf7e3909ce68026ce02d6c"
+        },
+        {
+          "src": "https://fire-watch.co/storage/images/Product/images/Product_93488.png",
+          "alt": "Manual Pull Station (FW-MPS-1T-KL) (FW-MPS-1T-LPA)",
+          "id": "6acf7e3909ce68026ce02d6d"
+        }
+      ],
+      "listingDescription": "The Fire Watch manual pull station is a high quality non toxic die-cast manual pull station. Low profile design and smooth edges offer an attractive yet functional design. All components are powder coated or have plated surfaces to inhibit corrosion. A Single-Pole Single-Throw (SPST) switch rated for 10 amps @ 125 VAC provides consistent and reliable operation.",
+      "description": "The Fire Watch manual pull station is a robust, high-quality, die-cast unit designed for durability and reliability in fire safety systems. Featuring a low-profile design with smooth, clean edges, it combines aesthetics with functionality, making it suitable for a variety of installations. Each component is either powder-coated or plated to provide superior corrosion resistance, ensuring longevity in both indoor and outdoor environments. The pull station operates with a Single-Pole Single-Throw (SPST) switch rated at 10 amps @ 125 VAC, delivering consistent, reliable performance for effective fire alarm activation when needed.",
+      "features": [
+        {
+          "text": "Rugged Die-Cast Design",
+          "id": "6acf7e3909ce68026ce02d6e"
+        },
+        {
+          "text": "Single-Gang Mounting",
+          "id": "6acf7e3909ce68026ce02d6f"
+        },
+        {
+          "text": "14 GA Plated Steel Backplate",
+          "id": "6acf7e3909ce68026ce02d70"
+        },
+        {
+          "text": "Single- and Dual-Action (Lift and Pull) Models",
+          "id": "6acf7e3909ce68026ce02d71"
+        },
+        {
+          "text": "Operating Temperature: -40°F to 150°F, 85% RH",
+          "id": "6acf7e3909ce68026ce02d72"
+        },
+        {
+          "text": "14 to 22 AWG Wiring Terminals",
+          "id": "6acf7e3909ce68026ce02d73"
+        },
+        {
+          "text": "Manufactured in the USA",
+          "id": "6acf7e3909ce68026ce02d74"
+        }
+      ],
+      "documents": [
+        {
+          "title": "Data Sheets",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_66fedda9d93e7.pdf",
+          "localUrl": "/documents/products/intelligent-system/manual-pull-stations/manual-pull-station-fw-mps-1t-kl-fw-mps-1t-lpa--data-sheets.pdf",
+          "id": "6acf7e3909ce68026ce02d75"
+        }
+      ],
+      "url": "https://fire-watch.co/product/50-manual-pull-station-fw-mps-1t-kl-fw-mps-1t-lpa",
+      "legacyId": 50,
+      "id": "6acf72f2b91d89f365ca1a4f"
+    },
+    {
+      "createdAt": "2026-10-14T12:17:54.072Z",
+      "updatedAt": "2026-10-14T13:06:01.468Z",
+      "name": "UL Manal Pull Station Backbox",
+      "partNumber": "",
+      "slug": "ul-manal-pull-station-backbox",
+      "category": {
+        "createdAt": "2026-10-14T12:17:53.379Z",
+        "updatedAt": "2026-10-14T13:06:00.812Z",
+        "name": "Intelligent system",
+        "slug": "intelligent-system",
+        "order": 1,
+        "number": "01",
+        "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+        "image": "/assets/home/producit 1.webp",
+        "isDark": true,
+        "legacyId": 7,
+        "id": "6acf72f1b91d89f365ca19b2"
+      },
+      "subCategory": {
+        "createdAt": "2026-10-14T12:17:54.025Z",
+        "updatedAt": "2026-10-14T13:06:01.421Z",
+        "name": "Manual Pull Stations",
+        "slug": "manual-pull-stations",
+        "category": {
+          "createdAt": "2026-10-14T12:17:53.379Z",
+          "updatedAt": "2026-10-14T13:06:00.812Z",
+          "name": "Intelligent system",
+          "slug": "intelligent-system",
+          "order": 1,
+          "number": "01",
+          "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+          "image": "/assets/home/producit 1.webp",
+          "isDark": true,
+          "legacyId": 7,
+          "id": "6acf72f1b91d89f365ca19b2"
+        },
+        "order": 4,
+        "image": "",
+        "url": "https://fire-watch.co/products/23-manual-pull-stations",
+        "legacyId": 23,
+        "id": "6acf72f2b91d89f365ca1a3c"
+      },
+      "image": "/assets/products/intelligent-system/manual-pull-stations/ul-manal-pull-station-backbox.webp",
+      "images": [
+        {
+          "src": "https://fire-watch.co/storage/images/pages_banners/pages_banners_12045.png",
+          "alt": "OUR PRODUCT RANGE",
+          "id": "6acf7e3909ce68026ce02d76"
+        },
+        {
+          "src": "https://fire-watch.co/storage/images/Product/images/Product_28727.png",
+          "alt": "UL Manal Pull Station Backbox",
+          "id": "6acf7e3909ce68026ce02d77"
+        }
+      ],
+      "listingDescription": "The FW Manual Pull Station Backbox is used to allow surface mounting of the FW UL Manual Pull Station",
+      "description": "The FW Manual Pull Station Backbox is designed to facilitate the surface mounting of the FW UL Manual Pull Station. This durable backbox ensures secure installation and provides a convenient solution for mounting in areas where flush installation isn't possible. Ideal for enhancing accessibility and compliance in fire safety systems.",
+      "features": [
+        {
+          "text": "Color: Red",
+          "id": "6acf7e3909ce68026ce02d78"
+        },
+        {
+          "text": "Weight: 88g",
+          "id": "6acf7e3909ce68026ce02d79"
+        },
+        {
+          "text": "Length: 5.51” (140 mm)",
+          "id": "6acf7e3909ce68026ce02d7a"
+        },
+        {
+          "text": "Width: 4.25” (10 mm)",
+          "id": "6acf7e3909ce68026ce02d7b"
+        },
+        {
+          "text": "Depth: 1.77” (45 mm)",
+          "id": "6acf7e3909ce68026ce02d7c"
+        },
+        {
+          "text": "Warranty: 10 Years",
+          "id": "6acf7e3909ce68026ce02d7d"
+        }
+      ],
+      "documents": [
+        {
+          "title": "Data Sheets",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_67018a53b8b86.pdf",
+          "localUrl": "/documents/products/intelligent-system/manual-pull-stations/ul-manal-pull-station-backbox--data-sheets.pdf",
+          "id": "6acf7e3909ce68026ce02d7e"
+        }
+      ],
+      "url": "https://fire-watch.co/product/48-ul-manal-pull-station-backbox",
+      "legacyId": 48,
+      "id": "6acf72f2b91d89f365ca1a48"
+    },
+    {
+      "createdAt": "2026-10-14T12:17:54.042Z",
+      "updatedAt": "2026-10-14T13:06:01.548Z",
+      "name": "Dual Action Manual Call Point (FW56000-005)",
+      "partNumber": "(FW56000-005)",
+      "slug": "dual-action-manual-call-point-fw56000-005",
+      "category": {
+        "createdAt": "2026-10-14T12:17:53.379Z",
+        "updatedAt": "2026-10-14T13:06:00.812Z",
+        "name": "Intelligent system",
+        "slug": "intelligent-system",
+        "order": 1,
+        "number": "01",
+        "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+        "image": "/assets/home/producit 1.webp",
+        "isDark": true,
+        "legacyId": 7,
+        "id": "6acf72f1b91d89f365ca19b2"
+      },
+      "subCategory": {
+        "createdAt": "2026-10-14T12:17:54.025Z",
+        "updatedAt": "2026-10-14T13:06:01.421Z",
+        "name": "Manual Pull Stations",
+        "slug": "manual-pull-stations",
+        "category": {
+          "createdAt": "2026-10-14T12:17:53.379Z",
+          "updatedAt": "2026-10-14T13:06:00.812Z",
+          "name": "Intelligent system",
+          "slug": "intelligent-system",
+          "order": 1,
+          "number": "01",
+          "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+          "image": "/assets/home/producit 1.webp",
+          "isDark": true,
+          "legacyId": 7,
+          "id": "6acf72f1b91d89f365ca19b2"
+        },
+        "order": 4,
+        "image": "",
+        "url": "https://fire-watch.co/products/23-manual-pull-stations",
+        "legacyId": 23,
+        "id": "6acf72f2b91d89f365ca1a3c"
+      },
+      "image": "/assets/products/intelligent-system/control-panels/dual-action-manual-call-point-fw56000-005.webp",
+      "images": [
+        {
+          "src": "https://fire-watch.co/storage/images/pages_banners/pages_banners_12045.png",
+          "alt": "OUR PRODUCT RANGE",
+          "id": "6acf7e3909ce68026ce02d7f"
+        },
+        {
+          "src": "https://fire-watch.co/storage/images/Product/images/Product_25180.png",
+          "alt": "Dual Action Manual Call Point (FW56000-005)",
+          "id": "6acf7e3909ce68026ce02d80"
+        }
+      ],
+      "listingDescription": "The FW Dual-Action Addressable Manual Pull Station features a translucent plastic panel at the center enabling visibility of an internal LED that indicates polling and alarm status For indoor use only.",
+      "description": "The address of each pull station is set at the commissioning stage by means of a seven-segment DIP-switch. Pushing in and then pulling down on the handle causes it to latch in the down activated position Once activated the yellow activated lag appears at the bottom of the panel station face The pull station is reset by inserting and turning the reset key into the top of the unit This opens the door of the pull station allowing the handle to return to the normal position Closing the door automatically resets the switch.",
+      "features": [
+        {
+          "text": "Visible LED indicates polling and alarm status",
+          "id": "6acf7e3909ce68026ce02d81"
+        },
+        {
+          "text": "Key lock, easily reset",
+          "id": "6acf7e3909ce68026ce02d82"
+        },
+        {
+          "text": "Lightweight polycarbonate housing",
+          "id": "6acf7e3909ce68026ce02d83"
+        },
+        {
+          "text": "Optional backbox",
+          "id": "6acf7e3909ce68026ce02d84"
+        }
+      ],
+      "documents": [
+        {
+          "title": "Data Sheets",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_66fedd57693ea.pdf",
+          "localUrl": "/documents/products/intelligent-system/manual-pull-stations/dual-action-manual-call-point-fw56000-005--data-sheets.pdf",
+          "id": "6acf7e3909ce68026ce02d85"
+        },
+        {
+          "title": "UL Confirmation Letters",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_6709320a52e86.pdf",
+          "localUrl": "/documents/products/intelligent-system/manual-pull-stations/dual-action-manual-call-point-fw56000-005--ul-confirmation-letters.pdf",
+          "id": "6acf7e3909ce68026ce02d86"
+        },
+        {
+          "title": "UL Certificate",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_674639b44b49a.pdf",
+          "localUrl": "/documents/products/intelligent-system/manual-pull-stations/dual-action-manual-call-point-fw56000-005--ul-certificate.pdf",
+          "id": "6acf7e3909ce68026ce02d87"
+        }
+      ],
+      "url": "https://fire-watch.co/product/47-dual-action-manual-call-point-fw56000-005",
+      "legacyId": 47,
+      "id": "6acf72f2b91d89f365ca1a41"
+    },
+    {
+      "createdAt": "2026-10-14T12:17:54.000Z",
+      "updatedAt": "2026-10-14T13:06:01.226Z",
+      "name": "Mini Monitor Module (FW705-600)",
+      "partNumber": "(FW705-600)",
+      "slug": "mini-monitor-module-fw705-600",
+      "category": {
+        "createdAt": "2026-10-14T12:17:53.379Z",
+        "updatedAt": "2026-10-14T13:06:00.812Z",
+        "name": "Intelligent system",
+        "slug": "intelligent-system",
+        "order": 1,
+        "number": "01",
+        "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+        "image": "/assets/home/producit 1.webp",
+        "isDark": true,
+        "legacyId": 7,
+        "id": "6acf72f1b91d89f365ca19b2"
+      },
+      "subCategory": {
+        "createdAt": "2026-10-14T12:17:53.801Z",
+        "updatedAt": "2026-10-14T13:06:01.205Z",
+        "name": "Modules",
+        "slug": "modules",
+        "category": {
+          "createdAt": "2026-10-14T12:17:53.379Z",
+          "updatedAt": "2026-10-14T13:06:00.812Z",
+          "name": "Intelligent system",
+          "slug": "intelligent-system",
+          "order": 1,
+          "number": "01",
+          "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+          "image": "/assets/home/producit 1.webp",
+          "isDark": true,
+          "legacyId": 7,
+          "id": "6acf72f1b91d89f365ca19b2"
+        },
+        "order": 3,
+        "image": "",
+        "url": "https://fire-watch.co/products/22-modules",
+        "legacyId": 22,
+        "id": "6acf72f1b91d89f365ca1a06"
+      },
+      "image": "/assets/products/intelligent-system/modules/mini-monitor-module-fw705-600.webp",
+      "images": [
+        {
+          "src": "https://fire-watch.co/storage/images/pages_banners/pages_banners_12045.png",
+          "alt": "OUR PRODUCT RANGE",
+          "id": "6acf7e3909ce68026ce02d32"
+        },
+        {
+          "src": "https://fire-watch.co/storage/images/Product/images/Product_19570.png",
+          "alt": "Mini Monitor Module (FW705-600)",
+          "id": "6acf7e3909ce68026ce02d33"
+        }
+      ],
+      "listingDescription": "The FW Mini Monitor Module is a loop-powered device that provides a monitored input circuit for connection to switches The module is supplied in a small housing designed to it into an electrical box or to be DIN-rail mounted The Mini Monitor Module has an optional priority interrupt function providing a faster response to input activations",
+      "description": "The FW Mini Monitor Module is a loop-powered device that offers a monitored input circuit for easy connection to switches. Housed in a compact design, it fits conveniently into an electrical box or can be DIN-rail mounted. With an optional priority interrupt function, this module ensures faster response to input activations, making it an efficient and space-saving solution for fire safety systems.",
+      "features": [
+        {
+          "text": "Three color LEDs",
+          "id": "6acf7e3909ce68026ce02d34"
+        },
+        {
+          "text": "Selectable Interrupt Non-Interrupt status",
+          "id": "6acf7e3909ce68026ce02d35"
+        }
+      ],
+      "documents": [
+        {
+          "title": "Data Sheets",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_67045328afb24.pdf",
+          "localUrl": "/documents/products/intelligent-system/modules/mini-monitor-module-fw705-600--data-sheets.pdf",
+          "id": "6acf7e3909ce68026ce02d36"
+        }
+      ],
+      "url": "https://fire-watch.co/product/46-mini-monitor-module-fw705-600",
+      "legacyId": 46,
+      "id": "6acf72f2b91d89f365ca1a35"
+    },
+    {
+      "createdAt": "2026-10-14T12:17:53.972Z",
+      "updatedAt": "2026-10-14T13:06:01.256Z",
+      "name": "UL Mini Monitor Module (FW705-600)",
+      "partNumber": "(FW705-600)",
+      "slug": "ul-mini-monitor-module-fw705-600",
+      "category": {
+        "createdAt": "2026-10-14T12:17:53.379Z",
+        "updatedAt": "2026-10-14T13:06:00.812Z",
+        "name": "Intelligent system",
+        "slug": "intelligent-system",
+        "order": 1,
+        "number": "01",
+        "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+        "image": "/assets/home/producit 1.webp",
+        "isDark": true,
+        "legacyId": 7,
+        "id": "6acf72f1b91d89f365ca19b2"
+      },
+      "subCategory": {
+        "createdAt": "2026-10-14T12:17:53.801Z",
+        "updatedAt": "2026-10-14T13:06:01.205Z",
+        "name": "Modules",
+        "slug": "modules",
+        "category": {
+          "createdAt": "2026-10-14T12:17:53.379Z",
+          "updatedAt": "2026-10-14T13:06:00.812Z",
+          "name": "Intelligent system",
+          "slug": "intelligent-system",
+          "order": 1,
+          "number": "01",
+          "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+          "image": "/assets/home/producit 1.webp",
+          "isDark": true,
+          "legacyId": 7,
+          "id": "6acf72f1b91d89f365ca19b2"
+        },
+        "order": 3,
+        "image": "",
+        "url": "https://fire-watch.co/products/22-modules",
+        "legacyId": 22,
+        "id": "6acf72f1b91d89f365ca1a06"
+      },
+      "image": "/assets/products/intelligent-system/modules/ul-mini-monitor-module-fw705-600.webp",
+      "images": [
+        {
+          "src": "https://fire-watch.co/storage/images/pages_banners/pages_banners_12045.png",
+          "alt": "OUR PRODUCT RANGE",
+          "id": "6acf7e3909ce68026ce02d37"
+        },
+        {
+          "src": "https://fire-watch.co/storage/images/Product/images/Product_47427.png",
+          "alt": "UL Mini Monitor Module (FW705-600)",
+          "id": "6acf7e3909ce68026ce02d38"
+        }
+      ],
+      "listingDescription": "The Mini Input Monitor Module is a loop-powered device that incorporates a monitored input circuit for connection to remote switches. For indoor use only",
+      "description": "The FW Mini Input Monitor Module is a loop-powered device with a monitored input circuit designed for connection to remote switches. Ideal for indoor use, this compact module provides dependable monitoring while conserving space, making it a perfect choice for streamlined fire safety installations in smaller or confined areas.",
+      "features": [
+        {
+          "text": "Built-in isolator and visible LED",
+          "id": "6acf7e3909ce68026ce02d39"
+        },
+        {
+          "text": "Loop Powered",
+          "id": "6acf7e3909ce68026ce02d3a"
+        },
+        {
+          "text": "Fits into equipment that has limited space",
+          "id": "6acf7e3909ce68026ce02d3b"
+        },
+        {
+          "text": "Ground Fault Detection",
+          "id": "6acf7e3909ce68026ce02d3c"
+        },
+        {
+          "text": "Selectable Interrupt Priority for fast response",
+          "id": "6acf7e3909ce68026ce02d3d"
+        },
+        {
+          "text": "Improved design for ease of mounting",
+          "id": "6acf7e3909ce68026ce02d3e"
+        }
+      ],
+      "documents": [
+        {
+          "title": "Data Sheets",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_670453db87966.pdf",
+          "localUrl": "/documents/products/intelligent-system/modules/ul-mini-monitor-module-fw705-600--data-sheets.pdf",
+          "id": "6acf7e3909ce68026ce02d3f"
+        }
+      ],
+      "url": "https://fire-watch.co/product/44-ul-mini-monitor-module-fw705-600",
+      "legacyId": 44,
+      "id": "6acf72f1b91d89f365ca1a2e"
+    },
+    {
+      "createdAt": "2026-10-14T12:17:53.939Z",
+      "updatedAt": "2026-10-14T13:06:01.289Z",
+      "name": "UL Dual Input Monitor Module (FW4705-720)",
+      "partNumber": "(FW4705-720)",
+      "slug": "ul-dual-input-monitor-module-fw4705-720",
+      "category": {
+        "createdAt": "2026-10-14T12:17:53.379Z",
+        "updatedAt": "2026-10-14T13:06:00.812Z",
+        "name": "Intelligent system",
+        "slug": "intelligent-system",
+        "order": 1,
+        "number": "01",
+        "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+        "image": "/assets/home/producit 1.webp",
+        "isDark": true,
+        "legacyId": 7,
+        "id": "6acf72f1b91d89f365ca19b2"
+      },
+      "subCategory": {
+        "createdAt": "2026-10-14T12:17:53.801Z",
+        "updatedAt": "2026-10-14T13:06:01.205Z",
+        "name": "Modules",
+        "slug": "modules",
+        "category": {
+          "createdAt": "2026-10-14T12:17:53.379Z",
+          "updatedAt": "2026-10-14T13:06:00.812Z",
+          "name": "Intelligent system",
+          "slug": "intelligent-system",
+          "order": 1,
+          "number": "01",
+          "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+          "image": "/assets/home/producit 1.webp",
+          "isDark": true,
+          "legacyId": 7,
+          "id": "6acf72f1b91d89f365ca19b2"
+        },
+        "order": 3,
+        "image": "",
+        "url": "https://fire-watch.co/products/22-modules",
+        "legacyId": 22,
+        "id": "6acf72f1b91d89f365ca1a06"
+      },
+      "image": "/assets/products/intelligent-system/modules/ul-dual-input-monitor-module-fw4705-720.webp",
+      "images": [
+        {
+          "src": "https://fire-watch.co/storage/images/pages_banners/pages_banners_12045.png",
+          "alt": "OUR PRODUCT RANGE",
+          "id": "6acf7e3909ce68026ce02d40"
+        },
+        {
+          "src": "https://fire-watch.co/storage/images/Product/images/Product_44659.png",
+          "alt": "UL Dual Input Monitor Module (FW4705-720)",
+          "id": "6acf7e3909ce68026ce02d41"
+        }
+      ],
+      "listingDescription": "The Dual Input Monitor Module is a loop-powered device that incorporates dual monitored input circuits for connection to remote switches For indoor use only",
+      "description": "The FW Dual Input Monitor Module is a loop-powered device featuring dual monitored input circuits, designed for seamless connection to remote switches. Tailored for indoor use, this module enhances fire safety systems by providing reliable monitoring of two input sources. Its dual-input design ensures efficient integration into complex fire detection setups, delivering dependable performance in critical situations.",
+      "features": [
+        {
+          "text": "Built-in isolator and visible LED",
+          "id": "6acf7e3909ce68026ce02d42"
+        },
+        {
+          "text": "Loop Powered",
+          "id": "6acf7e3909ce68026ce02d43"
+        },
+        {
+          "text": "Improved design for ease of wiring",
+          "id": "6acf7e3909ce68026ce02d44"
+        },
+        {
+          "text": "Ground Fault Detection",
+          "id": "6acf7e3909ce68026ce02d45"
+        },
+        {
+          "text": "Selectable Interrupt Priority for fast response",
+          "id": "6acf7e3909ce68026ce02d46"
+        }
+      ],
+      "documents": [
+        {
+          "title": "Data Sheets",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_66fedcd1b84c4.pdf",
+          "localUrl": "/documents/products/intelligent-system/modules/ul-dual-input-monitor-module-fw4705-720--data-sheets.pdf",
+          "id": "6acf7e3909ce68026ce02d47"
+        },
+        {
+          "title": "UL Confirmation Letters",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_670930b623157.pdf",
+          "localUrl": "/documents/products/intelligent-system/modules/ul-dual-input-monitor-module-fw4705-720--ul-confirmation-letters.pdf",
+          "id": "6acf7e3909ce68026ce02d48"
+        }
+      ],
+      "url": "https://fire-watch.co/product/43-ul-dual-input-monitor-module-fw4705-720",
+      "legacyId": 43,
+      "id": "6acf72f1b91d89f365ca1a27"
+    },
+    {
+      "createdAt": "2026-10-14T12:17:53.908Z",
+      "updatedAt": "2026-10-14T13:06:01.319Z",
+      "name": "UL Input Monitor Module (FW4705-700)",
+      "partNumber": "(FW4705-700)",
+      "slug": "ul-input-monitor-module-fw4705-700",
+      "category": {
+        "createdAt": "2026-10-14T12:17:53.379Z",
+        "updatedAt": "2026-10-14T13:06:00.812Z",
+        "name": "Intelligent system",
+        "slug": "intelligent-system",
+        "order": 1,
+        "number": "01",
+        "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+        "image": "/assets/home/producit 1.webp",
+        "isDark": true,
+        "legacyId": 7,
+        "id": "6acf72f1b91d89f365ca19b2"
+      },
+      "subCategory": {
+        "createdAt": "2026-10-14T12:17:53.801Z",
+        "updatedAt": "2026-10-14T13:06:01.205Z",
+        "name": "Modules",
+        "slug": "modules",
+        "category": {
+          "createdAt": "2026-10-14T12:17:53.379Z",
+          "updatedAt": "2026-10-14T13:06:00.812Z",
+          "name": "Intelligent system",
+          "slug": "intelligent-system",
+          "order": 1,
+          "number": "01",
+          "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+          "image": "/assets/home/producit 1.webp",
+          "isDark": true,
+          "legacyId": 7,
+          "id": "6acf72f1b91d89f365ca19b2"
+        },
+        "order": 3,
+        "image": "",
+        "url": "https://fire-watch.co/products/22-modules",
+        "legacyId": 22,
+        "id": "6acf72f1b91d89f365ca1a06"
+      },
+      "image": "/assets/products/intelligent-system/modules/ul-input-monitor-module-fw4705-700.webp",
+      "images": [
+        {
+          "src": "https://fire-watch.co/storage/images/pages_banners/pages_banners_12045.png",
+          "alt": "OUR PRODUCT RANGE",
+          "id": "6acf7e3909ce68026ce02d49"
+        },
+        {
+          "src": "https://fire-watch.co/storage/images/Product/images/Product_17405.png",
+          "alt": "UL Input Monitor Module (FW4705-700)",
+          "id": "6acf7e3909ce68026ce02d4a"
+        }
+      ],
+      "listingDescription": "The Input Monitor Module is a loop-powered device that incorporates a monitored input circuit for connection to remote switches For indoor use only",
+      "description": "The FW Input Monitor Module is a loop-powered device that features a monitored input circuit, designed for reliable connection to remote switches in fire safety systems. Engineered specifically for indoor use, this module ensures accurate monitoring of system inputs, providing dependable integration into various fire detection and safety setups. Its design prioritizes consistent performance, making it an essential component for effective fire safety management.",
+      "features": [
+        {
+          "text": "Built-in isolator and visible LED",
+          "id": "6acf7e3909ce68026ce02d4b"
+        },
+        {
+          "text": "Loop Powered",
+          "id": "6acf7e3909ce68026ce02d4c"
+        },
+        {
+          "text": "Improved design for ease of wiring",
+          "id": "6acf7e3909ce68026ce02d4d"
+        },
+        {
+          "text": "Ground Fault Detection",
+          "id": "6acf7e3909ce68026ce02d4e"
+        },
+        {
+          "text": "Selectable Interrupt Priority for fast response",
+          "id": "6acf7e3909ce68026ce02d4f"
+        }
+      ],
+      "documents": [
+        {
+          "title": "Data Sheets",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_66fedbeb48ae6.pdf",
+          "localUrl": "/documents/products/intelligent-system/modules/ul-input-monitor-module-fw4705-700--data-sheets.pdf",
+          "id": "6acf7e3909ce68026ce02d50"
+        },
+        {
+          "title": "UL Confirmation Letters",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_670930cdcd29c.pdf",
+          "localUrl": "/documents/products/intelligent-system/modules/ul-input-monitor-module-fw4705-700--ul-confirmation-letters.pdf",
+          "id": "6acf7e3909ce68026ce02d51"
+        }
+      ],
+      "url": "https://fire-watch.co/product/42-ul-input-monitor-module-fw4705-700",
+      "legacyId": 42,
+      "id": "6acf72f1b91d89f365ca1a20"
+    },
+    {
+      "createdAt": "2026-10-14T12:17:53.883Z",
+      "updatedAt": "2026-10-14T13:06:01.344Z",
+      "name": "UL Relay Output Module (FW4705-701)",
+      "partNumber": "(FW4705-701)",
+      "slug": "ul-relay-output-module-fw4705-701",
+      "category": {
+        "createdAt": "2026-10-14T12:17:53.379Z",
+        "updatedAt": "2026-10-14T13:06:00.812Z",
+        "name": "Intelligent system",
+        "slug": "intelligent-system",
+        "order": 1,
+        "number": "01",
+        "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+        "image": "/assets/home/producit 1.webp",
+        "isDark": true,
+        "legacyId": 7,
+        "id": "6acf72f1b91d89f365ca19b2"
+      },
+      "subCategory": {
+        "createdAt": "2026-10-14T12:17:53.801Z",
+        "updatedAt": "2026-10-14T13:06:01.205Z",
+        "name": "Modules",
+        "slug": "modules",
+        "category": {
+          "createdAt": "2026-10-14T12:17:53.379Z",
+          "updatedAt": "2026-10-14T13:06:00.812Z",
+          "name": "Intelligent system",
+          "slug": "intelligent-system",
+          "order": 1,
+          "number": "01",
+          "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+          "image": "/assets/home/producit 1.webp",
+          "isDark": true,
+          "legacyId": 7,
+          "id": "6acf72f1b91d89f365ca19b2"
+        },
+        "order": 3,
+        "image": "",
+        "url": "https://fire-watch.co/products/22-modules",
+        "legacyId": 22,
+        "id": "6acf72f1b91d89f365ca1a06"
+      },
+      "image": "/assets/products/intelligent-system/modules/ul-relay-output-module-fw4705-701.webp",
+      "images": [
+        {
+          "src": "https://fire-watch.co/storage/images/pages_banners/pages_banners_12045.png",
+          "alt": "OUR PRODUCT RANGE",
+          "id": "6acf7e3909ce68026ce02d52"
+        },
+        {
+          "src": "https://fire-watch.co/storage/images/Product/images/Product_15635.png",
+          "alt": "UL Relay Output Module (FW4705-701)",
+          "id": "6acf7e3909ce68026ce02d53"
+        }
+      ],
+      "listingDescription": "The FW Relay Output Module is a loop-powered device that incorporates a VAC-rated dry contact output The module can be used outdoors if mounted in a suitable weatherproof enclosure",
+      "description": "The FW Relay Output Module is a loop-powered device designed to deliver dependable control in various fire safety systems. It features a VAC-rated dry contact output, making it ideal for managing external devices like alarms or notifications. For added versatility, the module can be safely installed outdoors when housed in a suitable weatherproof enclosure, ensuring reliable performance even in harsh environmental conditions. This makes the FW Relay Output Module an excellent choice for both indoor and outdoor fire safety applications, providing flexible and robust system control.",
+      "features": [
+        {
+          "text": "Built-in isolator and visible LED",
+          "id": "6acf7e3909ce68026ce02d54"
+        },
+        {
+          "text": "Loop Powered",
+          "id": "6acf7e3909ce68026ce02d55"
+        },
+        {
+          "text": "Improved design for ease of wiring",
+          "id": "6acf7e3909ce68026ce02d56"
+        }
+      ],
+      "documents": [
+        {
+          "title": "Data Sheets",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_66fedc8155b17.pdf",
+          "localUrl": "/documents/products/intelligent-system/modules/ul-relay-output-module-fw4705-701--data-sheets.pdf",
+          "id": "6acf7e3909ce68026ce02d57"
+        },
+        {
+          "title": "UL Confirmation Letters",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_670930e9d601f.pdf",
+          "localUrl": "/documents/products/intelligent-system/modules/ul-relay-output-module-fw4705-701--ul-confirmation-letters.pdf",
+          "id": "6acf7e3909ce68026ce02d58"
+        }
+      ],
+      "url": "https://fire-watch.co/product/41-ul-relay-output-module-fw4705-701",
+      "legacyId": 41,
+      "id": "6acf72f1b91d89f365ca1a19"
+    },
+    {
+      "createdAt": "2026-10-14T12:17:53.853Z",
+      "updatedAt": "2026-10-14T13:06:01.372Z",
+      "name": "UL Input/Output Module (FW4705-703)",
+      "partNumber": "(FW4705-703)",
+      "slug": "ul-input-output-module-fw4705-703",
+      "category": {
+        "createdAt": "2026-10-14T12:17:53.379Z",
+        "updatedAt": "2026-10-14T13:06:00.812Z",
+        "name": "Intelligent system",
+        "slug": "intelligent-system",
+        "order": 1,
+        "number": "01",
+        "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+        "image": "/assets/home/producit 1.webp",
+        "isDark": true,
+        "legacyId": 7,
+        "id": "6acf72f1b91d89f365ca19b2"
+      },
+      "subCategory": {
+        "createdAt": "2026-10-14T12:17:53.801Z",
+        "updatedAt": "2026-10-14T13:06:01.205Z",
+        "name": "Modules",
+        "slug": "modules",
+        "category": {
+          "createdAt": "2026-10-14T12:17:53.379Z",
+          "updatedAt": "2026-10-14T13:06:00.812Z",
+          "name": "Intelligent system",
+          "slug": "intelligent-system",
+          "order": 1,
+          "number": "01",
+          "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+          "image": "/assets/home/producit 1.webp",
+          "isDark": true,
+          "legacyId": 7,
+          "id": "6acf72f1b91d89f365ca19b2"
+        },
+        "order": 3,
+        "image": "",
+        "url": "https://fire-watch.co/products/22-modules",
+        "legacyId": 22,
+        "id": "6acf72f1b91d89f365ca1a06"
+      },
+      "image": "/assets/products/intelligent-system/modules/ul-input-output-module-fw4705-703.webp",
+      "images": [
+        {
+          "src": "https://fire-watch.co/storage/images/pages_banners/pages_banners_12045.png",
+          "alt": "OUR PRODUCT RANGE",
+          "id": "6acf7e3909ce68026ce02d59"
+        },
+        {
+          "src": "https://fire-watch.co/storage/images/Product/images/Product_27583.png",
+          "alt": "UL Input/Output Module (FW4705-703)",
+          "id": "6acf7e3909ce68026ce02d5a"
+        }
+      ],
+      "listingDescription": "The FW Input Output Module is a loop-powered device that combines a monitored input circuit for connection to remote switches, and a volt-rated dry-contact relay output.",
+      "description": "The FW Input/Output Module is a versatile, loop-powered device designed to streamline fire safety operations. It features a monitored input circuit, allowing for seamless connection to remote switches, ensuring that all critical points in your fire alarm system are continuously monitored. Additionally, the module comes equipped with a volt-rated dry-contact relay output, providing reliable control over external devices. This combination of input monitoring and output control makes the FW Input/Output Module an essential component for enhancing fire safety system performance, ensuring both efficient monitoring and quick responses in emergency situations.",
+      "features": [
+        {
+          "text": "Built-in isolator and visible LED",
+          "id": "6acf7e3909ce68026ce02d5b"
+        },
+        {
+          "text": "Loop Powered",
+          "id": "6acf7e3909ce68026ce02d5c"
+        },
+        {
+          "text": "Ground Fault detection",
+          "id": "6acf7e3909ce68026ce02d5d"
+        },
+        {
+          "text": "Improved design for ease of wiring",
+          "id": "6acf7e3909ce68026ce02d5e"
+        }
+      ],
+      "documents": [
+        {
+          "title": "Data Sheets",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_66fedca30dce9.pdf",
+          "localUrl": "/documents/products/intelligent-system/modules/ul-input-output-module-fw4705-703--data-sheets.pdf",
+          "id": "6acf7e3909ce68026ce02d5f"
+        },
+        {
+          "title": "UL Confirmation Letters",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_6709310518261.pdf",
+          "localUrl": "/documents/products/intelligent-system/modules/ul-input-output-module-fw4705-703--ul-confirmation-letters.pdf",
+          "id": "6acf7e3909ce68026ce02d60"
+        },
+        {
+          "title": "UL Certificate",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_67463839830ee.pdf",
+          "localUrl": "/documents/products/intelligent-system/modules/ul-input-output-module-fw4705-703--ul-certificate.pdf",
+          "id": "6acf7e3909ce68026ce02d61"
+        }
+      ],
+      "url": "https://fire-watch.co/product/40-ul-inputoutput-module-fw4705-703",
+      "legacyId": 40,
+      "id": "6acf72f1b91d89f365ca1a12"
+    },
+    {
+      "createdAt": "2026-10-14T12:17:53.817Z",
+      "updatedAt": "2026-10-14T13:06:01.396Z",
+      "name": "UL NAC Module (FW4705-706)",
+      "partNumber": "(FW4705-706)",
+      "slug": "ul-nac-module-fw4705-706",
+      "category": {
+        "createdAt": "2026-10-14T12:17:53.379Z",
+        "updatedAt": "2026-10-14T13:06:00.812Z",
+        "name": "Intelligent system",
+        "slug": "intelligent-system",
+        "order": 1,
+        "number": "01",
+        "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+        "image": "/assets/home/producit 1.webp",
+        "isDark": true,
+        "legacyId": 7,
+        "id": "6acf72f1b91d89f365ca19b2"
+      },
+      "subCategory": {
+        "createdAt": "2026-10-14T12:17:53.801Z",
+        "updatedAt": "2026-10-14T13:06:01.205Z",
+        "name": "Modules",
+        "slug": "modules",
+        "category": {
+          "createdAt": "2026-10-14T12:17:53.379Z",
+          "updatedAt": "2026-10-14T13:06:00.812Z",
+          "name": "Intelligent system",
+          "slug": "intelligent-system",
+          "order": 1,
+          "number": "01",
+          "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+          "image": "/assets/home/producit 1.webp",
+          "isDark": true,
+          "legacyId": 7,
+          "id": "6acf72f1b91d89f365ca19b2"
+        },
+        "order": 3,
+        "image": "",
+        "url": "https://fire-watch.co/products/22-modules",
+        "legacyId": 22,
+        "id": "6acf72f1b91d89f365ca1a06"
+      },
+      "image": "/assets/products/intelligent-system/modules/ul-nac-module-fw4705-706.webp",
+      "images": [
+        {
+          "src": "https://fire-watch.co/storage/images/pages_banners/pages_banners_12045.png",
+          "alt": "OUR PRODUCT RANGE",
+          "id": "6acf7e3909ce68026ce02d62"
+        },
+        {
+          "src": "https://fire-watch.co/storage/images/Product/images/Product_28070.png",
+          "alt": "UL NAC Module (FW4705-706)",
+          "id": "6acf7e3909ce68026ce02d63"
+        }
+      ],
+      "listingDescription": "The FW NAC Module enables notification appliances to be operated continuously or in a pulsing pattern Appliances may be operated individually or in groups.",
+      "description": "The FW NAC Module is designed to enhance the functionality of your fire alarm system by enabling notification appliances to operate either continuously or in a pulsing pattern, depending on your specific needs. This versatility ensures that alarms can be tailored to suit different emergency scenarios. With the ability to control appliances individually or in groups, the FW NAC Module offers a high level of customization, allowing for more efficient and targeted responses during critical situations. Whether you need a constant alert or a pulsing signal, the FW NAC Module provides reliable and flexible control, ensuring comprehensive fire safety management across any environment.",
+      "features": [
+        {
+          "text": "Built-in isolator and visible LED",
+          "id": "6acf7e3909ce68026ce02d64"
+        },
+        {
+          "text": "Loop Powered",
+          "id": "6acf7e3909ce68026ce02d65"
+        },
+        {
+          "text": "Can be used for PA speakers",
+          "id": "6acf7e3909ce68026ce02d66"
+        },
+        {
+          "text": "Power supply monitoring and polarity detecion",
+          "id": "6acf7e3909ce68026ce02d67"
+        },
+        {
+          "text": "Active short-circuit detection panel power supply dependent",
+          "id": "6acf7e3909ce68026ce02d68"
+        },
+        {
+          "text": "Improved design for ease of wiring",
+          "id": "6acf7e3909ce68026ce02d69"
+        }
+      ],
+      "documents": [
+        {
+          "title": "Data Sheets",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_66fedc1eba706.pdf",
+          "localUrl": "/documents/products/intelligent-system/modules/ul-nac-module-fw4705-706--data-sheets.pdf",
+          "id": "6acf7e3909ce68026ce02d6a"
+        },
+        {
+          "title": "UL Confirmation Letters",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_670931196b4d1.pdf",
+          "localUrl": "/documents/products/intelligent-system/modules/ul-nac-module-fw4705-706--ul-confirmation-letters.pdf",
+          "id": "6acf7e3909ce68026ce02d6b"
+        }
+      ],
+      "url": "https://fire-watch.co/product/39-ul-nac-module-fw4705-706",
+      "legacyId": 39,
+      "id": "6acf72f1b91d89f365ca1a0b"
+    },
+    {
+      "createdAt": "2026-10-14T12:17:53.776Z",
+      "updatedAt": "2026-10-14T13:06:01.027Z",
+      "name": "Isolator Detector Base (FW45681-211)",
+      "partNumber": "(FW45681-211)",
+      "slug": "isolator-detector-base-fw45681-211",
+      "category": {
+        "createdAt": "2026-10-14T12:17:53.379Z",
+        "updatedAt": "2026-10-14T13:06:00.812Z",
+        "name": "Intelligent system",
+        "slug": "intelligent-system",
+        "order": 1,
+        "number": "01",
+        "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+        "image": "/assets/home/producit 1.webp",
+        "isDark": true,
+        "legacyId": 7,
+        "id": "6acf72f1b91d89f365ca19b2"
+      },
+      "subCategory": {
+        "createdAt": "2026-10-14T12:17:53.612Z",
+        "updatedAt": "2026-10-14T13:06:01.003Z",
+        "name": "Sensors",
+        "slug": "sensors",
+        "category": {
+          "createdAt": "2026-10-14T12:17:53.379Z",
+          "updatedAt": "2026-10-14T13:06:00.812Z",
+          "name": "Intelligent system",
+          "slug": "intelligent-system",
+          "order": 1,
+          "number": "01",
+          "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+          "image": "/assets/home/producit 1.webp",
+          "isDark": true,
+          "legacyId": 7,
+          "id": "6acf72f1b91d89f365ca19b2"
+        },
+        "order": 2,
+        "image": "",
+        "url": "https://fire-watch.co/products/21-sensors",
+        "legacyId": 21,
+        "id": "6acf72f1b91d89f365ca19d7"
+      },
+      "image": "/assets/products/intelligent-system/sensors/isolator-detector-base-fw45681-211.webp",
+      "images": [
+        {
+          "src": "https://fire-watch.co/storage/images/pages_banners/pages_banners_12045.png",
+          "alt": "OUR PRODUCT RANGE",
+          "id": "6acf7e3909ce68026ce02cfc"
+        },
+        {
+          "src": "https://fire-watch.co/storage/images/Product/images/Product_72139.jpg",
+          "alt": "Isolator Detector Base (FW45681-211)",
+          "id": "6acf7e3909ce68026ce02cfd"
+        }
+      ],
+      "listingDescription": "FW Detector base has been designed for easy installation of the detector to the base, without need of force which can be useful when mounting detectors to suspended ceilings",
+      "description": "FW Detector base has been designed for easy installation of the detector to the base, without need of force which can be useful when mounting detectors to suspended ceilings The detectors have a one-way fit to the base, and the FW detecors can be locked into place by a 1.5mm hexagonal grub scew.",
+      "features": [
+        {
+          "text": "One-way fit",
+          "id": "6acf7e3909ce68026ce02cfe"
+        },
+        {
+          "text": "Detector Locking mechanism",
+          "id": "6acf7e3909ce68026ce02cff"
+        },
+        {
+          "text": "Contains an Earth Connector",
+          "id": "6acf7e3909ce68026ce02d00"
+        },
+        {
+          "text": "Contains no electrical Parts",
+          "id": "6acf7e3909ce68026ce02d01"
+        }
+      ],
+      "documents": [
+        {
+          "title": "Data Sheets",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_6704427690405.pdf",
+          "localUrl": "/documents/products/intelligent-system/sensors/isolator-detector-base-fw45681-211--data-sheets.pdf",
+          "id": "6acf7e3909ce68026ce02d02"
+        },
+        {
+          "title": "UL Certificate",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_670441e6c041e.pdf",
+          "localUrl": "/documents/products/intelligent-system/sensors/isolator-detector-base-fw45681-211--ul-certificate.pdf",
+          "id": "6acf7e3909ce68026ce02d03"
+        },
+        {
+          "title": "UL Confirmation Letters",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_6709306edfda6.pdf",
+          "localUrl": "/documents/products/intelligent-system/sensors/isolator-detector-base-fw45681-211--ul-confirmation-letters.pdf",
+          "id": "6acf7e3909ce68026ce02d04"
+        }
+      ],
+      "url": "https://fire-watch.co/product/53-isolator-detector-base-fw45681-211",
+      "legacyId": 53,
+      "id": "6acf72f1b91d89f365ca19ff"
+    },
+    {
+      "createdAt": "2026-10-14T12:17:53.742Z",
+      "updatedAt": "2026-10-14T13:06:01.057Z",
+      "name": "Isolator FW 55000-750",
+      "partNumber": "",
+      "slug": "isolator-fw-55000-750",
+      "category": {
+        "createdAt": "2026-10-14T12:17:53.379Z",
+        "updatedAt": "2026-10-14T13:06:00.812Z",
+        "name": "Intelligent system",
+        "slug": "intelligent-system",
+        "order": 1,
+        "number": "01",
+        "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+        "image": "/assets/home/producit 1.webp",
+        "isDark": true,
+        "legacyId": 7,
+        "id": "6acf72f1b91d89f365ca19b2"
+      },
+      "subCategory": {
+        "createdAt": "2026-10-14T12:17:53.612Z",
+        "updatedAt": "2026-10-14T13:06:01.003Z",
+        "name": "Sensors",
+        "slug": "sensors",
+        "category": {
+          "createdAt": "2026-10-14T12:17:53.379Z",
+          "updatedAt": "2026-10-14T13:06:00.812Z",
+          "name": "Intelligent system",
+          "slug": "intelligent-system",
+          "order": 1,
+          "number": "01",
+          "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+          "image": "/assets/home/producit 1.webp",
+          "isDark": true,
+          "legacyId": 7,
+          "id": "6acf72f1b91d89f365ca19b2"
+        },
+        "order": 2,
+        "image": "",
+        "url": "https://fire-watch.co/products/21-sensors",
+        "legacyId": 21,
+        "id": "6acf72f1b91d89f365ca19d7"
+      },
+      "image": "/assets/products/intelligent-system/sensors/isolator-fw-55000-750.webp",
+      "images": [
+        {
+          "src": "https://fire-watch.co/storage/images/pages_banners/pages_banners_12045.png",
+          "alt": "OUR PRODUCT RANGE",
+          "id": "6acf7e3909ce68026ce02d05"
+        },
+        {
+          "src": "https://fire-watch.co/storage/images/Product/images/Product_38889.jpg",
+          "alt": "Isolator FW 55000-750",
+          "id": "6acf7e3909ce68026ce02d06"
+        }
+      ],
+      "listingDescription": "The Isolator is placed at intervals on the loop and ensures that, in the case of a short circuit, only the section is removed, the isolators automatically restore power and data to the isolated section.",
+      "description": "All data is supplied subject to change without notice. Specifications are typical at 24 V, 73°F and 50% RH unless otherwise stated. Notes: Working voltage 17 V - 28 V dc (max dc voltage range) Digital communication (Discovery and CoreProtocol compatible) Modulation voltage 5 - 9 V peak to peak Single line circuit (SLC) Supervised Supervisory current 110 µA Surge current 0 mA Maximum current drawn 8.5 mA Maximum line impedance 50 Ω Temperature range 32 ºF to 100 ºF (0ºC to 38ºC) Humidity (no condensing or icing) 10% to 93% RH Dimensions 4.0 in. (100 mm)diameter x 1.25 in. (32 mm) height Materials White flame-retardant polycarbonate 1. The isolator must be connected to a power limited circuit with a maximum loop current of continuous 1 A. For further information on the isolator refer to PP2090 - Short- circuit isolation. Available from www.fire-watch.co",
+      "features": [
+        {
+          "text": "• Detects wiring short-circuits using patented technology",
+          "id": "6acf7e3909ce68026ce02d07"
+        },
+        {
+          "text": "• Minimizes disruption from short circuits",
+          "id": "6acf7e3909ce68026ce02d08"
+        },
+        {
+          "text": "• Automatic de-isolation on short-circuit removal",
+          "id": "6acf7e3909ce68026ce02d09"
+        },
+        {
+          "text": "Up to 20 devices may be installed between isolators",
+          "id": "6acf7e3909ce68026ce02d0a"
+        }
+      ],
+      "documents": [
+        {
+          "title": "Data Sheets",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_670442c474150.pdf",
+          "localUrl": "/documents/products/intelligent-system/sensors/isolator-fw-55000-750--data-sheets.pdf",
+          "id": "6acf7e3909ce68026ce02d0b"
+        },
+        {
+          "title": "UL Certificate",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_670442e789f96.pdf",
+          "localUrl": "/documents/products/intelligent-system/sensors/isolator-fw-55000-750--ul-certificate.pdf",
+          "id": "6acf7e3909ce68026ce02d0c"
+        },
+        {
+          "title": "UL Confirmation Letters",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_670930585c98f.pdf",
+          "localUrl": "/documents/products/intelligent-system/sensors/isolator-fw-55000-750--ul-confirmation-letters.pdf",
+          "id": "6acf7e3909ce68026ce02d0d"
+        }
+      ],
+      "url": "https://fire-watch.co/product/52-isolator-fw-55000-750",
+      "legacyId": 52,
+      "id": "6acf72f1b91d89f365ca19f8"
+    },
+    {
+      "createdAt": "2026-10-14T12:17:53.715Z",
+      "updatedAt": "2026-10-14T13:06:01.090Z",
+      "name": "BASE 4” FW5000-210",
+      "partNumber": "FW5000-210",
+      "slug": "base-4-fw5000-210",
+      "category": {
+        "createdAt": "2026-10-14T12:17:53.379Z",
+        "updatedAt": "2026-10-14T13:06:00.812Z",
+        "name": "Intelligent system",
+        "slug": "intelligent-system",
+        "order": 1,
+        "number": "01",
+        "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+        "image": "/assets/home/producit 1.webp",
+        "isDark": true,
+        "legacyId": 7,
+        "id": "6acf72f1b91d89f365ca19b2"
+      },
+      "subCategory": {
+        "createdAt": "2026-10-14T12:17:53.612Z",
+        "updatedAt": "2026-10-14T13:06:01.003Z",
+        "name": "Sensors",
+        "slug": "sensors",
+        "category": {
+          "createdAt": "2026-10-14T12:17:53.379Z",
+          "updatedAt": "2026-10-14T13:06:00.812Z",
+          "name": "Intelligent system",
+          "slug": "intelligent-system",
+          "order": 1,
+          "number": "01",
+          "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+          "image": "/assets/home/producit 1.webp",
+          "isDark": true,
+          "legacyId": 7,
+          "id": "6acf72f1b91d89f365ca19b2"
+        },
+        "order": 2,
+        "image": "",
+        "url": "https://fire-watch.co/products/21-sensors",
+        "legacyId": 21,
+        "id": "6acf72f1b91d89f365ca19d7"
+      },
+      "image": "/assets/products/intelligent-system/sensors/base-4-fw5000-210.webp",
+      "images": [
+        {
+          "src": "https://fire-watch.co/storage/images/pages_banners/pages_banners_12045.png",
+          "alt": "OUR PRODUCT RANGE",
+          "id": "6acf7e3909ce68026ce02d0e"
+        },
+        {
+          "src": "https://fire-watch.co/storage/images/Product/images/Product_13241.jpg",
+          "alt": "BASE 4” FW5000-210",
+          "id": "6acf7e3909ce68026ce02d0f"
+        }
+      ],
+      "listingDescription": "FIREWATCH Base - 4\" base is an easy-fit 4\" base, compatible with FIREWATCH latest detector ranges. Single base that supports isolated FIREWATCH detectors 8 bit address card for additional address support when used with FIREWATCH detectors and CoreProtocol",
+      "description": "Single base that supports isolated FIREWATCH detectors 8 bit address card for additional address support when used with FIREWATCH detectors and CoreProtocol Designed to replace shallow and deep bases Easy-fit, easy to install and saving time",
+      "features": [],
+      "documents": [
+        {
+          "title": "Data Sheets",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_6704432d56950.pdf",
+          "localUrl": "/documents/products/intelligent-system/sensors/base-4-fw5000-210--data-sheets.pdf",
+          "id": "6acf7e3909ce68026ce02d10"
+        },
+        {
+          "title": "UL Certificate",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_670443560ba5d.pdf",
+          "localUrl": "/documents/products/intelligent-system/sensors/base-4-fw5000-210--ul-certificate.pdf",
+          "id": "6acf7e3909ce68026ce02d11"
+        },
+        {
+          "title": "UL Confirmation Letters",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_6709303c631b8.pdf",
+          "localUrl": "/documents/products/intelligent-system/sensors/base-4-fw5000-210--ul-confirmation-letters.pdf",
+          "id": "6acf7e3909ce68026ce02d12"
+        }
+      ],
+      "url": "https://fire-watch.co/product/51-base-4-fw5000-210",
+      "legacyId": 51,
+      "id": "6acf72f1b91d89f365ca19f1"
+    },
+    {
+      "createdAt": "2026-10-14T12:17:53.688Z",
+      "updatedAt": "2026-10-14T13:06:01.122Z",
+      "name": "Heat Detector (FW5500-450)",
+      "partNumber": "(FW5500-450)",
+      "slug": "heat-detector-fw5500-450",
+      "category": {
+        "createdAt": "2026-10-14T12:17:53.379Z",
+        "updatedAt": "2026-10-14T13:06:00.812Z",
+        "name": "Intelligent system",
+        "slug": "intelligent-system",
+        "order": 1,
+        "number": "01",
+        "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+        "image": "/assets/home/producit 1.webp",
+        "isDark": true,
+        "legacyId": 7,
+        "id": "6acf72f1b91d89f365ca19b2"
+      },
+      "subCategory": {
+        "createdAt": "2026-10-14T12:17:53.612Z",
+        "updatedAt": "2026-10-14T13:06:01.003Z",
+        "name": "Sensors",
+        "slug": "sensors",
+        "category": {
+          "createdAt": "2026-10-14T12:17:53.379Z",
+          "updatedAt": "2026-10-14T13:06:00.812Z",
+          "name": "Intelligent system",
+          "slug": "intelligent-system",
+          "order": 1,
+          "number": "01",
+          "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+          "image": "/assets/home/producit 1.webp",
+          "isDark": true,
+          "legacyId": 7,
+          "id": "6acf72f1b91d89f365ca19b2"
+        },
+        "order": 2,
+        "image": "",
+        "url": "https://fire-watch.co/products/21-sensors",
+        "legacyId": 21,
+        "id": "6acf72f1b91d89f365ca19d7"
+      },
+      "image": "/assets/products/intelligent-system/sensors/heat-detector-fw5500-450.webp",
+      "images": [
+        {
+          "src": "https://fire-watch.co/storage/images/pages_banners/pages_banners_12045.png",
+          "alt": "OUR PRODUCT RANGE",
+          "id": "6acf7e3909ce68026ce02d13"
+        },
+        {
+          "src": "https://fire-watch.co/storage/images/Product/images/Product_96218.png",
+          "alt": "Heat Detector (FW5500-450)",
+          "id": "6acf7e3909ce68026ce02d14"
+        }
+      ],
+      "listingDescription": "FW Heat Detectors monitor temperature by using either a dual-thermistor network or a single thermistor CS versions which provides a voltage output proportional to the external air temperature",
+      "description": "The FW Heat Detector has a molded white polycarbonate case with wind resistant smoke inlets. Inside the case, a printed circuit board holds the signal processing electronics The AR, BR, and CR variants contain a pair of matched negative temperature coefficient NTC thermistors that are mounted to the PCB in a way that one thermistor is exposed to give good thermal contact with the surrounding air while the other thermistor is thermally isolated. Under stable conditions both thermistors are in thermal equilibrium and have the same value of resistance͘ If the air temperature increases rapidly the resistance of the exposed thermistor becomes less than that of the insulated thermistor͘ The ratio of the resistance of the thermistors is monitored electronically and an alarm is initiated if the ratio exceeds and factory pre-set level͘. This feature determines the rate of rise response of the detector͘",
+      "features": [
+        {
+          "text": "Ideal for environments that are dirty or smoky un der normal circumstances",
+          "id": "6acf7e3909ce68026ce02d15"
+        },
+        {
+          "text": "Can be used for applications where smoke detectors are unsuitable",
+          "id": "6acf7e3909ce68026ce02d16"
+        },
+        {
+          "text": "Wide operating voltage",
+          "id": "6acf7e3909ce68026ce02d17"
+        }
+      ],
+      "documents": [
+        {
+          "title": "Data Sheets",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_6705019faed41.pdf",
+          "localUrl": "/documents/products/intelligent-system/sensors/heat-detector-fw5500-450--data-sheets.pdf",
+          "id": "6acf7e3909ce68026ce02d18"
+        },
+        {
+          "title": "UL Confirmation Letter",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_67092fbeaa685.pdf",
+          "localUrl": "/documents/products/intelligent-system/sensors/heat-detector-fw5500-450--ul-confirmation-letter.pdf",
+          "id": "6acf7e3909ce68026ce02d19"
+        },
+        {
+          "title": "UL Certificate",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_6746380841786.pdf",
+          "localUrl": "/documents/products/intelligent-system/sensors/heat-detector-fw5500-450--ul-certificate.pdf",
+          "id": "6acf7e3909ce68026ce02d1a"
+        }
+      ],
+      "url": "https://fire-watch.co/product/38-heat-detector-fw5500-450",
+      "legacyId": 38,
+      "id": "6acf72f1b91d89f365ca19ea"
+    },
+    {
+      "createdAt": "2026-10-14T12:17:53.659Z",
+      "updatedAt": "2026-10-14T13:06:01.151Z",
+      "name": "Smoke Detector (FW5050-250)",
+      "partNumber": "(FW5050-250)",
+      "slug": "smoke-detector-fw5050-250",
+      "category": {
+        "createdAt": "2026-10-14T12:17:53.379Z",
+        "updatedAt": "2026-10-14T13:06:00.812Z",
+        "name": "Intelligent system",
+        "slug": "intelligent-system",
+        "order": 1,
+        "number": "01",
+        "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+        "image": "/assets/home/producit 1.webp",
+        "isDark": true,
+        "legacyId": 7,
+        "id": "6acf72f1b91d89f365ca19b2"
+      },
+      "subCategory": {
+        "createdAt": "2026-10-14T12:17:53.612Z",
+        "updatedAt": "2026-10-14T13:06:01.003Z",
+        "name": "Sensors",
+        "slug": "sensors",
+        "category": {
+          "createdAt": "2026-10-14T12:17:53.379Z",
+          "updatedAt": "2026-10-14T13:06:00.812Z",
+          "name": "Intelligent system",
+          "slug": "intelligent-system",
+          "order": 1,
+          "number": "01",
+          "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+          "image": "/assets/home/producit 1.webp",
+          "isDark": true,
+          "legacyId": 7,
+          "id": "6acf72f1b91d89f365ca19b2"
+        },
+        "order": 2,
+        "image": "",
+        "url": "https://fire-watch.co/products/21-sensors",
+        "legacyId": 21,
+        "id": "6acf72f1b91d89f365ca19d7"
+      },
+      "image": "/assets/products/intelligent-system/sensors/smoke-detector-fw5050-250.webp",
+      "images": [
+        {
+          "src": "https://fire-watch.co/storage/images/pages_banners/pages_banners_12045.png",
+          "alt": "OUR PRODUCT RANGE",
+          "id": "6acf7e3909ce68026ce02d1b"
+        },
+        {
+          "src": "https://fire-watch.co/storage/images/Product/images/Product_71996.png",
+          "alt": "Smoke Detector (FW5050-250)",
+          "id": "6acf7e3909ce68026ce02d1c"
+        }
+      ],
+      "listingDescription": "The Fire Watch Smoke Detector uses new photoelectric sensing technology, Pure light, to detect smoke particles entering the chamber. It reduces the possibility of false alarms while increasing the reliability of detecting a real fire.",
+      "description": "The FW Smoke Detector is designed to be connected to a two wire SLC loop that provides both data and 17-28 VDC power. The detector is connected to the incoming and outgoing supply via terminals L1 and L2 in the mounting base. A remote LED indicator may be connected between the +R and -R terminals. A ground connection terminal is also provided.",
+      "features": [
+        {
+          "text": "Approved to UL 268 7th edition",
+          "id": "6acf7e3909ce68026ce02d1d"
+        },
+        {
+          "text": "Internal drift compensation",
+          "id": "6acf7e3909ce68026ce02d1e"
+        },
+        {
+          "text": "Easy installation",
+          "id": "6acf7e3909ce68026ce02d1f"
+        },
+        {
+          "text": "Compatible with XP95 systems",
+          "id": "6acf7e3909ce68026ce02d20"
+        },
+        {
+          "text": "XPERT card addressing",
+          "id": "6acf7e3909ce68026ce02d21"
+        },
+        {
+          "text": "Built-in self-test",
+          "id": "6acf7e3909ce68026ce02d22"
+        },
+        {
+          "text": "Purelight optical technology provides enhanced smoke detecion and false-alarm management",
+          "id": "6acf7e3909ce68026ce02d23"
+        }
+      ],
+      "documents": [
+        {
+          "title": "Data Sheets",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_670509fcf180e.pdf",
+          "localUrl": "/documents/products/intelligent-system/sensors/smoke-detector-fw5050-250--data-sheets.pdf",
+          "id": "6acf7e3909ce68026ce02d24"
+        },
+        {
+          "title": "UL Confirmation Letters",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_67092feabe83b.pdf",
+          "localUrl": "/documents/products/intelligent-system/sensors/smoke-detector-fw5050-250--ul-confirmation-letters.pdf",
+          "id": "6acf7e3909ce68026ce02d25"
+        }
+      ],
+      "url": "https://fire-watch.co/product/36-smoke-detector-fw5050-250",
+      "legacyId": 36,
+      "id": "6acf72f1b91d89f365ca19e3"
+    },
+    {
+      "createdAt": "2026-10-14T12:17:53.629Z",
+      "updatedAt": "2026-10-14T13:06:01.182Z",
+      "name": "Multi-Criteria Detectors (Smoke + Heat) (FW5050-350)",
+      "partNumber": "(FW5050-350)",
+      "slug": "multi-criteria-detectors-smoke-heat-fw5050-350",
+      "category": {
+        "createdAt": "2026-10-14T12:17:53.379Z",
+        "updatedAt": "2026-10-14T13:06:00.812Z",
+        "name": "Intelligent system",
+        "slug": "intelligent-system",
+        "order": 1,
+        "number": "01",
+        "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+        "image": "/assets/home/producit 1.webp",
+        "isDark": true,
+        "legacyId": 7,
+        "id": "6acf72f1b91d89f365ca19b2"
+      },
+      "subCategory": {
+        "createdAt": "2026-10-14T12:17:53.612Z",
+        "updatedAt": "2026-10-14T13:06:01.003Z",
+        "name": "Sensors",
+        "slug": "sensors",
+        "category": {
+          "createdAt": "2026-10-14T12:17:53.379Z",
+          "updatedAt": "2026-10-14T13:06:00.812Z",
+          "name": "Intelligent system",
+          "slug": "intelligent-system",
+          "order": 1,
+          "number": "01",
+          "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+          "image": "/assets/home/producit 1.webp",
+          "isDark": true,
+          "legacyId": 7,
+          "id": "6acf72f1b91d89f365ca19b2"
+        },
+        "order": 2,
+        "image": "",
+        "url": "https://fire-watch.co/products/21-sensors",
+        "legacyId": 21,
+        "id": "6acf72f1b91d89f365ca19d7"
+      },
+      "image": "/assets/products/intelligent-system/sensors/multi-criteria-detectors-smoke-heat-fw5050-350.webp",
+      "images": [
+        {
+          "src": "https://fire-watch.co/storage/images/pages_banners/pages_banners_12045.png",
+          "alt": "OUR PRODUCT RANGE",
+          "id": "6acf7e3909ce68026ce02d26"
+        },
+        {
+          "src": "https://fire-watch.co/storage/images/Product/images/Product_25046.png",
+          "alt": "Multi-Criteria Detectors (Smoke + Heat) (FW5050-350)",
+          "id": "6acf7e3909ce68026ce02d27"
+        }
+      ],
+      "listingDescription": "The Fire Watch Multi-Criteria Detector Smoke Heat uses new photoelectric sensing technology, Pure light, to detect smoke particles entering the chamber It reduces the possibility of false alarms while increasing the reliability of detecting a real fire.",
+      "description": "The FW Multi-Criteria Detector is designed to be connected to a two-wire SLC loop that provides both data and - VDC power. The detector is connected to the incoming and out going supply via terminals L and L in the mounting base A remote LED indicator may be connected between the R and R terminals. A ground connection terminal is also provided. The low profile design of the FW Multi-Criteria Detector is sleek and evolutionary, with a LED indicator which illuminates red when in alarm. At the heart of the photoelectric smoke sensor is Purelight Sensing Technology which incorporates Cone technology combined with a high-intensity infrared LED to provide stability and accurate sensitivity to smoke A sophisticated dynamic algorithm, providing transient re rejection and compensation for drift while maintaining accurate sensitivity.",
+      "features": [
+        {
+          "text": "Approved to UL 7th edition and UL 521",
+          "id": "6acf7e3909ce68026ce02d28"
+        },
+        {
+          "text": "Internal drift compensation",
+          "id": "6acf7e3909ce68026ce02d29"
+        },
+        {
+          "text": "Easy installation",
+          "id": "6acf7e3909ce68026ce02d2a"
+        },
+        {
+          "text": "Compatible with XP systems",
+          "id": "6acf7e3909ce68026ce02d2b"
+        },
+        {
+          "text": "XPERT card addressing",
+          "id": "6acf7e3909ce68026ce02d2c"
+        },
+        {
+          "text": "Built-in self-test",
+          "id": "6acf7e3909ce68026ce02d2d"
+        },
+        {
+          "text": "Dual heat sensors",
+          "id": "6acf7e3909ce68026ce02d2e"
+        },
+        {
+          "text": "Purelight opical technology provides enhanced smoke detecion and false-alarm management",
+          "id": "6acf7e3909ce68026ce02d2f"
+        }
+      ],
+      "documents": [
+        {
+          "title": "Data Sheets",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_66fc470397b21.pdf",
+          "localUrl": "/documents/products/intelligent-system/sensors/multi-criteria-detectors-smoke-heat-fw5050-350--data-sheets.pdf",
+          "id": "6acf7e3909ce68026ce02d30"
+        },
+        {
+          "title": "UL Certificate",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_6746369ba1ce0.pdf",
+          "localUrl": "/documents/products/intelligent-system/sensors/multi-criteria-detectors-smoke-heat-fw5050-350--ul-certificate.pdf",
+          "id": "6acf7e3909ce68026ce02d31"
+        }
+      ],
+      "url": "https://fire-watch.co/product/35-multi-criteria-detectors-smoke-heat-fw5050-350",
+      "legacyId": 35,
+      "id": "6acf72f1b91d89f365ca19dc"
+    },
+    {
+      "createdAt": "2026-10-14T12:17:53.584Z",
+      "updatedAt": "2026-10-14T13:06:00.874Z",
+      "name": "ORCA MATRIX (Analogue Fire Repeater UL/FM Approved)",
+      "partNumber": "(Analogue Fire Repeater UL/FM Approved)",
+      "slug": "orca-matrix-analogue-fire-repeater-ul-fm-approved",
+      "category": {
+        "createdAt": "2026-10-14T12:17:53.379Z",
+        "updatedAt": "2026-10-14T13:06:00.812Z",
+        "name": "Intelligent system",
+        "slug": "intelligent-system",
+        "order": 1,
+        "number": "01",
+        "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+        "image": "/assets/home/producit 1.webp",
+        "isDark": true,
+        "legacyId": 7,
+        "id": "6acf72f1b91d89f365ca19b2"
+      },
+      "subCategory": {
+        "createdAt": "2026-10-14T12:17:53.407Z",
+        "updatedAt": "2026-10-14T13:06:00.840Z",
+        "name": "Control Panels",
+        "slug": "control-panels",
+        "category": {
+          "createdAt": "2026-10-14T12:17:53.379Z",
+          "updatedAt": "2026-10-14T13:06:00.812Z",
+          "name": "Intelligent system",
+          "slug": "intelligent-system",
+          "order": 1,
+          "number": "01",
+          "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+          "image": "/assets/home/producit 1.webp",
+          "isDark": true,
+          "legacyId": 7,
+          "id": "6acf72f1b91d89f365ca19b2"
+        },
+        "order": 1,
+        "image": "",
+        "url": "https://fire-watch.co/products/9-control-panels",
+        "legacyId": 9,
+        "id": "6acf72f1b91d89f365ca19b6"
+      },
+      "image": "/assets/products/intelligent-system/control-panels/orca-matrix-analogue-fire-repeater-ul-fm-approved.webp",
+      "images": [
+        {
+          "src": "https://fire-watch.co/storage/images/pages_banners/pages_banners_12045.png",
+          "alt": "OUR PRODUCT RANGE",
+          "id": "6acf7e3809ce68026ce02cb4"
+        },
+        {
+          "src": "https://fire-watch.co/storage/images/Product/images/Product_45080.png",
+          "alt": "ORCA MATRIX (Analogue Fire Repeater UL/FM Approved)",
+          "id": "6acf7e3809ce68026ce02cb5"
+        }
+      ],
+      "listingDescription": "The ORCAMATRIX system uses flexible, optic light guides to illuminate areas on a floor plan, laid over a high-resolution grid. This unique system enables indicators to be moved, removed or added on site without the need for any wiring.",
+      "description": "All indicators can be configured to operate upon any event type and at point, zone or group level via the powerful and intuitive Loop Explorer configuration program. ORCAMATRIX can be supplied with or without common LEDs and controls. Optional LED’s indicate Power on, Fire, Trouble and Disablement and optional controls are for Alarm Silence, Buzzer Silence, Lamp Test and Reset.",
+      "features": [
+        {
+          "text": "Available in Red or Grey",
+          "id": "6acf7e3809ce68026ce02cb6"
+        },
+        {
+          "text": "Up to 504 LED’s can be controlled from any ORCA panel",
+          "id": "6acf7e3809ce68026ce02cb7"
+        },
+        {
+          "text": "Select up to 12 printed colours ( not including background and building outline)",
+          "id": "6acf7e3809ce68026ce02cb8"
+        },
+        {
+          "text": "Available in a range of standard enclosures to suit any applications.",
+          "id": "6acf7e3809ce68026ce02cb9"
+        },
+        {
+          "text": "Custom sized units can be made upon request",
+          "id": "6acf7e3809ce68026ce02cba"
+        },
+        {
+          "text": "Choice of Red, Green or Yellow LED’s",
+          "id": "6acf7e3809ce68026ce02cbb"
+        },
+        {
+          "text": "Choice of Red, Green or Yellow LED’s ORCAMATRIX can easily be upgraded on site with minimal cost and efort",
+          "id": "6acf7e3809ce68026ce02cbc"
+        },
+        {
+          "text": "UL 864 edition listed",
+          "id": "6acf7e3809ce68026ce02cbd"
+        }
+      ],
+      "documents": [
+        {
+          "title": "Data Sheets",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_66fc46a99d94f.pdf",
+          "localUrl": "/documents/products/intelligent-system/control-panels/orca-matrix-analogue-fire-repeater-ul-fm-approved--data-sheets.pdf",
+          "id": "6acf7e3809ce68026ce02cbe"
+        },
+        {
+          "title": "Model FW130X-YYY",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_670819d0bb0a3.pdf",
+          "localUrl": "/documents/products/intelligent-system/control-panels/orca-matrix-analogue-fire-repeater-ul-fm-approved--model-fw130x-yyy.pdf",
+          "id": "6acf7e3809ce68026ce02cbf"
+        },
+        {
+          "title": "Model FW132X-YYY",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_670819e6b3f8e.pdf",
+          "localUrl": "/documents/products/intelligent-system/control-panels/orca-matrix-analogue-fire-repeater-ul-fm-approved--model-fw132x-yyy.pdf",
+          "id": "6acf7e3809ce68026ce02cc0"
+        },
+        {
+          "title": "Model FW133X-YYY",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_67081a0eba5ed.pdf",
+          "localUrl": "/documents/products/intelligent-system/control-panels/orca-matrix-analogue-fire-repeater-ul-fm-approved--model-fw133x-yyy.pdf",
+          "id": "6acf7e3809ce68026ce02cc1"
+        },
+        {
+          "title": "UL Certificate",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_674635f7200ed.pdf",
+          "localUrl": "/documents/products/intelligent-system/control-panels/orca-matrix-analogue-fire-repeater-ul-fm-approved--ul-certificate.pdf",
+          "id": "6acf7e3809ce68026ce02cc2"
+        }
+      ],
+      "url": "https://fire-watch.co/product/31-orca-matrix-analogue-fire-repeater-ulfm-approved",
+      "legacyId": 31,
+      "id": "6acf72f1b91d89f365ca19d0"
+    },
+    {
+      "createdAt": "2026-10-14T12:17:53.548Z",
+      "updatedAt": "2026-10-14T13:06:00.915Z",
+      "name": "ORCA View (FW1172-10) (FW1172-40)",
+      "partNumber": "(FW1172-40)",
+      "slug": "orca-view-fw1172-10-fw1172-40",
+      "category": {
+        "createdAt": "2026-10-14T12:17:53.379Z",
+        "updatedAt": "2026-10-14T13:06:00.812Z",
+        "name": "Intelligent system",
+        "slug": "intelligent-system",
+        "order": 1,
+        "number": "01",
+        "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+        "image": "/assets/home/producit 1.webp",
+        "isDark": true,
+        "legacyId": 7,
+        "id": "6acf72f1b91d89f365ca19b2"
+      },
+      "subCategory": {
+        "createdAt": "2026-10-14T12:17:53.407Z",
+        "updatedAt": "2026-10-14T13:06:00.840Z",
+        "name": "Control Panels",
+        "slug": "control-panels",
+        "category": {
+          "createdAt": "2026-10-14T12:17:53.379Z",
+          "updatedAt": "2026-10-14T13:06:00.812Z",
+          "name": "Intelligent system",
+          "slug": "intelligent-system",
+          "order": 1,
+          "number": "01",
+          "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+          "image": "/assets/home/producit 1.webp",
+          "isDark": true,
+          "legacyId": 7,
+          "id": "6acf72f1b91d89f365ca19b2"
+        },
+        "order": 1,
+        "image": "",
+        "url": "https://fire-watch.co/products/9-control-panels",
+        "legacyId": 9,
+        "id": "6acf72f1b91d89f365ca19b6"
+      },
+      "image": "/assets/products/intelligent-system/control-panels/orca-view-fw1172-10-fw1172-40.webp",
+      "images": [
+        {
+          "src": "https://fire-watch.co/storage/images/pages_banners/pages_banners_12045.png",
+          "alt": "OUR PRODUCT RANGE",
+          "id": "6acf7e3809ce68026ce02cc3"
+        },
+        {
+          "src": "https://fire-watch.co/storage/images/Product/images/Product_56233.jpg",
+          "alt": "ORCA View (FW1172-10) (FW1172-40)",
+          "id": "6acf7e3809ce68026ce02cc4"
+        }
+      ],
+      "listingDescription": "The ORCAVIEW ire alarm annunciator provides a simple and convenient method of extending the controls and indications of the ORCA fire alarm control panel to other locations.",
+      "description": "The large, graphic LCD and high brightness LED indicators duplicate the indications on the ORCA fire alarm control panel at up to 15 additional locations via a simple, two-wire serial data connection. Housed in a small enclosure, it is ideal for installations where a large control panel would be detrimental to decor such as entrance halls. Up to 15 ORCAVIEW annunciators can be connected to each control panel on the elite network making ORCAVIEW ideal where multiple points of indication and/or control are required, such as nurse’s stations or retail units.",
+      "features": [
+        {
+          "text": "Available in Red or Grey",
+          "id": "6acf7e3809ce68026ce02cc5"
+        },
+        {
+          "text": "Up to 15 annunciators can be connected to each ORCA ire control panel",
+          "id": "6acf7e3809ce68026ce02cc6"
+        },
+        {
+          "text": "Large liquid crystal display (240 x 64 pixels)",
+          "id": "6acf7e3809ce68026ce02cc7"
+        },
+        {
+          "text": "High brightness LED indications",
+          "id": "6acf7e3809ce68026ce02cc8"
+        },
+        {
+          "text": "Internal sounder",
+          "id": "6acf7e3809ce68026ce02cc9"
+        },
+        {
+          "text": "Replicates all panel controls (ORCA)",
+          "id": "6acf7e3809ce68026ce02cca"
+        },
+        {
+          "text": "Simple two-wire serial connection",
+          "id": "6acf7e3809ce68026ce02ccb"
+        },
+        {
+          "text": "Small, ORCA style enclosure",
+          "id": "6acf7e3809ce68026ce02ccc"
+        },
+        {
+          "text": "Removable electronics for easy installation",
+          "id": "6acf7e3809ce68026ce02ccd"
+        },
+        {
+          "text": "24V DC powered",
+          "id": "6acf7e3809ce68026ce02cce"
+        },
+        {
+          "text": "Low power consumption",
+          "id": "6acf7e3809ce68026ce02ccf"
+        },
+        {
+          "text": "Multi language options",
+          "id": "6acf7e3809ce68026ce02cd0"
+        },
+        {
+          "text": "Connection supervised by ORCA ire control panel",
+          "id": "6acf7e3809ce68026ce02cd1"
+        }
+      ],
+      "documents": [
+        {
+          "title": "Data Sheets",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_66fc462477905.pdf",
+          "localUrl": "/documents/products/intelligent-system/control-panels/orca-view-fw1172-10-fw1172-40--data-sheets.pdf",
+          "id": "6acf7e3809ce68026ce02cd2"
+        },
+        {
+          "title": "FW1172-10",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_6708191fc81b5.pdf",
+          "localUrl": "/documents/products/intelligent-system/control-panels/orca-view-fw1172-10-fw1172-40--fw1172-10.pdf",
+          "id": "6acf7e3809ce68026ce02cd3"
+        },
+        {
+          "title": "FW1172-40",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_6708194045b74.pdf",
+          "localUrl": "/documents/products/intelligent-system/control-panels/orca-view-fw1172-10-fw1172-40--fw1172-40.pdf",
+          "id": "6acf7e3809ce68026ce02cd4"
+        },
+        {
+          "title": "UL Certificate",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_674635b5bc306.pdf",
+          "localUrl": "/documents/products/intelligent-system/control-panels/orca-view-fw1172-10-fw1172-40--ul-certificate.pdf",
+          "id": "6acf7e3809ce68026ce02cd5"
+        }
+      ],
+      "url": "https://fire-watch.co/product/30-orca-view-fw1172-10-fw1172-40",
+      "legacyId": 30,
+      "id": "6acf72f1b91d89f365ca19c9"
+    },
+    {
+      "createdAt": "2026-10-14T12:17:53.506Z",
+      "updatedAt": "2026-10-14T13:06:00.948Z",
+      "name": "ORCA FW (Analogue 1 or 2 Loops Fire Control Panel) (FW0850-40) (FW0860-10)",
+      "partNumber": "(FW0860-10)",
+      "slug": "orca-fw-analogue-1-or-2-loops-fire-control-panel-fw0850-40-fw0860-10",
+      "category": {
+        "createdAt": "2026-10-14T12:17:53.379Z",
+        "updatedAt": "2026-10-14T13:06:00.812Z",
+        "name": "Intelligent system",
+        "slug": "intelligent-system",
+        "order": 1,
+        "number": "01",
+        "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+        "image": "/assets/home/producit 1.webp",
+        "isDark": true,
+        "legacyId": 7,
+        "id": "6acf72f1b91d89f365ca19b2"
+      },
+      "subCategory": {
+        "createdAt": "2026-10-14T12:17:53.407Z",
+        "updatedAt": "2026-10-14T13:06:00.840Z",
+        "name": "Control Panels",
+        "slug": "control-panels",
+        "category": {
+          "createdAt": "2026-10-14T12:17:53.379Z",
+          "updatedAt": "2026-10-14T13:06:00.812Z",
+          "name": "Intelligent system",
+          "slug": "intelligent-system",
+          "order": 1,
+          "number": "01",
+          "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+          "image": "/assets/home/producit 1.webp",
+          "isDark": true,
+          "legacyId": 7,
+          "id": "6acf72f1b91d89f365ca19b2"
+        },
+        "order": 1,
+        "image": "",
+        "url": "https://fire-watch.co/products/9-control-panels",
+        "legacyId": 9,
+        "id": "6acf72f1b91d89f365ca19b6"
+      },
+      "image": "/assets/products/intelligent-system/control-panels/orca-fw-analogue-1-or-2-loops-fire-control-panel-fw0850-40-fw0860-10.webp",
+      "images": [
+        {
+          "src": "https://fire-watch.co/storage/images/pages_banners/pages_banners_12045.png",
+          "alt": "OUR PRODUCT RANGE",
+          "id": "6acf7e3809ce68026ce02cd6"
+        },
+        {
+          "src": "https://fire-watch.co/storage/images/Product/images/Product_58344.png",
+          "alt": "ORCA FW (Analogue 1 or 2 Loops Fire Control Panel) (FW0850-40) (FW0860-10)",
+          "id": "6acf7e3809ce68026ce02cd7"
+        }
+      ],
+      "listingDescription": "ORCA RS is a versatile range of UL/FM approved open protocol fire alarm control panels.",
+      "description": "Available with one or two detection loops capable of hosting FIREWATCH UL devices. Elite RS uses microprocessor-based electronics to provide a flexible control system with high reliability and integrity. Suitable for small to medium sized fire detection systems, ORCA FW control panels can be expanded and networked to become part of significantly larger systems if the need arises, therefore providing a future-proof solution for any installation.",
+      "features": [
+        {
+          "text": "One full SLC circuit expandable to two",
+          "id": "6acf7e3809ce68026ce02cd8"
+        },
+        {
+          "text": "Three programmable relays",
+          "id": "6acf7e3809ce68026ce02cd9"
+        },
+        {
+          "text": "5.25A power supply",
+          "id": "6acf7e3809ce68026ce02cda"
+        },
+        {
+          "text": "Compatible with eMatrix graphics annunciator",
+          "id": "6acf7e3809ce68026ce02cdb"
+        },
+        {
+          "text": "Powerful, network wide cause and eects (500 total). Fully user programmable by point or zone",
+          "id": "6acf7e3809ce68026ce02cdc"
+        },
+        {
+          "text": "Can be networked with additional ORCA Control panels",
+          "id": "6acf7e3809ce68026ce02cdd"
+        },
+        {
+          "text": "Compatible with eView annunciator",
+          "id": "6acf7e3809ce68026ce02cde"
+        },
+        {
+          "text": "Programmable through a PC connection to the panel",
+          "id": "6acf7e3809ce68026ce02cdf"
+        },
+        {
+          "text": "Stores 1000 last events in history log",
+          "id": "6acf7e3809ce68026ce02ce0"
+        },
+        {
+          "text": "Two programmable NAC circuits with internal synchronization support",
+          "id": "6acf7e3809ce68026ce02ce1"
+        },
+        {
+          "text": "UL 864 listed",
+          "id": "6acf7e3809ce68026ce02ce2"
+        },
+        {
+          "text": "EN54 Approved versions also available",
+          "id": "6acf7e3809ce68026ce02ce3"
+        }
+      ],
+      "documents": [
+        {
+          "title": "Data Sheets",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_6704ff73791db.pdf",
+          "localUrl": "/documents/products/intelligent-system/control-panels/orca-fw-analogue-1-or-2-loops-fire-control-panel-fw0850-40-fw0860-10--data-sheets.pdf",
+          "id": "6acf7e3809ce68026ce02ce4"
+        },
+        {
+          "title": "UL Confirmation Letters",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_670818c14624c.pdf",
+          "localUrl": "/documents/products/intelligent-system/control-panels/orca-fw-analogue-1-or-2-loops-fire-control-panel-fw0850-40-fw0860-10--ul-confirmation-letters.pdf",
+          "id": "6acf7e3809ce68026ce02ce5"
+        },
+        {
+          "title": "UL Certificate",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_67463565872f3.pdf",
+          "localUrl": "/documents/products/intelligent-system/control-panels/orca-fw-analogue-1-or-2-loops-fire-control-panel-fw0850-40-fw0860-10--ul-certificate.pdf",
+          "id": "6acf7e3809ce68026ce02ce6"
+        }
+      ],
+      "url": "https://fire-watch.co/product/29-orca-fw-analogue-1-or-2-loops-fire-control-panel-fw0850-40-fw0860-10",
+      "legacyId": 29,
+      "id": "6acf72f1b91d89f365ca19c2"
+    },
+    {
+      "createdAt": "2026-10-14T12:17:53.440Z",
+      "updatedAt": "2026-10-14T13:06:00.980Z",
+      "name": "INFINITY UL FIRE (Analogue Addressable Control Panel)",
+      "partNumber": "(Analogue Addressable Control Panel)",
+      "slug": "infinity-ul-fire-analogue-addressable-control-panel",
+      "category": {
+        "createdAt": "2026-10-14T12:17:53.379Z",
+        "updatedAt": "2026-10-14T13:06:00.812Z",
+        "name": "Intelligent system",
+        "slug": "intelligent-system",
+        "order": 1,
+        "number": "01",
+        "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+        "image": "/assets/home/producit 1.webp",
+        "isDark": true,
+        "legacyId": 7,
+        "id": "6acf72f1b91d89f365ca19b2"
+      },
+      "subCategory": {
+        "createdAt": "2026-10-14T12:17:53.407Z",
+        "updatedAt": "2026-10-14T13:06:00.840Z",
+        "name": "Control Panels",
+        "slug": "control-panels",
+        "category": {
+          "createdAt": "2026-10-14T12:17:53.379Z",
+          "updatedAt": "2026-10-14T13:06:00.812Z",
+          "name": "Intelligent system",
+          "slug": "intelligent-system",
+          "order": 1,
+          "number": "01",
+          "description": "Advanced addressable fire detection solutions designed for precise monitoring, faster response, and flexible system integration.",
+          "image": "/assets/home/producit 1.webp",
+          "isDark": true,
+          "legacyId": 7,
+          "id": "6acf72f1b91d89f365ca19b2"
+        },
+        "order": 1,
+        "image": "",
+        "url": "https://fire-watch.co/products/9-control-panels",
+        "legacyId": 9,
+        "id": "6acf72f1b91d89f365ca19b6"
+      },
+      "image": "/assets/products/intelligent-system/control-panels/infinity-ul-fire-analogue-addressable-control-panel.webp",
+      "images": [
+        {
+          "src": "https://fire-watch.co/storage/images/pages_banners/pages_banners_12045.png",
+          "alt": "OUR PRODUCT RANGE",
+          "id": "6acf7e3809ce68026ce02ce7"
+        },
+        {
+          "src": "https://fire-watch.co/storage/images/Product/images/Product_78346.png",
+          "alt": "INFINITY UL FIRE (Analogue Addressable Control Panel)",
+          "id": "6acf7e3809ce68026ce02ce8"
+        }
+      ],
+      "listingDescription": "INFINITY is FIREWATCH s most powerful and sophisticated analogue addressable ire panel. Intelligent and technically robust, it has enhanced integration and networking capabilities to meet the current and future needs of small to larger buildings and installations.",
+      "description": "Initially configured as a fire detection and alarm system, the flexibility of Taktis is such that it can be re-configured to realise many other control and indication applications, with direct integration into intelligent buildings. Available in four and eight slot variants, INFINITY ire control panel ranges from two to 16 detection loops. INFINITY can network up to 128 panels, making it ideal for the largest sites such as schools, hospitals, multi-site retail/ supermarkets, critical infrastructure and major commercial and industrial facilities. As a truly open protocol panel it offers installers and their customers maximum flexibility in systems’ design, site-customization and in the third-party devices that they use. Not only does INFINITY provide solutions to the most technically challenging applications in life safety, it will also deliver added value, market advantage and a competitive edge to your business.",
+      "features": [
+        {
+          "text": "UL864 (10th edition) Listed and FM Approved",
+          "id": "6acf7e3809ce68026ce02ce9"
+        },
+        {
+          "text": "2 to 8 loop or 2 to 16 loop versions",
+          "id": "6acf7e3809ce68026ce02cea"
+        },
+        {
+          "text": "400mA loop current",
+          "id": "6acf7e3809ce68026ce02ceb"
+        },
+        {
+          "text": "4 programmable NACs; Class B or 2 Class A with internal synchronization",
+          "id": "6acf7e3809ce68026ce02cec"
+        },
+        {
+          "text": "5.25 A or 10.25 A power supply options",
+          "id": "6acf7e3809ce68026ce02ced"
+        },
+        {
+          "text": "3 programmable inputs and 5 programmable relay outputs",
+          "id": "6acf7e3809ce68026ce02cee"
+        },
+        {
+          "text": "7 inch, full-color resistive touch screen with intuitive user interface",
+          "id": "6acf7e3809ce68026ce02cef"
+        },
+        {
+          "text": "Up to 24 programmable soft “function keys”",
+          "id": "6acf7e3809ce68026ce02cf0"
+        },
+        {
+          "text": "Hard-wired ire and trouble routing inputs and outputs",
+          "id": "6acf7e3809ce68026ce02cf1"
+        },
+        {
+          "text": "Modular and expandable electronics",
+          "id": "6acf7e3809ce68026ce02cf2"
+        },
+        {
+          "text": "400 subaddress points per loop (800 per loop module)",
+          "id": "6acf7e3809ce68026ce02cf3"
+        },
+        {
+          "text": "Option to “invert” inputs and outputs",
+          "id": "6acf7e3809ce68026ce02cf4"
+        },
+        {
+          "text": "5000 programmable cause and efects; over 50,000 inputs and outputs",
+          "id": "6acf7e3809ce68026ce02cf5"
+        },
+        {
+          "text": "Can be networked with programmable functionality",
+          "id": "6acf7e3809ce68026ce02cf6"
+        },
+        {
+          "text": "Programming via USB port to PC or memory stick",
+          "id": "6acf7e3809ce68026ce02cf7"
+        },
+        {
+          "text": "Ockular graphical fire management system",
+          "id": "6acf7e3809ce68026ce02cf8"
+        }
+      ],
+      "documents": [
+        {
+          "title": "Data Sheets",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_6705010e0821d.pdf",
+          "localUrl": "/documents/products/intelligent-system/control-panels/infinity-ul-fire-analogue-addressable-control-panel--data-sheets.pdf",
+          "id": "6acf7e3809ce68026ce02cf9"
+        },
+        {
+          "title": "UL Certificate",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_66fb2139f2a26.pdf",
+          "localUrl": "/documents/products/intelligent-system/control-panels/infinity-ul-fire-analogue-addressable-control-panel--ul-certificate.pdf",
+          "id": "6acf7e3809ce68026ce02cfa"
+        },
+        {
+          "title": "UL Confirmation Letters (All Infinity Models)",
+          "url": "https://fire-watch.co/storage/images/ProductFile/ProductFile_6708169c5767f.pdf",
+          "localUrl": "/documents/products/intelligent-system/control-panels/infinity-ul-fire-analogue-addressable-control-panel--ul-confirmation-letters-all-infinity-models.pdf",
+          "id": "6acf7e3809ce68026ce02cfb"
+        }
+      ],
+      "url": "https://fire-watch.co/product/27-infinity-ul-fire-analogue-addressable-control-panel",
+      "legacyId": 27,
+      "id": "6acf72f1b91d89f365ca19bb"
+    }
+  ]
+}

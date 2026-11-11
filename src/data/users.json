@@ -1,0 +1,12 @@
+[
+  {
+    "email": "harshitkumargupta03.hp@gmail.com",
+    "password": "admin123456!",
+    "name": "Super Admin"
+  },
+  {
+    "email": "fire@gmail.com",
+    "password": "admin",
+    "name": "Fire Admin"
+  }
+]

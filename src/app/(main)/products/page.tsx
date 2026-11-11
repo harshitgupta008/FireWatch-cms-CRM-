@@ -1,9 +1,14 @@
 import ProductIndex from "@/components/product";
+import { getCategoriesDynamic } from "@/lib/payload";
 
-export default function ProductsPage() {
+export const revalidate = 0;
+
+export default async function ProductsPage() {
+  const categories = await getCategoriesDynamic();
+
   return (
     <div>
-      <ProductIndex/>
+      <ProductIndex categories={categories} />
     </div>
   );
 }
