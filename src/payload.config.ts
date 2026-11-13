@@ -27,6 +27,22 @@ export default buildConfig({
     importMap: {
       baseDir: path.resolve(dirname),
     },
+    meta: {
+      titleSuffix: "- Fire Watch",
+      description: "Fire Watch Admin Panel",
+      icons: [
+        {
+          rel: "icon",
+          type: "image/svg+xml",
+          url: "/assets/home/favicon.svg",
+        },
+      ],
+      openGraph: {
+        title: "Fire Watch Admin",
+        description: "Fire Watch Admin Dashboard",
+        siteName: "Fire Watch",
+      },
+    },
     components: {
       graphics: {
         Logo: "./components/admin/Logo#Logo",
