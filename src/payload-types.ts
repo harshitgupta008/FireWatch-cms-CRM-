@@ -459,7 +459,7 @@ export interface HomeProductRange {
   createdAt: string;
 }
 /**
- * Manage company contact details, emergency line, support & sales emails, headquarters address, Google Maps link, and footer messaging.
+ * Manage company contact details, emergency lines, support & sales emails, single or multiple office addresses, Google Maps link, and footer messaging.
  *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "contact-info".
@@ -487,13 +487,49 @@ export interface ContactInfo {
    */
   salesEmail: string;
   /**
-   * Headquarters Address Line 1 (Street / Suite)
+   * Add one or multiple office/branch addresses. Click '+ Add Office Address' to add more locations.
    */
-  addressLine1: string;
+  addresses?:
+    | {
+        /**
+         * e.g. Our Headquarters, Regional Office, Dubai Branch, California Office
+         */
+        title?: string | null;
+        /**
+         * Check if this is the main headquarters location
+         */
+        isPrimary?: boolean | null;
+        /**
+         * Street / Suite / Building name
+         */
+        addressLine1: string;
+        /**
+         * City, State, Zip, Country
+         */
+        addressLine2?: string | null;
+        /**
+         * Optional phone number specific to this branch (leave empty to use main phone)
+         */
+        phone?: string | null;
+        /**
+         * Optional email address specific to this branch (leave empty to use main email)
+         */
+        email?: string | null;
+        /**
+         * Direct Google Maps link for this specific location
+         */
+        mapsUrl?: string | null;
+        id?: string | null;
+      }[]
+    | null;
   /**
-   * Headquarters Address Line 2 (City, State, Zip, Country)
+   * Headquarters Address Line 1
    */
-  addressLine2: string;
+  addressLine1?: string | null;
+  /**
+   * Headquarters Address Line 2
+   */
+  addressLine2?: string | null;
   /**
    * Google Maps embed iframe URL shown on the Contact page
    */
@@ -818,6 +854,18 @@ export interface ContactInfoSelect<T extends boolean = true> {
   emergencyPhone?: T;
   supportEmail?: T;
   salesEmail?: T;
+  addresses?:
+    | T
+    | {
+        title?: T;
+        isPrimary?: T;
+        addressLine1?: T;
+        addressLine2?: T;
+        phone?: T;
+        email?: T;
+        mapsUrl?: T;
+        id?: T;
+      };
   addressLine1?: T;
   addressLine2?: T;
   mapsEmbedUrl?: T;

@@ -374,6 +374,17 @@ export async function getHomeProductRangeDynamic(): Promise<ProductItem[]> {
 }
 
 // ── Contact & Company Info ────────────────────────────────────────────────
+export interface OfficeAddressItem {
+  id?: string;
+  title?: string;
+  addressLine1: string;
+  addressLine2?: string;
+  isPrimary?: boolean;
+  phone?: string;
+  email?: string;
+  mapsUrl?: string;
+}
+
 export interface ContactInfoData {
   companyName: string;
   phone: string;
@@ -382,6 +393,7 @@ export interface ContactInfoData {
   salesEmail: string;
   addressLine1: string;
   addressLine2: string;
+  addresses: OfficeAddressItem[];
   mapsEmbedUrl: string;
   footerReliableTitle: string;
   footerReliableDescription: string;
@@ -395,6 +407,16 @@ export const DEFAULT_CONTACT_INFO: ContactInfoData = {
   salesEmail: "sales@fire-watch.co",
   addressLine1: "22982 La Cadena Dr. Suite 211",
   addressLine2: "Laguna Hills, CA 92653 – USA",
+  addresses: [
+    {
+      title: "Our Headquarters",
+      addressLine1: "22982 La Cadena Dr. Suite 211",
+      addressLine2: "Laguna Hills, CA 92653 – USA",
+      isPrimary: true,
+      mapsUrl:
+        "https://maps.google.com/maps?q=22982%20La%20Cadena%20Dr%20Suite%20211,%20Laguna%20Hills,%20CA%2092653",
+    },
+  ],
   mapsEmbedUrl:
     "https://maps.google.com/maps?q=22982%20La%20Cadena%20Dr%20Suite%20211,%20Laguna%20Hills,%20CA%2092653&t=&z=15&ie=UTF8&iwloc=&output=embed",
   footerReliableTitle: "RELIABLE FIRE PROTECTION",
@@ -421,14 +443,45 @@ export async function getContactInfoDynamic(): Promise<ContactInfoData> {
     }
 
     const doc = result.docs[0] as any;
+
+    // Resolve multiple addresses from addresses array or fallback to addressLine1/2
+    const rawAddresses: OfficeAddressItem[] =
+      Array.isArray(doc.addresses) && doc.addresses.length > 0
+        ? doc.addresses.map((a: any) => ({
+            id: a.id || String(a._id || ""),
+            title: a.title || "Office",
+            addressLine1: a.addressLine1 || "",
+            addressLine2: a.addressLine2 || "",
+            isPrimary: Boolean(a.isPrimary),
+            phone: a.phone || undefined,
+            email: a.email || undefined,
+            mapsUrl: a.mapsUrl || undefined,
+          }))
+        : [
+            {
+              title: "Our Headquarters",
+              addressLine1: doc.addressLine1 || DEFAULT_CONTACT_INFO.addressLine1,
+              addressLine2: doc.addressLine2 || DEFAULT_CONTACT_INFO.addressLine2,
+              isPrimary: true,
+            },
+          ];
+
+    // Primary address or first address
+    const primaryAddr =
+      rawAddresses.find((a) => a.isPrimary) || rawAddresses[0] || {
+        addressLine1: DEFAULT_CONTACT_INFO.addressLine1,
+        addressLine2: DEFAULT_CONTACT_INFO.addressLine2,
+      };
+
     const data: ContactInfoData = {
       companyName: doc.companyName || DEFAULT_CONTACT_INFO.companyName,
       phone: doc.phone || DEFAULT_CONTACT_INFO.phone,
       emergencyPhone: doc.emergencyPhone || DEFAULT_CONTACT_INFO.emergencyPhone,
       supportEmail: doc.supportEmail || DEFAULT_CONTACT_INFO.supportEmail,
       salesEmail: doc.salesEmail || DEFAULT_CONTACT_INFO.salesEmail,
-      addressLine1: doc.addressLine1 || DEFAULT_CONTACT_INFO.addressLine1,
-      addressLine2: doc.addressLine2 || DEFAULT_CONTACT_INFO.addressLine2,
+      addressLine1: primaryAddr.addressLine1,
+      addressLine2: primaryAddr.addressLine2 || "",
+      addresses: rawAddresses,
       mapsEmbedUrl: doc.mapsEmbedUrl || DEFAULT_CONTACT_INFO.mapsEmbedUrl,
       footerReliableTitle:
         doc.footerReliableTitle || DEFAULT_CONTACT_INFO.footerReliableTitle,

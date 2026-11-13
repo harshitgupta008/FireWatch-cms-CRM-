@@ -5,7 +5,7 @@ import Modal from "@/ui/modal/Modal";
 import ContactForm from "./ContactForm";
 import SectionLabel from "@/ui/typography/SectionLabel";
 import { FiPhone, FiMail, FiMapPin } from "react-icons/fi";
-import type { ContactInfoData } from "@/lib/payload";
+import type { ContactInfoData, OfficeAddressItem } from "@/lib/payload";
 
 export interface ContactFormModalProps {
   isOpen: boolean;
@@ -48,12 +48,30 @@ export default function ContactFormModal({
   const emergencyPhone =
     contactData?.emergencyPhone || contactData?.phone || "+1 (559) 425 0042";
   const supportEmail = contactData?.supportEmail || "info@fire-watch.co";
-  const headquarters = [
-    contactData?.addressLine1 || "22982 La Cadena Dr. Suite 211",
-    contactData?.addressLine2 || "Laguna Hills, CA 92653 – USA",
-  ]
-    .filter(Boolean)
-    .join("\n");
+
+  const addresses: OfficeAddressItem[] =
+    contactData?.addresses && contactData.addresses.length > 0
+      ? contactData.addresses
+      : [
+          {
+            title: "Our Headquarters",
+            addressLine1:
+              contactData?.addressLine1 || "22982 La Cadena Dr. Suite 211",
+            addressLine2:
+              contactData?.addressLine2 || "Laguna Hills, CA 92653 – USA",
+            isPrimary: true,
+          },
+        ];
+
+  const addressItems = addresses.map((addr, idx) => ({
+    id: `address-${idx}`,
+    icon: FiMapPin,
+    title:
+      addr.title ||
+      (addresses.length > 1 ? `Location ${idx + 1}` : "Our Headquarters"),
+    value: [addr.addressLine1, addr.addressLine2].filter(Boolean).join("\n"),
+    href: addr.mapsUrl || "#",
+  }));
 
   const contactItems = [
     {
@@ -70,13 +88,7 @@ export default function ContactFormModal({
       value: supportEmail,
       href: `mailto:${supportEmail}`,
     },
-    {
-      id: "headquarters",
-      icon: FiMapPin,
-      title: "Our Headquarters",
-      value: headquarters,
-      href: "#",
-    },
+    ...addressItems,
   ];
 
   return (
@@ -102,7 +114,13 @@ export default function ContactFormModal({
       </p>
 
       {/* Responsive Contact Info Bar Section */}
-      <div className="w-full max-w-[952px] p-3 sm:p-4 mb-5 sm:mb-8 grid grid-cols-1 lg:grid-cols-3 gap-3 md:gap-4 text-left items-center">
+      <div
+        className={`w-full max-w-[952px] p-3 sm:p-4 mb-5 sm:mb-8 grid grid-cols-1 ${
+          contactItems.length <= 3
+            ? "lg:grid-cols-3"
+            : "sm:grid-cols-2 lg:grid-cols-4"
+        } gap-3 md:gap-4 text-left items-center`}
+      >
         {contactItems.map((item) => (
           <div key={item.id} className="flex items-center gap-3 px-1 sm:px-2">
             <div className="w-[40px] h-[40px] sm:w-[44px] sm:h-[44px] rounded-[20px] sm:rounded-[22px] border border-modal-input-border bg-modal-input-bg flex items-center justify-center text-white shrink-0">
@@ -115,6 +133,12 @@ export default function ContactFormModal({
               {item.href !== "#" ? (
                 <a
                   href={item.href}
+                  target={item.href.startsWith("http") ? "_blank" : undefined}
+                  rel={
+                    item.href.startsWith("http")
+                      ? "noopener noreferrer"
+                      : undefined
+                  }
                   className="text-text-gray-light hover:text-white transition-colors font-helvetica font-normal text-[13px] sm:text-[14px] leading-[1.5] tracking-[-0.01em] whitespace-pre-line break-words"
                 >
                   {item.value}

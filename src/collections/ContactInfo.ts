@@ -17,7 +17,7 @@ export const ContactInfo: CollectionConfig = {
       "updatedAt",
     ],
     description:
-      "Manage company contact details, emergency line, support & sales emails, headquarters address, Google Maps link, and footer messaging.",
+      "Manage company contact details, emergency lines, support & sales emails, single or multiple office addresses, Google Maps link, and footer messaging.",
   },
   access: {
     read: () => true,
@@ -86,31 +86,145 @@ export const ContactInfo: CollectionConfig = {
         },
       ],
     },
+
+    // ── MULTIPLE OFFICE ADDRESSES ──────────────────────────────────────────
     {
-      type: "row",
+      name: "addresses",
+      type: "array",
+      label: "Office & Location Addresses (Multiple)",
+      labels: {
+        singular: "Office Address",
+        plural: "Office Addresses",
+      },
+      admin: {
+        description:
+          "Add one or multiple office/branch addresses. Click '+ Add Office Address' to add more locations.",
+      },
       fields: [
         {
-          name: "addressLine1",
-          type: "text",
-          required: true,
-          defaultValue: "22982 La Cadena Dr. Suite 211",
-          admin: {
-            width: "50%",
-            description: "Headquarters Address Line 1 (Street / Suite)",
-          },
+          type: "row",
+          fields: [
+            {
+              name: "title",
+              type: "text",
+              label: "Location Title",
+              defaultValue: "Our Headquarters",
+              admin: {
+                width: "60%",
+                description:
+                  "e.g. Our Headquarters, Regional Office, Dubai Branch, California Office",
+              },
+            },
+            {
+              name: "isPrimary",
+              type: "checkbox",
+              label: "Primary Headquarters",
+              defaultValue: false,
+              admin: {
+                width: "40%",
+                description: "Check if this is the main headquarters location",
+              },
+            },
+          ],
         },
         {
-          name: "addressLine2",
+          type: "row",
+          fields: [
+            {
+              name: "addressLine1",
+              type: "text",
+              required: true,
+              label: "Address Line 1",
+              defaultValue: "22982 La Cadena Dr. Suite 211",
+              admin: {
+                width: "50%",
+                description: "Street / Suite / Building name",
+              },
+            },
+            {
+              name: "addressLine2",
+              type: "text",
+              label: "Address Line 2",
+              defaultValue: "Laguna Hills, CA 92653 – USA",
+              admin: {
+                width: "50%",
+                description: "City, State, Zip, Country",
+              },
+            },
+          ],
+        },
+        {
+          type: "row",
+          fields: [
+            {
+              name: "phone",
+              type: "text",
+              label: "Branch Phone (Optional)",
+              admin: {
+                width: "50%",
+                description:
+                  "Optional phone number specific to this branch (leave empty to use main phone)",
+              },
+            },
+            {
+              name: "email",
+              type: "text",
+              label: "Branch Email (Optional)",
+              admin: {
+                width: "50%",
+                description:
+                  "Optional email address specific to this branch (leave empty to use main email)",
+              },
+            },
+          ],
+        },
+        {
+          name: "mapsUrl",
           type: "text",
-          required: true,
-          defaultValue: "Laguna Hills, CA 92653 – USA",
+          label: "Google Maps URL (Optional)",
           admin: {
-            width: "50%",
-            description: "Headquarters Address Line 2 (City, State, Zip, Country)",
+            description: "Direct Google Maps link for this specific location",
           },
         },
       ],
     },
+
+    // ── FALLBACK SINGLE ADDRESS FIELDS (FOR BACKWARD COMPATIBILITY) ──────
+    {
+      type: "collapsible",
+      label: "Legacy Single Address (Fallback)",
+      admin: {
+        initCollapsed: true,
+        description:
+          "Used as fallback only if no entries are added to the 'Office & Location Addresses' array above.",
+      },
+      fields: [
+        {
+          type: "row",
+          fields: [
+            {
+              name: "addressLine1",
+              type: "text",
+              defaultValue: "22982 La Cadena Dr. Suite 211",
+              admin: {
+                width: "50%",
+                description: "Headquarters Address Line 1",
+              },
+            },
+            {
+              name: "addressLine2",
+              type: "text",
+              defaultValue: "Laguna Hills, CA 92653 – USA",
+              admin: {
+                width: "50%",
+                description: "Headquarters Address Line 2",
+              },
+            },
+          ],
+        },
+      ],
+    },
+
     {
       name: "mapsEmbedUrl",
       type: "textarea",
@@ -140,4 +254,3 @@ export const ContactInfo: CollectionConfig = {
     },
   ],
 };
-

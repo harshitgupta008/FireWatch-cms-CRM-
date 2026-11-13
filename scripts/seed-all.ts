@@ -210,6 +210,16 @@ export const STATIC_CONTACT_INFO = {
   salesEmail: "sales@fire-watch.co",
   addressLine1: "22982 La Cadena Dr. Suite 211",
   addressLine2: "Laguna Hills, CA 92653 – USA",
+  addresses: [
+    {
+      title: "Our Headquarters",
+      addressLine1: "22982 La Cadena Dr. Suite 211",
+      addressLine2: "Laguna Hills, CA 92653 – USA",
+      isPrimary: true,
+      mapsUrl:
+        "https://maps.google.com/maps?q=22982%20La%20Cadena%20Dr%20Suite%20211,%20Laguna%20Hills,%20CA%2092653",
+    },
+  ],
   mapsEmbedUrl:
     "https://maps.google.com/maps?q=22982%20La%20Cadena%20Dr%20Suite%20211,%20Laguna%20Hills,%20CA%2092653&t=&z=15&ie=UTF8&iwloc=&output=embed",
   footerReliableTitle: "RELIABLE FIRE PROTECTION",

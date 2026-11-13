@@ -51,13 +51,33 @@ export default async function Footer({
                 CONTACT US
               </h4>
               <ul className="flex flex-col gap-4 md:gap-[38px] lg:gap-6 xl:gap-[38px] h-full">
-                <li className="flex items-start gap-3 md:gap-4">
-                  <HiOutlineLocationMarker className="text-white text-lg md:text-xl flex-shrink-0 mt-1" />
-                  <span className="text-text-light/80 text-[15px] md:text-[16px] font-normal leading-[1.48] whitespace-pre-line">
-                    {contactInfo.addressLine1}
-                    {contactInfo.addressLine2 ? `\n${contactInfo.addressLine2}` : ""}
-                  </span>
-                </li>
+                {/* Dynamic Multiple Addresses */}
+                {contactInfo.addresses && contactInfo.addresses.length > 0 ? (
+                  contactInfo.addresses.map((addr, idx) => (
+                    <li key={idx} className="flex items-start gap-3 md:gap-4">
+                      <HiOutlineLocationMarker className="text-white text-lg md:text-xl flex-shrink-0 mt-1" />
+                      <div className="flex flex-col">
+                        {contactInfo.addresses.length > 1 && addr.title && (
+                          <span className="text-white/90 text-[12px] font-semibold uppercase tracking-wider mb-0.5">
+                            {addr.title}
+                          </span>
+                        )}
+                        <span className="text-text-light/80 text-[15px] md:text-[16px] font-normal leading-[1.48] whitespace-pre-line">
+                          {addr.addressLine1}
+                          {addr.addressLine2 ? `\n${addr.addressLine2}` : ""}
+                        </span>
+                      </div>
+                    </li>
+                  ))
+                ) : (
+                  <li className="flex items-start gap-3 md:gap-4">
+                    <HiOutlineLocationMarker className="text-white text-lg md:text-xl flex-shrink-0 mt-1" />
+                    <span className="text-text-light/80 text-[15px] md:text-[16px] font-normal leading-[1.48] whitespace-pre-line">
+                      {contactInfo.addressLine1}
+                      {contactInfo.addressLine2 ? `\n${contactInfo.addressLine2}` : ""}
+                    </span>
+                  </li>
+                )}
 
                 <li className="flex items-start gap-3 md:gap-4">
                   <FiPhone className="text-white text-lg md:text-xl flex-shrink-0 mt-1" />
