@@ -8,6 +8,7 @@ interface BannerProps {
   bgImage: string;
   buttonText?: string;
   buttonLink?: string;
+  onButtonClick?: () => void;
   heightClass?: string;
   mobileImageClass?: string;
   overlayClass?: string;
@@ -19,6 +20,7 @@ export default function Banner({
   bgImage,
   buttonText,
   buttonLink,
+  onButtonClick,
   heightClass = "min-h-[600px] lg:min-h-0 lg:h-[840px]",
   mobileImageClass = "object-cover object-center",
   overlayClass = "bg-black/10 lg:hidden",
@@ -53,9 +55,15 @@ export default function Banner({
               {description}
             </p>
 
-            {buttonText && buttonLink && (
+            {buttonText && (onButtonClick || buttonLink) && (
               <div className="mt-8 lg:mt-12">
-                <Button href={buttonLink}>{buttonText}</Button>
+                {onButtonClick ? (
+                  <Button onClick={onButtonClick} type="button">
+                    {buttonText}
+                  </Button>
+                ) : (
+                  <Button href={buttonLink}>{buttonText}</Button>
+                )}
               </div>
             )}
           </div>
