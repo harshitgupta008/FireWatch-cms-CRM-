@@ -202,6 +202,39 @@ export const STATIC_NEWS_ITEMS = [
   },
 ];
 
+export const STATIC_CONTACT_INFO = {
+  companyName: "Fire Watch",
+  phone: "+1 (559) 425 0042",
+  emergencyPhone: "+1 (559) 425 0042",
+  supportEmail: "info@fire-watch.co",
+  salesEmail: "sales@fire-watch.co",
+  addressLine1: "22982 La Cadena Dr. Suite 211",
+  addressLine2: "Laguna Hills, CA 92653 – USA",
+  mapsEmbedUrl:
+    "https://maps.google.com/maps?q=22982%20La%20Cadena%20Dr%20Suite%20211,%20Laguna%20Hills,%20CA%2092653&t=&z=15&ie=UTF8&iwloc=&output=embed",
+  footerReliableTitle: "RELIABLE FIRE PROTECTION",
+  footerReliableDescription:
+    "Fire watch is a Progressive and Reliable company that offers superior fire detection and suppression systems with excellent local support.",
+};
+
+export const STATIC_CERTIFICATIONS = [
+  {
+    name: "UL Listed",
+    image: "/assets/footer/listed.webp",
+    order: 1,
+  },
+  {
+    name: "FM Approved",
+    image: "/assets/footer/approved.webp",
+    order: 2,
+  },
+  {
+    name: "NFPA",
+    image: "/assets/footer/nfpa.webp",
+    order: 3,
+  },
+];
+
 // ── Main Seeder ───────────────────────────────────────────────────────────
 export async function seedAll() {
   const dbUri = process.env.DATABASE_URI || process.env.MONGODB_URI || "";
@@ -563,6 +596,69 @@ export async function seedAll() {
     totalNews++;
   }
 
+  // ── PHASE 6: CONTACT & COMPANY INFO ─────────────────────────────────────
+  console.log("\n--------------------------------------------------------");
+  console.log("  PHASE 6: Seeding Contact & Company Info");
+  console.log("--------------------------------------------------------");
+
+  let totalContact = 0;
+  const existingContact = await payload.find({
+    collection: "contact-info" as any,
+    limit: 1,
+    overrideAccess: true,
+  });
+
+  if (existingContact.totalDocs > 0) {
+    await payload.update({
+      collection: "contact-info" as any,
+      id: existingContact.docs[0].id,
+      data: STATIC_CONTACT_INFO,
+      overrideAccess: true,
+    });
+    console.log(`  ↻ [Contact Info] Updated company contact details`);
+  } else {
+    await payload.create({
+      collection: "contact-info" as any,
+      data: STATIC_CONTACT_INFO,
+      overrideAccess: true,
+    });
+    console.log(`  + [Contact Info] Created company contact details`);
+  }
+  totalContact++;
+
+  // ── PHASE 7: CERTIFICATIONS (FOOTER) ────────────────────────────────────
+  console.log("\n--------------------------------------------------------");
+  console.log("  PHASE 7: Seeding Certifications (Footer Badges)");
+  console.log("--------------------------------------------------------");
+
+  let totalCerts = 0;
+  for (const cert of STATIC_CERTIFICATIONS) {
+    const existingCert = await payload.find({
+      collection: "certifications" as any,
+      where: { name: { equals: cert.name } },
+      limit: 1,
+      overrideAccess: true,
+    });
+
+    if (existingCert.totalDocs > 0) {
+      await payload.update({
+        collection: "certifications" as any,
+        id: existingCert.docs[0].id,
+        data: cert,
+        overrideAccess: true,
+      });
+      console.log(`  ↻ [Certifications] Updated: ${cert.name}`);
+    } else {
+      await payload.create({
+        collection: "certifications" as any,
+        data: cert,
+        overrideAccess: true,
+      });
+      console.log(`  + [Certifications] Created: ${cert.name}`);
+    }
+    totalCerts++;
+  }
+
   // ── SUMMARY REPORT ──────────────────────────────────────────────────────
   console.log("\n========================================================");
   console.log("  🎉 FULL SEEDING COMPLETE");
@@ -574,6 +670,8 @@ export async function seedAll() {
   console.log(`  ✓ Team Members:          ${totalTeam}`);
   console.log(`  ✓ Home Product Range:    ${totalProductRange}`);
   console.log(`  ✓ News & Updates:        ${totalNews}`);
+  console.log(`  ✓ Contact & Company Info: ${totalContact}`);
+  console.log(`  ✓ Certifications:        ${totalCerts}`);
   console.log("========================================================");
   console.log("  Admin Login: http://localhost:3000/admin");
   console.log(`  Default Admin: ${defaultEmail}`);

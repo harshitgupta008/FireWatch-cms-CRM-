@@ -14,6 +14,8 @@ import { Products } from "./collections/Products";
 import { TeamMembers } from "./collections/TeamMembers";
 import { News } from "./collections/News";
 import { HomeProductRange } from "./collections/HomeProductRange";
+import { ContactInfo } from "./collections/ContactInfo";
+import { Certifications } from "./collections/Certifications";
 
 const filename = fileURLToPath(import.meta.url);
 const dirname = path.dirname(filename);
@@ -41,6 +43,8 @@ export default buildConfig({
     TeamMembers,
     News,
     HomeProductRange,
+    ContactInfo,
+    Certifications,
   ],
   plugins: [
     ...(process.env.BLOB_READ_WRITE_TOKEN

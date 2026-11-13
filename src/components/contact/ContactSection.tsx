@@ -2,13 +2,92 @@
 
 import React, { useState } from "react";
 import { CONTACT_INFO_DATA, GOOGLE_MAPS_EMBED_URL } from "./constants";
+import type { ContactInfoData } from "@/lib/payload";
 
-export default function ContactSection() {
+interface ContactSectionProps {
+  contactInfo?: ContactInfoData;
+}
+
+export default function ContactSection({ contactInfo }: ContactSectionProps) {
   const [isMapActive, setIsMapActive] = useState(false);
+
+  // Dynamic details or fallback to static constants
+  const details = [
+    {
+      id: "phone",
+      label: "Phone",
+      values: [contactInfo?.phone || "+1 (559) 425 0042"],
+      linkPrefix: "tel:",
+      icon: (
+        <svg
+          width="20"
+          height="20"
+          viewBox="0 0 24 24"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true"
+        >
+          <path
+            d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.57.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1.02l-2.2 2.2z"
+            fill="white"
+          />
+        </svg>
+      ),
+    },
+    {
+      id: "address",
+      label: "Address",
+      values: [
+        contactInfo?.addressLine1 || "22982 La Cadena Dr. Suite 211",
+        contactInfo?.addressLine2 || "Laguna Hills, CA 92653 – USA",
+      ].filter(Boolean),
+      icon: (
+        <svg
+          width="20"
+          height="20"
+          viewBox="0 0 24 24"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true"
+        >
+          <path
+            d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"
+            fill="white"
+          />
+        </svg>
+      ),
+    },
+    {
+      id: "inquiries",
+      label: "General Inquiries",
+      values: [
+        contactInfo?.salesEmail || "sales@fire-watch.co",
+        contactInfo?.supportEmail || "info@fire-watch.co",
+      ].filter(Boolean),
+      linkPrefix: "mailto:",
+      icon: (
+        <svg
+          width="20"
+          height="20"
+          viewBox="0 0 24 24"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true"
+        >
+          <path
+            d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"
+            fill="white"
+          />
+        </svg>
+      ),
+    },
+  ];
+
+  const mapUrl = contactInfo?.mapsEmbedUrl || GOOGLE_MAPS_EMBED_URL;
 
   return (
     <section className="bg-white w-full flex flex-col items-center px-5 md:px-10 lg:px-14 py-12 md:py-16 ">
-      <div className="w-full flex flex-col gap-10  ">
+      <div className="w-full flex flex-col gap-10">
         <div className="w-full flex flex-col items-center gap-4">
           <h2 className="text-[28px] sm:text-[36px] lg:text-[48px] font-medium font-helvetica text-text-dark leading-[1.16] tracking-[-0.01em] text-center">
             {CONTACT_INFO_DATA.title}
@@ -19,7 +98,7 @@ export default function ContactSection() {
         </div>
 
         <div className="w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-5">
-          {CONTACT_INFO_DATA.details.map((item) => (
+          {details.map((item) => (
             <div
               key={item.id}
               className="flex flex-col items-center gap-4 rounded-2xl bg-c-f7f7f7 px-5 py-4 sm:py-5 md:min-h-[180px] xl:min-h-[216px]"
@@ -73,7 +152,7 @@ export default function ContactSection() {
         >
           <iframe
             title="Fire Watch Location Map"
-            src={GOOGLE_MAPS_EMBED_URL}
+            src={mapUrl}
             width="100%"
             height="100%"
             style={{ border: 0 }}

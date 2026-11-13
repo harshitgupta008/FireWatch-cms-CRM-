@@ -1,9 +1,35 @@
 import Image from "next/image";
 import Link from "next/link";
-import { CONTACT_INFO, EXPLORE_LINKS, SOCIAL_LINKS } from "./constants";
+import { EXPLORE_LINKS, SOCIAL_LINKS } from "./constants";
 import { FOOTER_ASSETS } from "@/assets";
+import { HiOutlineLocationMarker } from "react-icons/hi";
+import { FiPhone, FiMail } from "react-icons/fi";
+import {
+  getContactInfoDynamic,
+  getCertificationsDynamic,
+  type ContactInfoData,
+  type CertificationItem,
+} from "@/lib/payload";
 
-export default function Footer() {
+interface FooterProps {
+  contactInfo?: ContactInfoData;
+  certifications?: CertificationItem[];
+}
+
+export default async function Footer({
+  contactInfo: propContactInfo,
+  certifications: propCertifications,
+}: FooterProps = {}) {
+  const [fetchedContactInfo, fetchedCertifications] = await Promise.all([
+    propContactInfo ? Promise.resolve(propContactInfo) : getContactInfoDynamic(),
+    propCertifications
+      ? Promise.resolve(propCertifications)
+      : getCertificationsDynamic(),
+  ]);
+
+  const contactInfo = propContactInfo || fetchedContactInfo;
+  const certifications = propCertifications || fetchedCertifications;
+
   return (
     <footer className="w-full flex flex-col font-helvetica">
       <div className="bg-primary w-full flex justify-center px-5 md:px-[40px] lg:px-[56px] py-12 md:py-16 lg:py-[80px]">
@@ -19,65 +45,100 @@ export default function Footer() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-14 gap-y-8 md:gap-y-12 lg:gap-0">
+            {/* Column 1: Dynamic Contact Us */}
             <div className="flex flex-col lg:col-span-3 lg:border-r lg:border-white/20 lg:pr-3 xl:pr-5">
               <h4 className="text-white text-[18px] md:text-[20px] font-medium leading-[1.48] tracking-[-0.01em] uppercase mb-4 md:mb-8">
                 CONTACT US
               </h4>
               <ul className="flex flex-col gap-4 md:gap-[38px] lg:gap-6 xl:gap-[38px] h-full">
-                {CONTACT_INFO.map((info) => (
-                  <li key={info.id} className="flex items-start gap-3 md:gap-4">
-                    <info.icon className="text-white text-lg md:text-xl flex-shrink-0 mt-1" />
-                    <span className="text-text-light/80 text-[15px] md:text-[16px] font-normal leading-[1.48] whitespace-pre-line">
-                      {info.text}
-                    </span>
-                  </li>
-                ))}
+                <li className="flex items-start gap-3 md:gap-4">
+                  <HiOutlineLocationMarker className="text-white text-lg md:text-xl flex-shrink-0 mt-1" />
+                  <span className="text-text-light/80 text-[15px] md:text-[16px] font-normal leading-[1.48] whitespace-pre-line">
+                    {contactInfo.addressLine1}
+                    {contactInfo.addressLine2 ? `\n${contactInfo.addressLine2}` : ""}
+                  </span>
+                </li>
+
+                <li className="flex items-start gap-3 md:gap-4">
+                  <FiPhone className="text-white text-lg md:text-xl flex-shrink-0 mt-1" />
+                  <a
+                    href={`tel:${contactInfo.phone.replace(/[^+\d]/g, "")}`}
+                    className="text-text-light/80 text-[15px] md:text-[16px] font-normal leading-[1.48] hover:text-white transition-colors"
+                  >
+                    {contactInfo.phone}
+                  </a>
+                </li>
+
+                <li className="flex items-start gap-3 md:gap-4">
+                  <FiMail className="text-white text-lg md:text-xl flex-shrink-0 mt-1" />
+                  <a
+                    href={`mailto:${contactInfo.supportEmail}`}
+                    className="text-text-light/80 text-[15px] md:text-[16px] font-normal leading-[1.48] hover:text-white transition-colors break-all"
+                  >
+                    {contactInfo.supportEmail}
+                  </a>
+                </li>
+
+                <li className="flex items-start gap-3 md:gap-4">
+                  <FiMail className="text-white text-lg md:text-xl flex-shrink-0 mt-1" />
+                  <a
+                    href={`mailto:${contactInfo.salesEmail}`}
+                    className="text-text-light/80 text-[15px] md:text-[16px] font-normal leading-[1.48] hover:text-white transition-colors break-all"
+                  >
+                    {contactInfo.salesEmail}
+                  </a>
+                </li>
               </ul>
             </div>
 
+            {/* Column 2: Dynamic Certifications & Reliable Fire Protection */}
             <div className="flex flex-col lg:col-span-5 lg:border-r lg:border-white/20 lg:px-4 xl:px-10 h-full flex-grow">
               <h4 className="text-white text-[18px] md:text-[20px] font-medium leading-[1.48] tracking-[-0.01em] uppercase mb-4 md:mb-8">
                 OUR CERTIFICATIONS
               </h4>
               <div className="flex flex-wrap items-center gap-4 sm:gap-6 mb-6 md:mb-8">
-                <Image
-                  src={FOOTER_ASSETS.CERT_LISTED}
-                  alt="UL Listed"
-                  width={84}
-                  height={72}
-                  className="h-[46px] sm:h-[52px] w-auto object-contain"
-                  unoptimized={true}
-                />
-                <Image
-                  src={FOOTER_ASSETS.CERT_APPROVED}
-                  alt="FM Approved"
-                  width={84}
-                  height={72}
-                  className="h-[46px] sm:h-[52px] w-auto object-contain"
-                  unoptimized={true}
-                />
-                <Image
-                  src={FOOTER_ASSETS.CERT_NFPA}
-                  alt="NFPA"
-                  width={84}
-                  height={72}
-                  className="h-[46px] sm:h-[52px] w-auto object-contain"
-                  unoptimized={true}
-                />
+                {certifications.map((cert) => {
+                  const img = (
+                    <Image
+                      key={cert.id}
+                      src={cert.image}
+                      alt={cert.name}
+                      width={84}
+                      height={72}
+                      className="h-[46px] sm:h-[52px] w-auto object-contain"
+                      unoptimized={true}
+                    />
+                  );
+
+                  if (cert.link) {
+                    return (
+                      <a
+                        key={cert.id}
+                        href={cert.link}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-block transition-transform hover:scale-105"
+                      >
+                        {img}
+                      </a>
+                    );
+                  }
+
+                  return img;
+                })}
               </div>
 
               <div className="mt-auto">
                 <h4 className="text-white text-[18px] md:text-[20px] font-medium leading-[1.48] tracking-[-0.01em] uppercase mb-3 md:mb-4">
-                  RELIABLE FIRE PROTECTION
+                  {contactInfo.footerReliableTitle}
                 </h4>
                 <p className="text-text-light/80 text-[15px] md:text-[16px] font-normal leading-[1.48]">
-                  Fire watch is a Progressive and Reliable company that offers
-                  superior fire detection and suppression systems with excellent
-                  local support.
+                  {contactInfo.footerReliableDescription}
                 </p>
               </div>
             </div>
 
+            {/* Column 3: Explore Links */}
             <div className="flex flex-col lg:col-span-3 lg:border-r lg:border-white/20 lg:px-4 xl:px-10">
               <h4 className="text-white text-[18px] md:text-[20px] font-medium leading-[1.48] tracking-[-0.01em] uppercase mb-4 md:mb-6">
                 EXPLORE FIRE <br className="hidden sm:block" /> WATCH
@@ -96,6 +157,7 @@ export default function Footer() {
               </ul>
             </div>
 
+            {/* Column 4: Follow Us */}
             <div className="flex flex-col lg:col-span-3 lg:pl-4 xl:pl-10">
               <h4 className="text-white text-[18px] md:text-[20px] font-medium leading-[1.48] tracking-[-0.01em] uppercase mb-4 md:mb-8">
                 FOLLOW US

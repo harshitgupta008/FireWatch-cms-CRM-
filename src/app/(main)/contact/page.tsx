@@ -1,5 +1,8 @@
 import { Metadata } from "next";
 import Contact from "@/components/contact";
+import { getContactInfoDynamic } from "@/lib/payload";
+
+export const revalidate = 60;
 
 export const metadata: Metadata = {
   title: "Contact Us | Fire Watch",
@@ -7,10 +10,12 @@ export const metadata: Metadata = {
     "Have a question or need a reliable fire protection solution? Get in touch with the Fire Watch team.",
 };
 
-export default function ContactPage() {
+export default async function ContactPage() {
+  const contactInfo = await getContactInfoDynamic();
+
   return (
     <main className="w-full">
-      <Contact />
+      <Contact contactInfo={contactInfo} />
     </main>
   );
 }

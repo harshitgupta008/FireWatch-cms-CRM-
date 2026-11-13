@@ -29,12 +29,16 @@ let categoriesCache: CacheEntry<Category[]> | null = null;
 let teamCache: CacheEntry<TeamMemberItem[]> | null = null;
 let newsCache: CacheEntry<NewsItem[]> | null = null;
 let homeProductRangeCache: CacheEntry<ProductItem[]> | null = null;
+let contactInfoCache: CacheEntry<ContactInfoData> | null = null;
+let certificationsCache: CacheEntry<CertificationItem[]> | null = null;
 
 export function clearPayloadCache() {
   categoriesCache = null;
   teamCache = null;
   newsCache = null;
   homeProductRangeCache = null;
+  contactInfoCache = null;
+  certificationsCache = null;
 }
 
 // Helper to resolve image path or URL
@@ -366,5 +370,147 @@ export async function getHomeProductRangeDynamic(): Promise<ProductItem[]> {
   } catch (err) {
     console.error("Payload CMS getHomeProductRangeDynamic fallback to static data:", err);
     return PRODUCTS;
+  }
+}
+
+// ── Contact & Company Info ────────────────────────────────────────────────
+export interface ContactInfoData {
+  companyName: string;
+  phone: string;
+  emergencyPhone: string;
+  supportEmail: string;
+  salesEmail: string;
+  addressLine1: string;
+  addressLine2: string;
+  mapsEmbedUrl: string;
+  footerReliableTitle: string;
+  footerReliableDescription: string;
+}
+
+export const DEFAULT_CONTACT_INFO: ContactInfoData = {
+  companyName: "Fire Watch",
+  phone: "+1 (559) 425 0042",
+  emergencyPhone: "+1 (559) 425 0042",
+  supportEmail: "info@fire-watch.co",
+  salesEmail: "sales@fire-watch.co",
+  addressLine1: "22982 La Cadena Dr. Suite 211",
+  addressLine2: "Laguna Hills, CA 92653 – USA",
+  mapsEmbedUrl:
+    "https://maps.google.com/maps?q=22982%20La%20Cadena%20Dr%20Suite%20211,%20Laguna%20Hills,%20CA%2092653&t=&z=15&ie=UTF8&iwloc=&output=embed",
+  footerReliableTitle: "RELIABLE FIRE PROTECTION",
+  footerReliableDescription:
+    "Fire watch is a Progressive and Reliable company that offers superior fire detection and suppression systems with excellent local support.",
+};
+
+export async function getContactInfoDynamic(): Promise<ContactInfoData> {
+  const now = Date.now();
+  if (contactInfoCache && now - contactInfoCache.timestamp < CACHE_TTL_MS) {
+    return contactInfoCache.data;
+  }
+
+  try {
+    const payload = await getPayloadClient();
+    const result = await payload.find({
+      collection: "contact-info" as any,
+      limit: 1,
+      overrideAccess: true,
+    });
+
+    if (!result?.docs || result.docs.length === 0) {
+      return DEFAULT_CONTACT_INFO;
+    }
+
+    const doc = result.docs[0] as any;
+    const data: ContactInfoData = {
+      companyName: doc.companyName || DEFAULT_CONTACT_INFO.companyName,
+      phone: doc.phone || DEFAULT_CONTACT_INFO.phone,
+      emergencyPhone: doc.emergencyPhone || DEFAULT_CONTACT_INFO.emergencyPhone,
+      supportEmail: doc.supportEmail || DEFAULT_CONTACT_INFO.supportEmail,
+      salesEmail: doc.salesEmail || DEFAULT_CONTACT_INFO.salesEmail,
+      addressLine1: doc.addressLine1 || DEFAULT_CONTACT_INFO.addressLine1,
+      addressLine2: doc.addressLine2 || DEFAULT_CONTACT_INFO.addressLine2,
+      mapsEmbedUrl: doc.mapsEmbedUrl || DEFAULT_CONTACT_INFO.mapsEmbedUrl,
+      footerReliableTitle:
+        doc.footerReliableTitle || DEFAULT_CONTACT_INFO.footerReliableTitle,
+      footerReliableDescription:
+        doc.footerReliableDescription ||
+        DEFAULT_CONTACT_INFO.footerReliableDescription,
+    };
+
+    contactInfoCache = { data, timestamp: now };
+    return data;
+  } catch (err) {
+    console.error("Payload CMS getContactInfoDynamic fallback to static data:", err);
+    return DEFAULT_CONTACT_INFO;
+  }
+}
+
+// ── Certifications ────────────────────────────────────────────────────────
+export interface CertificationItem {
+  id: string;
+  name: string;
+  image: string;
+  order?: number;
+  link?: string;
+}
+
+export const DEFAULT_CERTIFICATIONS: CertificationItem[] = [
+  {
+    id: "cert-1",
+    name: "UL Listed",
+    image: "/assets/footer/listed.webp",
+    order: 1,
+  },
+  {
+    id: "cert-2",
+    name: "FM Approved",
+    image: "/assets/footer/approved.webp",
+    order: 2,
+  },
+  {
+    id: "cert-3",
+    name: "NFPA",
+    image: "/assets/footer/nfpa.webp",
+    order: 3,
+  },
+];
+
+export async function getCertificationsDynamic(): Promise<CertificationItem[]> {
+  const now = Date.now();
+  if (certificationsCache && now - certificationsCache.timestamp < CACHE_TTL_MS) {
+    return certificationsCache.data;
+  }
+
+  try {
+    const payload = await getPayloadClient();
+    const result = await payload.find({
+      collection: "certifications" as any,
+      limit: 100,
+      sort: "order",
+      overrideAccess: true,
+    });
+
+    if (!result?.docs || result.docs.length === 0) {
+      return DEFAULT_CERTIFICATIONS;
+    }
+
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    const items = result.docs.map((doc: any, index: number) => ({
+      id: String(doc.id),
+      name: doc.name || "",
+      image:
+        resolveImage(doc) ||
+        doc.image ||
+        DEFAULT_CERTIFICATIONS[index % DEFAULT_CERTIFICATIONS.length]?.image ||
+        "/assets/home/favicon.svg",
+      order: doc.order ?? index + 1,
+      link: doc.link || undefined,
+    }));
+
+    certificationsCache = { data: items, timestamp: now };
+    return items;
+  } catch (err) {
+    console.error("Payload CMS getCertificationsDynamic fallback to static data:", err);
+    return DEFAULT_CERTIFICATIONS;
   }
 }

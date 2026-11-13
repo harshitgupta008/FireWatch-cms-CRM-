@@ -75,6 +75,8 @@ export interface Config {
     'team-members': TeamMember;
     news: News;
     'home-product-range': HomeProductRange;
+    'contact-info': ContactInfo;
+    certifications: Certification;
     'payload-kv': PayloadKv;
     'payload-locked-documents': PayloadLockedDocument;
     'payload-preferences': PayloadPreference;
@@ -90,6 +92,8 @@ export interface Config {
     'team-members': TeamMembersSelect<false> | TeamMembersSelect<true>;
     news: NewsSelect<false> | NewsSelect<true>;
     'home-product-range': HomeProductRangeSelect<false> | HomeProductRangeSelect<true>;
+    'contact-info': ContactInfoSelect<false> | ContactInfoSelect<true>;
+    certifications: CertificationsSelect<false> | CertificationsSelect<true>;
     'payload-kv': PayloadKvSelect<false> | PayloadKvSelect<true>;
     'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
     'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
@@ -455,6 +459,88 @@ export interface HomeProductRange {
   createdAt: string;
 }
 /**
+ * Manage company contact details, emergency line, support & sales emails, headquarters address, Google Maps link, and footer messaging.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "contact-info".
+ */
+export interface ContactInfo {
+  id: string;
+  /**
+   * Company or Organization Name
+   */
+  companyName: string;
+  /**
+   * Main phone number (used on Contact Us page & Footer)
+   */
+  phone: string;
+  /**
+   * 24/7 Monitoring & Emergency phone (used in Contact Modal Popup)
+   */
+  emergencyPhone: string;
+  /**
+   * Technical Support & Info email (e.g. info@fire-watch.co)
+   */
+  supportEmail: string;
+  /**
+   * General Inquiries & Sales email (e.g. sales@fire-watch.co)
+   */
+  salesEmail: string;
+  /**
+   * Headquarters Address Line 1 (Street / Suite)
+   */
+  addressLine1: string;
+  /**
+   * Headquarters Address Line 2 (City, State, Zip, Country)
+   */
+  addressLine2: string;
+  /**
+   * Google Maps embed iframe URL shown on the Contact page
+   */
+  mapsEmbedUrl?: string | null;
+  /**
+   * Footer section title (default: RELIABLE FIRE PROTECTION)
+   */
+  footerReliableTitle?: string | null;
+  /**
+   * Footer section description shown under the certifications block
+   */
+  footerReliableDescription?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * Manage certification badges (UL Listed, FM Approved, NFPA, etc.) displayed in the website Footer.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "certifications".
+ */
+export interface Certification {
+  id: string;
+  /**
+   * Certification name (e.g. UL Listed, FM Approved, NFPA)
+   */
+  name: string;
+  /**
+   * Upload badge logo or select from Media library. Recommended height: ~70px.
+   */
+  imageFile?: (string | null) | Media;
+  /**
+   * Direct image path (e.g. /assets/footer/listed.webp). Automatically populated when an image is uploaded above.
+   */
+  image?: string | null;
+  /**
+   * Display sort order (lowest number appears first)
+   */
+  order?: number | null;
+  /**
+   * Optional link when clicking the certification badge (e.g. https://www.ul.com)
+   */
+  link?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "payload-kv".
  */
@@ -509,6 +595,14 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'home-product-range';
         value: string | HomeProductRange;
+      } | null)
+    | ({
+        relationTo: 'contact-info';
+        value: string | ContactInfo;
+      } | null)
+    | ({
+        relationTo: 'certifications';
+        value: string | Certification;
       } | null);
   globalSlug?: string | null;
   user: {
@@ -711,6 +805,37 @@ export interface HomeProductRangeSelect<T extends boolean = true> {
   link?: T;
   isDark?: T;
   order?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "contact-info_select".
+ */
+export interface ContactInfoSelect<T extends boolean = true> {
+  companyName?: T;
+  phone?: T;
+  emergencyPhone?: T;
+  supportEmail?: T;
+  salesEmail?: T;
+  addressLine1?: T;
+  addressLine2?: T;
+  mapsEmbedUrl?: T;
+  footerReliableTitle?: T;
+  footerReliableDescription?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "certifications_select".
+ */
+export interface CertificationsSelect<T extends boolean = true> {
+  name?: T;
+  imageFile?: T;
+  image?: T;
+  order?: T;
+  link?: T;
   updatedAt?: T;
   createdAt?: T;
 }

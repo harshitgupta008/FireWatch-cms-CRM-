@@ -1,40 +1,80 @@
 "use client";
 
-import React from "react";
+import React, { useState, useEffect } from "react";
 import Modal from "@/ui/modal/Modal";
 import ContactForm from "./ContactForm";
 import SectionLabel from "@/ui/typography/SectionLabel";
 import { FiPhone, FiMail, FiMapPin } from "react-icons/fi";
+import type { ContactInfoData } from "@/lib/payload";
 
 export interface ContactFormModalProps {
   isOpen: boolean;
   onClose: () => void;
+  contactInfo?: ContactInfoData;
 }
 
 export default function ContactFormModal({
   isOpen,
   onClose,
+  contactInfo: initialContactInfo,
 }: ContactFormModalProps) {
+  const [contactData, setContactData] = useState<ContactInfoData | undefined>(
+    initialContactInfo
+  );
+
+  useEffect(() => {
+    if (initialContactInfo) {
+      setContactData(initialContactInfo);
+      return;
+    }
+
+    let isMounted = true;
+    fetch("/api/contact-info")
+      .then((res) => res.json())
+      .then((res) => {
+        if (isMounted && res.success && res.data?.contactInfo) {
+          setContactData(res.data.contactInfo);
+        }
+      })
+      .catch(() => {
+        // fallback to defaults
+      });
+
+    return () => {
+      isMounted = false;
+    };
+  }, [initialContactInfo]);
+
+  const emergencyPhone =
+    contactData?.emergencyPhone || contactData?.phone || "+1 (559) 425 0042";
+  const supportEmail = contactData?.supportEmail || "info@fire-watch.co";
+  const headquarters = [
+    contactData?.addressLine1 || "22982 La Cadena Dr. Suite 211",
+    contactData?.addressLine2 || "Laguna Hills, CA 92653 – USA",
+  ]
+    .filter(Boolean)
+    .join("\n");
+
   const contactItems = [
     {
       id: "emergency",
       icon: FiPhone,
       title: "24/7 Monitoring & Emergency",
-      value: "+1 (559) 425 0042",
-      href: "tel:+15594250042",
+      value: emergencyPhone,
+      href: `tel:${emergencyPhone.replace(/[^+\d]/g, "")}`,
     },
     {
       id: "tech-support",
       icon: FiMail,
       title: "Technical Support",
-      value: "info@fire-watch.co",
-      href: "mailto:info@fire-watch.co",
+      value: supportEmail,
+      href: `mailto:${supportEmail}`,
     },
     {
       id: "headquarters",
       icon: FiMapPin,
       title: "Our Headquarters",
-      value: "22982 La Cadena Dr. Suite\n211 Laguna Hills, CA 92653 – USA",
+      value: headquarters,
       href: "#",
     },
   ];
@@ -72,9 +112,18 @@ export default function ContactFormModal({
               <span className="text-white font-helvetica font-medium text-[14px] sm:text-[16px] leading-[1.4] tracking-[0%]">
                 {item.title}
               </span>
-              <span className="text-text-gray-light font-helvetica font-normal text-[13px] sm:text-[14px] leading-[1.5] tracking-[-0.01em] whitespace-pre-line break-words">
-                {item.value}
-              </span>
+              {item.href !== "#" ? (
+                <a
+                  href={item.href}
+                  className="text-text-gray-light hover:text-white transition-colors font-helvetica font-normal text-[13px] sm:text-[14px] leading-[1.5] tracking-[-0.01em] whitespace-pre-line break-words"
+                >
+                  {item.value}
+                </a>
+              ) : (
+                <span className="text-text-gray-light font-helvetica font-normal text-[13px] sm:text-[14px] leading-[1.5] tracking-[-0.01em] whitespace-pre-line break-words">
+                  {item.value}
+                </span>
+              )}
             </div>
           </div>
         ))}

@@ -6,8 +6,13 @@ import Button from "@/ui/buttons/Button";
 import { BsArrowRight } from "react-icons/bs";
 import { CONTACT_CTA_DATA } from "./constants";
 import ContactFormModal from "@/components/contact/ContactFormModal";
+import type { ContactInfoData } from "@/lib/payload";
 
-export default function ContactCta() {
+interface ContactCtaProps {
+  contactInfo?: ContactInfoData;
+}
+
+export default function ContactCta({ contactInfo }: ContactCtaProps) {
   const [isModalOpen, setIsModalOpen] = useState(false);
 
   return (
@@ -38,6 +43,7 @@ export default function ContactCta() {
       <ContactFormModal
         isOpen={isModalOpen}
         onClose={() => setIsModalOpen(false)}
+        contactInfo={contactInfo}
       />
     </>
   );
