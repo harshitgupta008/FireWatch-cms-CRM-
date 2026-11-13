@@ -10,6 +10,7 @@ export const ContactInfo: CollectionConfig = {
     useAsTitle: "companyName",
     defaultColumns: [
       "companyName",
+      "address",
       "phone",
       "emergencyPhone",
       "supportEmail",
@@ -18,6 +19,29 @@ export const ContactInfo: CollectionConfig = {
     ],
     description:
       "Manage company contact details, emergency lines, support & sales emails, single or multiple office addresses, Google Maps link, and footer messaging.",
+  },
+  hooks: {
+    beforeChange: [
+      async ({ data }) => {
+        if (!data) return data;
+        // Keep address field in sync with primary office address
+        if (Array.isArray(data.addresses) && data.addresses.length > 0) {
+          const primary =
+            data.addresses.find((a: any) => a?.isPrimary) || data.addresses[0];
+          const parts = [primary?.addressLine1, primary?.addressLine2].filter(Boolean);
+          if (parts.length > 0) {
+            data.address = parts.join(", ");
+            data.addressLine1 = primary.addressLine1 || data.addressLine1;
+            data.addressLine2 = primary.addressLine2 || data.addressLine2;
+          }
+        } else if (data.address && !data.addressLine1 && !data.addressLine2) {
+          data.addressLine1 = data.address;
+        } else if (data.addressLine1 || data.addressLine2) {
+          data.address = [data.addressLine1, data.addressLine2].filter(Boolean).join(", ");
+        }
+        return data;
+      },
+    ],
   },
   access: {
     read: () => true,
@@ -33,6 +57,16 @@ export const ContactInfo: CollectionConfig = {
       defaultValue: "Fire Watch",
       admin: {
         description: "Company or Organization Name",
+      },
+    },
+    {
+      name: "address",
+      type: "text",
+      label: "Address",
+      defaultValue: "22982 La Cadena Dr. Suite 211, Laguna Hills, CA 92653 – USA",
+      admin: {
+        description:
+          "Primary office address (displayed in the dashboard table and website)",
       },
     },
     {

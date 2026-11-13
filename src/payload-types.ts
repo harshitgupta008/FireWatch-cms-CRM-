@@ -471,6 +471,10 @@ export interface ContactInfo {
    */
   companyName: string;
   /**
+   * Primary office address (displayed in the dashboard table and website)
+   */
+  address?: string | null;
+  /**
    * Main phone number (used on Contact Us page & Footer)
    */
   phone: string;
@@ -850,6 +854,7 @@ export interface HomeProductRangeSelect<T extends boolean = true> {
  */
 export interface ContactInfoSelect<T extends boolean = true> {
   companyName?: T;
+  address?: T;
   phone?: T;
   emergencyPhone?: T;
   supportEmail?: T;

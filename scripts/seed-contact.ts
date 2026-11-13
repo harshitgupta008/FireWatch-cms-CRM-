@@ -38,6 +38,7 @@ export const STATIC_CONTACT_INFO = {
   emergencyPhone: "+1 (559) 425 0042",
   supportEmail: "info@fire-watch.co",
   salesEmail: "sales@fire-watch.co",
+  address: "22982 La Cadena Dr. Suite 211, Laguna Hills, CA 92653 – USA",
   addressLine1: "22982 La Cadena Dr. Suite 211",
   addressLine2: "Laguna Hills, CA 92653 – USA",
   addresses: [

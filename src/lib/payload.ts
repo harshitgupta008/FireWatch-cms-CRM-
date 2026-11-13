@@ -391,6 +391,7 @@ export interface ContactInfoData {
   emergencyPhone: string;
   supportEmail: string;
   salesEmail: string;
+  address?: string;
   addressLine1: string;
   addressLine2: string;
   addresses: OfficeAddressItem[];
@@ -405,6 +406,7 @@ export const DEFAULT_CONTACT_INFO: ContactInfoData = {
   emergencyPhone: "+1 (559) 425 0042",
   supportEmail: "info@fire-watch.co",
   salesEmail: "sales@fire-watch.co",
+  address: "22982 La Cadena Dr. Suite 211, Laguna Hills, CA 92653 – USA",
   addressLine1: "22982 La Cadena Dr. Suite 211",
   addressLine2: "Laguna Hills, CA 92653 – USA",
   addresses: [
@@ -473,12 +475,19 @@ export async function getContactInfoDynamic(): Promise<ContactInfoData> {
         addressLine2: DEFAULT_CONTACT_INFO.addressLine2,
       };
 
+    const computedAddress =
+      doc.address ||
+      [primaryAddr.addressLine1, primaryAddr.addressLine2]
+        .filter(Boolean)
+        .join(", ");
+
     const data: ContactInfoData = {
       companyName: doc.companyName || DEFAULT_CONTACT_INFO.companyName,
       phone: doc.phone || DEFAULT_CONTACT_INFO.phone,
       emergencyPhone: doc.emergencyPhone || DEFAULT_CONTACT_INFO.emergencyPhone,
       supportEmail: doc.supportEmail || DEFAULT_CONTACT_INFO.supportEmail,
       salesEmail: doc.salesEmail || DEFAULT_CONTACT_INFO.salesEmail,
+      address: computedAddress,
       addressLine1: primaryAddr.addressLine1,
       addressLine2: primaryAddr.addressLine2 || "",
       addresses: rawAddresses,
