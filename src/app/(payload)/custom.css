@@ -1,0 +1,14 @@
+/* Hide 'Forgot password?' link from the admin login page */
+.login__form a[href*="forgot"],
+.login__form a[href*="/forgot"],
+a[href*="/admin/forgot"],
+a[href$="/forgot"] {
+  display: none !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  opacity: 0 !important;
+}
+

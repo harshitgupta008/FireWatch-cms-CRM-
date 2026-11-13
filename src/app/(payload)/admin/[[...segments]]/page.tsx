@@ -1,5 +1,6 @@
 /* THIS FILE WAS GENERATED AUTOMATICALLY BY PAYLOAD. */
 import type { Metadata } from "next";
+import { redirect } from "next/navigation";
 import config from "@payload-config";
 import { RootPage, generatePageMetadata } from "@payloadcms/next/views";
 import { importMap } from "../importMap";
@@ -17,6 +18,11 @@ export const generateMetadata = ({ params, searchParams }: Args): Promise<Metada
   generatePageMetadata({ config, params, searchParams });
 
 const Page = async ({ params, searchParams }: Args) => {
+  const resolvedParams = await params;
+  if (resolvedParams?.segments?.includes("forgot")) {
+    redirect("/admin/login");
+  }
+
   try {
     return await RootPage({ config, params, searchParams, importMap });
   } catch (err: unknown) {
